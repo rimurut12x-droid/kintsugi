@@ -17,6 +17,7 @@ export default defineSchema({
     title: v.string(),
     error: errorSigV,
     sentryIssueId: v.optional(v.string()),
+    inputs: v.optional(v.string()), // JSON of what the user submitted when it failed (Sentry context "inputs")
     sentryEventId: v.optional(v.string()),
     bugId: v.optional(v.string()),
     status: statusV,

@@ -140,7 +140,7 @@ export const reproduce = internalAction({
         onEvent: (text) => log(ctx, runId, "repro", text),
       });
       await log(ctx, runId, "repro", "Agent is writing a test that triggers the error.");
-      const a = await runAgent("repro", tools, reproPrompt(run.error, run.title, reproPath), { tokensLeft: RUN_TOKENS() - run.tokens, maxSteps: MAX_STEPS.repro });
+      const a = await runAgent("repro", tools, reproPrompt(run.error, run.title, reproPath, run.inputs), { tokensLeft: RUN_TOKENS() - run.tokens, maxSteps: MAX_STEPS.repro });
       await ctx.runMutation(internal.runs.patch, { id: runId, addTokens: a.tokens });
       if (a.stoppedForBudget) return finish(ctx, run, "not_fixed", MSG_BUDGET);
       const r = await sh(box, env.node, `${testCommands(env.runner, env.pm).one(reproPath)} 2>&1`, 240, deadline);
@@ -173,7 +173,7 @@ export const patch = internalAction({
       await log(ctx, runId, "patch", `Attempt ${attempt} of ${MAX_ATTEMPTS}.`);
       if (attempt > 1) await exec(box, "git checkout -q -- . && git clean -qfd -e node_modules", { cwd: DIR, timeoutSec: 60 });
       const tools = makeTools({ boxId: box.id, repoDir: DIR, phase: "patch", reproPath, testCmd: cmds, deadline, onEvent: (t) => log(ctx, runId, "patch", t) });
-      const a = await runAgent("patch", tools, patchPrompt(run.error, reproPath, attempt, run.lastOutput), { tokensLeft, maxSteps: MAX_STEPS.patch });
+      const a = await runAgent("patch", tools, patchPrompt(run.error, reproPath, attempt, run.lastOutput, run.inputs), { tokensLeft, maxSteps: MAX_STEPS.patch });
       await ctx.runMutation(internal.runs.patch, { id: runId, addTokens: a.tokens });
       const after = { ...run, attempt, tokens: run.tokens + a.tokens };
       if (a.stoppedForBudget) return finish(ctx, after, "not_fixed", MSG_BUDGET);

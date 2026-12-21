@@ -37,6 +37,7 @@ export const create = internalMutation({
   args: {
     kind: kindV, repo: v.string(), sha: v.string(), title: v.string(), error: errorSigV,
     sentryIssueId: v.optional(v.string()), sentryEventId: v.optional(v.string()), bugId: v.optional(v.string()),
+    inputs: v.optional(v.string()),
   },
   handler: async (ctx, a) => {
     const now = Date.now();

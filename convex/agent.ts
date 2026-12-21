@@ -17,6 +17,7 @@ Your job: write ONE test file that reproduces a production error exactly.
 - You may only write the repro test file named in the task. Every other write is refused.
 - The test must call the real code path from the stack trace and must FAIL with the same error type, thrown from the same function.
 - Do not assert on the error and do not catch it: let it be thrown, so the test fails with it.
+- If the task gives the inputs the user submitted, use these exact values in the test: the bug may only show with them.
 - Use the repository's own test runner and import style (look at an existing test first).
 - Run run_tests with which="repro" and check the output shows the error. Then stop and reply "done".`,
   patch: `${RULES}
@@ -26,14 +27,18 @@ Your job: fix the source code so the repro test passes, without breaking other t
 - After editing, run run_tests with which="repro", then which="suite". Stop when both pass, and reply with one sentence on the fix.`,
 } as const;
 
-export function reproPrompt(error: ErrorSig, title: string, reproPath: string): string {
+export function reproPrompt(error: ErrorSig, title: string, reproPath: string, inputs?: string): string {
   const frames = error.frames.slice(0, 8).map((f) => `  at ${f.fn ?? "<anonymous>"} (${f.file}:${f.line ?? "?"})`).join("\n");
-  return `Production error:\n${error.type}: ${error.message}\n${frames}\n\nSentry title: ${title}\nWrite the repro test at: ${reproPath}`;
+  const given = inputs ? `\n\nThe user submitted these inputs when it failed. Use these exact values in the test:\n${inputs}` : "";
+  return `Production error:\n${error.type}: ${error.message}\n${frames}\n\nSentry title: ${title}${given}\nWrite the repro test at: ${reproPath}`;
 }
 
-export function patchPrompt(error: ErrorSig, reproPath: string, attempt: number, lastOutput?: string): string {
+export function patchPrompt(error: ErrorSig, reproPath: string, attempt: number, lastOutput?: string, inputs?: string): string {
   const prev = lastOutput ? `\n\nYour previous attempt did not pass. Test output:\n${lastOutput.slice(0, 4000)}` : "";
-  return `Attempt ${attempt}. The repro test ${reproPath} fails with:\n${error.type}: ${error.message}\nat ${error.frames[0]?.fn ?? "?"} (${error.frames[0]?.file ?? "?"})${prev}`;
+  const given = inputs
+    ? `\n\nThe user's real inputs were:\n${inputs}\nMake the code correct for inputs like these in general. Do not special-case these values.`
+    : "";
+  return `Attempt ${attempt}. The repro test ${reproPath} fails with:\n${error.type}: ${error.message}\nat ${error.frames[0]?.fn ?? "?"} (${error.frames[0]?.file ?? "?"})${given}${prev}`;
 }
 
 function usageTokens(u: unknown): number {

@@ -45,6 +45,15 @@ export function shaFromRelease(evt: unknown): string | null {
   return m && SHA.test(m[1]) ? m[1] : null;
 }
 
+// The page attaches what the user submitted as Sentry context "inputs"; Sentry adds a "type" key.
+export function inputsFromEvent(evt: unknown): string | undefined {
+  const raw = (evt as { contexts?: { inputs?: Record<string, unknown> } } | null)?.contexts?.inputs;
+  if (!raw || typeof raw !== "object") return undefined;
+  const { type: _type, ...rest } = raw;
+  const json = JSON.stringify(rest);
+  return json === "{}" ? undefined : json.slice(0, 2000);
+}
+
 function sentryHeaders(): Record<string, string> {
   return { Authorization: `Bearer ${process.env.SENTRY_AUTH_TOKEN ?? ""}` };
 }
@@ -83,6 +92,7 @@ export const fromIssue = internalAction({
       error,
       sentryIssueId: issueId,
       sentryEventId: evt.eventID ?? evt.id,
+      inputs: inputsFromEvent(evt),
     });
     await ctx.runMutation(internal.intake.note, { issueId, runId });
     await ctx.scheduler.runAfter(0, internal.pipeline.start, { runId });

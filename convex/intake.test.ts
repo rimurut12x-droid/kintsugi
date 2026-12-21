@@ -89,3 +89,16 @@ describe("shaFromRelease", () => {
     expect(shaFromRelease({})).toBeNull();
   });
 });
+
+describe("inputsFromEvent", () => {
+  it("returns the submitted form values as compact JSON", async () => {
+    const { inputsFromEvent } = await import("./intake");
+    const evt = { contexts: { inputs: { form: "split", people: "ana:0, bo:2, cy:1", who: "cy", type: "default" } } };
+    expect(inputsFromEvent(evt)).toBe('{"form":"split","people":"ana:0, bo:2, cy:1","who":"cy"}');
+  });
+  it("returns undefined without inputs and caps long values", async () => {
+    const { inputsFromEvent } = await import("./intake");
+    expect(inputsFromEvent({ contexts: {} })).toBeUndefined();
+    expect(inputsFromEvent({ contexts: { inputs: { x: "y".repeat(5000) } } })!.length).toBeLessThanOrEqual(2000);
+  });
+});
