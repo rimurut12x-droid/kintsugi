@@ -13,7 +13,7 @@
 - **Auth:** none
 - **AI models:** deepseek/deepseek-v4-flash via OpenRouter
 - **Started:** 2026-12-21T07:53:06Z
-- **Last updated:** 2026-12-21T13:58:37Z
+- **Last updated:** 2026-12-21T14:08:50Z
 
 ## Partner evidence
 
@@ -44,3 +44,6 @@ v1 on production: 3 of 12 fixed, 1 green but wrong. Fixed three general pipeline
 
 ### 2026-12-21 - 5ff240a
 Deployed to production with the site and demo app on Convex static hosting and the Sentry webhook pointed at production; a live demo error became a fixed run and a PR on the demo repo (`README.md`).
+
+### 2026-12-21 - 7a49c39
+Fixed the findings of a whole-branch review: the patch agent can no longer write gitignored paths (such as `node_modules`) or through symlinks, the repro commit holds only the repro file, new source files are guarded and carried in the PR, a test file that fails to load counts as a failure, and live runs start only from commits on the demo repo's `main` branch. Checked that none of the five backtest fixes wrote outside tracked source files (`convex/tools.ts`, `convex/pipeline.ts`, `core/failures.ts`, `convex/intake.ts`).
