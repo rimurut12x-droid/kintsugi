@@ -14,6 +14,7 @@ import type * as events from "../events.js";
 import type * as runs from "../runs.js";
 import type * as sandbox from "../sandbox.js";
 import type * as telemetry from "../telemetry.js";
+import type * as tools from "../tools.js";
 
 import type {
   ApiFromModules,
@@ -28,6 +29,7 @@ declare const fullApi: ApiFromModules<{
   runs: typeof runs;
   sandbox: typeof sandbox;
   telemetry: typeof telemetry;
+  tools: typeof tools;
 }>;
 
 /**

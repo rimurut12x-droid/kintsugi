@@ -1,0 +1,76 @@
+// @vitest-environment node
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { makeTools, type ToolCtx } from "./tools";
+
+vi.mock("./sandbox", () => ({
+  attachBox: vi.fn(async (id: string) => ({ id })),
+  exec: vi.fn(async () => ({ exitCode: 0, output: "", timedOut: false })),
+}));
+
+const R = "kintsugi.repro.test.ts";
+const ctx = (phase: "repro" | "patch"): ToolCtx => ({
+  boxId: "b1", repoDir: "/home/daytona/repo", phase, reproPath: R,
+  testCmd: { one: (p) => `npx vitest run ${p}`, all: "npm test" },
+  deadline: Date.now() + 5 * 60_000, onEvent: vi.fn(async () => undefined),
+});
+type Run = (input: Record<string, unknown>) => Promise<unknown>;
+const call = (tools: ReturnType<typeof makeTools>, name: keyof ReturnType<typeof makeTools>, input: Record<string, unknown>) =>
+  (tools[name] as unknown as { execute: Run }).execute(input);
+
+let sandbox: typeof import("./sandbox");
+beforeEach(async () => {
+  sandbox = await import("./sandbox");
+  vi.mocked(sandbox.exec).mockClear();
+});
+
+describe("write_file", () => {
+  it("refuses a test file in the patch phase without touching the sandbox", async () => {
+    const out = await call(makeTools(ctx("patch")), "write_file", { path: "test/a.test.ts", content: "x" });
+    expect(String(out)).toMatch(/^REFUSED:/);
+    expect(sandbox.exec).not.toHaveBeenCalled();
+  });
+  it("sends content only base64-encoded", async () => {
+    const evil = "const a = `$(rm -rf /)`; '\"; echo pwned";
+    await call(makeTools(ctx("patch")), "write_file", { path: "src/a.ts", content: evil });
+    const cmd = vi.mocked(sandbox.exec).mock.calls[0][1];
+    expect(cmd).not.toContain("rm -rf");
+    expect(cmd).not.toContain("pwned");
+    expect(cmd).toContain(Buffer.from(evil).toString("base64"));
+  });
+  it("refuses paths with shell characters", async () => {
+    const out = await call(makeTools(ctx("patch")), "write_file", { path: "src/a';rm -rf .;'.ts", content: "x" });
+    expect(String(out)).toMatch(/^REFUSED:/);
+    expect(sandbox.exec).not.toHaveBeenCalled();
+  });
+  it("allows the repro test in the repro phase", async () => {
+    const out = await call(makeTools(ctx("repro")), "write_file", { path: R, content: "test" });
+    expect(String(out)).not.toMatch(/^REFUSED:/);
+    expect(sandbox.exec).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("read_file", () => {
+  it("refuses paths that leave the repo", async () => {
+    const out = await call(makeTools(ctx("patch")), "read_file", { path: "../../etc/passwd" });
+    expect(String(out)).toMatch(/^REFUSED:/);
+    expect(sandbox.exec).not.toHaveBeenCalled();
+  });
+});
+
+describe("run_tests", () => {
+  it("runs the repro file alone or the whole suite", async () => {
+    const tools = makeTools(ctx("patch"));
+    await call(tools, "run_tests", { which: "repro" });
+    await call(tools, "run_tests", { which: "suite" });
+    const cmds = vi.mocked(sandbox.exec).mock.calls.map((c) => c[1]);
+    expect(cmds[0]).toContain(`npx vitest run ${R}`);
+    expect(cmds[1]).toContain("npm test");
+  });
+  it("reports when the time budget is used up instead of running", async () => {
+    const c = ctx("patch");
+    c.deadline = Date.now();
+    const out = await call(makeTools(c), "run_tests", { which: "suite" });
+    expect(JSON.stringify(out)).toMatch(/time/i);
+    expect(sandbox.exec).not.toHaveBeenCalled();
+  });
+});
