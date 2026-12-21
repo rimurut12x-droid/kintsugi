@@ -32,6 +32,7 @@ export default defineSchema({
     files: v.optional(v.array(v.object({ path: v.string(), content: v.string() }))),
     redLog: v.optional(v.string()),
     greenLog: v.optional(v.string()),
+    lastOutput: v.optional(v.string()),
     createdAt: v.number(),
     updatedAt: v.number(),
     startedAt: v.optional(v.number()),

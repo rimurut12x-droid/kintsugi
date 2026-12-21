@@ -51,7 +51,7 @@ export const patch = internalMutation({
     attempt: v.optional(v.number()), addTokens: v.optional(v.number()), boxId: v.optional(v.string()),
     reproPath: v.optional(v.string()), baseline: v.optional(suiteV), prUrl: v.optional(v.string()),
     diff: v.optional(v.string()), files: v.optional(v.array(v.object({ path: v.string(), content: v.string() }))),
-    redLog: v.optional(v.string()), greenLog: v.optional(v.string()), sentryEventId: v.optional(v.string()),
+    redLog: v.optional(v.string()), greenLog: v.optional(v.string()), lastOutput: v.optional(v.string()), sentryEventId: v.optional(v.string()),
     started: v.optional(v.boolean()), finished: v.optional(v.boolean()),
   },
   handler: async (ctx, { id, addTokens, started, finished, ...rest }) => {
