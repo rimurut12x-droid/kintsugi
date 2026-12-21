@@ -64,13 +64,18 @@ async function newRun(t: ReturnType<typeof convexTest>) {
 const get = (t: ReturnType<typeof convexTest>, id: Id<"runs">) => t.query(internal.runs.getInternal, { id });
 
 beforeEach(() => {
+  // Steps schedule the next step; fake timers stop those from running behind a test (or into the next one).
+  vi.useFakeTimers();
   baseScript();
   cmds.length = 0;
   agentPlan = [];
   patched = false;
   fixWorks = true;
 });
-afterEach(() => vi.clearAllMocks());
+afterEach(() => {
+  vi.clearAllMocks();
+  vi.useRealTimers();
+});
 
 describe("pipeline", () => {
   it("happy path: baseline, red repro, green patch → fixed", async () => {
@@ -156,5 +161,59 @@ describe("pipeline", () => {
     await t.action(internal.pipeline.start, { runId: id });
     expect((await get(t, id))?.verdict).toBe("infra");
     expect(cmds.some((c) => c.includes("rm -rf /"))).toBe(false);
+  });
+
+  describe("backtest runs", () => {
+    const BUG = {
+      id: "acme__lib__7", repo: "acme/lib", pr: 7, url: "https://github.com/acme/lib/pull/7", title: "fix: crash",
+      parentSha: "0123456789abcdef0123456789abcdef01234567", fixSha: "fedcba9876543210fedcba9876543210fedcba98",
+      srcFiles: ["src/split.ts"], testFiles: ["test/split.test.ts"], srcLines: 3, node: "22", pm: "npm", runner: "vitest", error: ERR,
+    };
+    async function backtestRun(t: ReturnType<typeof convexTest>) {
+      await t.mutation(internal.backtest.importLock, { lockedAt: "2026-12-21T00:00:00Z", bugs: [BUG] });
+      await t.mutation(internal.backtest.pump, {});
+      const runs = await t.run((ctx) => ctx.db.query("runs").collect());
+      return runs[0]._id;
+    }
+    async function drive(t: ReturnType<typeof convexTest>, id: Id<"runs">) {
+      await t.action(internal.pipeline.start, { runId: id });
+      await t.action(internal.pipeline.reproduce, { runId: id });
+      await t.action(internal.pipeline.patch, { runId: id });
+    }
+
+    it("runs the maintainers' hidden tests after a fix and stores that they pass", async () => {
+      const t = convexTest(schema, modules);
+      script.unshift([/vitest run 'test\/split\.test\.ts'/, ok(" ✓ test/split.test.ts")]);
+      const id = await backtestRun(t);
+      await drive(t, id);
+      const run = await get(t, id);
+      expect(run).toMatchObject({ kind: "backtest", verdict: "fixed", hiddenPass: true, bugId: BUG.id });
+      expect(cmds.some((c) => c.includes(`git checkout -q ${BUG.fixSha} -- 'test/split.test.ts'`))).toBe(true);
+      const sched = await t.run((ctx) => ctx.db.system.query("_scheduled_functions").collect());
+      expect(sched.map((s) => s.name)).not.toContain("github:openPr");
+      expect(sched.map((s) => s.name)).toContain("backtest:pump");
+    });
+
+    it("scores fixed_wrong when the hidden tests still fail", async () => {
+      const t = convexTest(schema, modules);
+      script.unshift([/vitest run 'test\/split\.test\.ts'/, fail("AssertionError: expected 1 to be 2")]);
+      const id = await backtestRun(t);
+      await drive(t, id);
+      expect((await get(t, id))?.hiddenPass).toBe(false);
+      const rows = await t.query(internal.backtest.rows, {});
+      expect(rows[0].verdict).toBe("fixed_wrong");
+    });
+
+    it("pump keeps at most 5 backtest runs in flight and never re-runs a bug", async () => {
+      const t = convexTest(schema, modules);
+      const bugs = Array.from({ length: 7 }, (_, k) => ({ ...BUG, id: `b${k}` }));
+      await t.mutation(internal.backtest.importLock, { lockedAt: "x", bugs });
+      await t.mutation(internal.backtest.importLock, { lockedAt: "x", bugs });
+      await t.mutation(internal.backtest.pump, {});
+      await t.mutation(internal.backtest.pump, {});
+      const runs = await t.run((ctx) => ctx.db.query("runs").collect());
+      expect(runs).toHaveLength(5);
+      expect(runs.every((r) => r.kind === "backtest" && r.sha === BUG.parentSha && r.inputs === undefined)).toBe(true);
+    });
   });
 });

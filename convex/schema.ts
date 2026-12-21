@@ -17,6 +17,8 @@ export default defineSchema({
     title: v.string(),
     error: errorSigV,
     sentryIssueId: v.optional(v.string()),
+    hiddenPass: v.optional(v.boolean()), // backtest: did the maintainers' own tests pass after our fix?
+    hiddenLog: v.optional(v.string()),
     inputs: v.optional(v.string()), // JSON of what the user submitted when it failed (Sentry context "inputs")
     sentryEventId: v.optional(v.string()),
     bugId: v.optional(v.string()),
@@ -54,4 +56,21 @@ export default defineSchema({
   })
     .index("by_issue", ["sentryIssueId"])
     .index("by_createdAt", ["createdAt"]),
+  // Backtest: real bug-fix PRs locked by scripts/backtest/verify.ts. The agent only ever sees `error`.
+  bugs: defineTable({
+    bugId: v.string(),
+    repo: v.string(),
+    pr: v.number(),
+    url: v.string(),
+    title: v.string(),
+    parentSha: v.string(),
+    fixSha: v.string(),
+    srcFiles: v.array(v.string()),
+    testFiles: v.array(v.string()),
+    error: errorSigV,
+    lockedAt: v.string(),
+    runId: v.optional(v.id("runs")),
+  })
+    .index("by_bugId", ["bugId"])
+    .index("by_runId", ["runId"]),
 });

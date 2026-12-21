@@ -9,6 +9,7 @@
  */
 
 import type * as agent from "../agent.js";
+import type * as backtest from "../backtest.js";
 import type * as boxes from "../boxes.js";
 import type * as crons from "../crons.js";
 import type * as events from "../events.js";
@@ -29,6 +30,7 @@ import type {
 
 declare const fullApi: ApiFromModules<{
   agent: typeof agent;
+  backtest: typeof backtest;
   boxes: typeof boxes;
   crons: typeof crons;
   events: typeof events;

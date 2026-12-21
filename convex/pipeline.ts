@@ -23,6 +23,7 @@ const MAX_STEPS = { repro: 14, patch: 18 };
 const RUN_TOKENS = () => Number(process.env.KINTSUGI_RUN_TOKENS ?? 400000) || 400000;
 const SAFE_REPO = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
 const SAFE_SHA = /^[0-9a-f]{7,40}$/;
+const SAFE_PATH = /^[A-Za-z0-9_@+=,.\/-]+$/;
 const MAX_DIFF = 60_000;
 const MAX_FILES_BYTES = 200_000;
 
@@ -68,10 +69,26 @@ async function readEnv(box: Box): Promise<Env & { files: string[]; typescript: b
   };
 }
 
+// Backtest only: after our fix is green, bring in the maintainers' own regression tests from the real fix
+// commit (never shown to the agent) and run them against our patched source.
+async function hiddenTests(ctx: ActionCtx, box: Box, env: Env, run: Run, deadline: number): Promise<{ hiddenPass?: boolean; hiddenLog?: string }> {
+  const bug = await ctx.runQuery(internal.backtest.bugForRun, { runId: run._id });
+  if (!bug || !SAFE_SHA.test(bug.fixSha) || !bug.testFiles.every((f) => SAFE_PATH.test(f))) return {};
+  const list = bug.testFiles.map((f) => `'${f}'`).join(" ");
+  await exec(box, `git cat-file -e ${bug.fixSha} 2>/dev/null || git fetch -q origin ${bug.fixSha}`, { cwd: DIR, timeoutSec: 120 });
+  const co = await exec(box, `git checkout -q ${bug.fixSha} -- ${list}`, { cwd: DIR, timeoutSec: 60 });
+  if (co.exitCode !== 0) return {};
+  const r = await suite(box, env, deadline, testCommands(env.runner, env.pm).one(bug.testFiles.join("' '")));
+  const hiddenPass = r.exitCode === 0 && !r.timedOut;
+  await log(ctx, run._id, "verdict", `Hidden maintainer tests (${bug.testFiles.length} file(s)): ${hiddenPass ? "pass" : "fail"}.`);
+  return { hiddenPass, hiddenLog: errorExcerpt(r.output, 40) };
+}
+
 async function finish(ctx: ActionCtx, run: Run, verdict: Run["verdict"], message: string, extra: Record<string, unknown> = {}) {
   await ctx.runMutation(internal.runs.patch, { id: run._id, verdict, message, finished: true, ...extra });
   await log(ctx, run._id, "verdict", message);
   if (run.boxId) await closeBox(await attachBox(run.boxId)).catch(() => undefined);
+  if (run.kind === "backtest") await ctx.scheduler.runAfter(0, internal.backtest.pump, {});
 }
 
 async function guarded(ctx: ActionCtx, runId: Id<"runs">, name: string, fn: (run: Run) => Promise<void>) {
@@ -198,7 +215,8 @@ export const patch = internalAction({
           if (bytes > MAX_FILES_BYTES) break;
           files.push({ path: p, content: c });
         }
-        await finish(ctx, after, "fixed", MSG_FIXED, { diff, files, greenLog: errorExcerpt(reproAfter.output + "\n" + suiteAfter.output, 40) });
+        const hidden = run.kind === "backtest" ? await hiddenTests(ctx, box, env, run, deadline) : {};
+        await finish(ctx, after, "fixed", MSG_FIXED, { diff, files, greenLog: errorExcerpt(reproAfter.output + "\n" + suiteAfter.output, 40), ...hidden });
         if (run.kind !== "backtest") await ctx.scheduler.runAfter(0, internal.github.openPr, { runId });
         return;
       }
