@@ -13,7 +13,7 @@
 - **Auth:** none
 - **AI models:** deepseek/deepseek-v4-flash via OpenRouter
 - **Started:** 2026-12-21T07:53:06Z
-- **Last updated:** 2026-12-21T14:05:00Z
+- **Last updated:** 2026-12-21T13:58:37Z
 
 ## Partner evidence
 
@@ -24,23 +24,23 @@
 
 ## Log
 
-### 2026-12-21 - cea047a
+### 2026-12-21 - b644f9e
 Wrote the design and implementation plan: Sentry error in, failing test, patch, PR only on a proven red-to-green, and a backtest on real fixed bugs scored with the maintainers' hidden tests (`docs/superpowers/specs/`, `docs/superpowers/plans/`).
 
-### 2026-12-21 - 377554b
+### 2026-12-21 - 5323ee4
 Pure core logic with tests: stack parsing and repro matching, write guard, verdict rules. Convex run schema with live queries and a stuck-run sweep; sandbox tools that refuse writes outside the allowed files (`core/`, `convex/schema.ts`, `convex/runs.ts`, `convex/tools.ts`).
 
-### 2026-12-21 - 9c0d257
+### 2026-12-21 - 1d9b54e
 Reproduce, patch and verdict pipeline on the Convex scheduler; verified PRs through the GitHub API; Sentry intake with HMAC signature check, per-issue dedupe and a daily cap (`convex/pipeline.ts`, `convex/github.ts`, `convex/http.ts`, `convex/intake.ts`).
 
-### 2026-12-21 - 613d0a0
+### 2026-12-21 - bc0675d
 Replays errors with the user's real inputs from the Sentry event, reads browser source-map frames, keeps final newlines in PR files, and adds live run pages. First live loop on the demo app: click, Sentry, run, PR in about a minute (`convex/agent.ts`, `core/stack.ts`, `scripts/sync-demo.mjs`, `src/components/RunPage.tsx`).
 
-### 2026-12-21 - 1a31989
+### 2026-12-21 - a3ede19
 Backtest: searched 65 repos for merged bug-fix PRs, replayed 234 candidates in Daytona, and locked the 12 whose own tests crash from source code before the fix and pass after it. Backtest runs get only the error; after a fix, the maintainers' tests from the real PR are checked out and run (`scripts/backtest/`, `backtest/bugs.lock.json`, `convex/backtest.ts`).
 
-### 2026-12-21 - b506bd2
+### 2026-12-21 - 227f23a
 v1 on production: 3 of 12 fixed, 1 green but wrong. Fixed three general pipeline faults found in the v1 runs (frame matching across receivers, telling the agent when its repro passes, logging refused writes), then re-ran all 12: 5 of 12 fixed, 0 green but wrong. Both runs are published (`docs/BACKTEST.md`, `backtest/results-v1.json`).
 
-### 2026-12-21 - ship
+### 2026-12-21 - 5ff240a
 Deployed to production with the site and demo app on Convex static hosting and the Sentry webhook pointed at production; a live demo error became a fixed run and a PR on the demo repo (`README.md`).
