@@ -192,7 +192,8 @@ export const patch = internalAction({
         const files: { path: string; content: string }[] = [];
         let bytes = 0;
         for (const p of [run.reproPath!, ...changed]) {
-          const c = (await exec(box, `cat -- '${p}'`, { cwd: DIR, timeoutSec: 30 })).output;
+          const out = (await exec(box, `cat -- '${p}'`, { cwd: DIR, timeoutSec: 30 })).output;
+          const c = out === "" || out.endsWith("\n") ? out : out + "\n"; // exec output loses the final newline
           bytes += c.length;
           if (bytes > MAX_FILES_BYTES) break;
           files.push({ path: p, content: c });

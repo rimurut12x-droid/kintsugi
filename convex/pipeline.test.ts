@@ -54,7 +54,7 @@ function baseScript() {
     [/kintsugi\.repro\.test\.ts'/, () => (patched ? ok(" ✓ kintsugi.repro.test.ts") : fail(RED))],
     [/git diff --name-only/, ok("src/split.ts\n")],
     [/git diff HEAD/, ok("diff --git a/src/split.ts b/src/split.ts\n-bad\n+good\n")],
-    [/cat -- 'src\/split\.ts'/, ok("export const x = 1;\n")],
+    [/cat -- 'src\/split\.ts'/, ok("export const x = 1;")], // sandbox output drops the final newline
   ];
 }
 

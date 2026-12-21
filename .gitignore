@@ -7,3 +7,6 @@ dist
 .claude
 skills-lock.json
 tsconfig.tsbuildinfo
+
+# Built by scripts/sync-demo.mjs from a pinned kintsugi-demo commit
+public/demo
