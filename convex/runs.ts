@@ -14,13 +14,19 @@ export const recent = query({
     return rows
       .filter((r) => r.kind !== "backtest")
       .slice(0, 30)
-      .map((r) => ({ _id: r._id, kind: r.kind, title: r.title, status: r.status, verdict: r.verdict, prUrl: r.prUrl, createdAt: r.createdAt }));
+      .map((r) => ({
+        _id: r._id, kind: r.kind, title: r.title, repo: r.repo, sha: r.sha, status: r.status, verdict: r.verdict,
+        attempt: r.attempt, tokens: r.tokens, prUrl: r.prUrl, createdAt: r.createdAt, startedAt: r.startedAt, finishedAt: r.finishedAt,
+      }));
   },
 });
 
 export const get = query({
-  args: { id: v.id("runs") },
-  handler: async (ctx, { id }) => {
+  // The id comes from the page URL, so accept any string and answer null for a bad one.
+  args: { id: v.string() },
+  handler: async (ctx, args) => {
+    const id = ctx.db.normalizeId("runs", args.id);
+    if (!id) return null;
     const run = await ctx.db.get("runs", id);
     if (!run) return null;
     const events = await ctx.db.query("events").withIndex("by_run", (q) => q.eq("runId", id)).order("asc").take(500);

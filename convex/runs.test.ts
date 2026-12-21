@@ -33,4 +33,17 @@ describe("runs", () => {
     await t.run((ctx) => ctx.db.delete("runs", runId));
     expect(await t.query(api.runs.get, { id: runId })).toBeNull();
   });
+
+  it("get on a malformed id from the URL returns null instead of throwing", async () => {
+    const t = convexTest(schema, modules);
+    expect(await t.query(api.runs.get, { id: "not-a-run-id" })).toBeNull();
+  });
+
+  it("recent carries what the run list shows", async () => {
+    const t = convexTest(schema, modules);
+    await t.mutation(internal.runs.create, { kind: "sentry", ...base });
+    const [row] = await t.query(api.runs.recent, {});
+    expect(row).toMatchObject({ repo: base.repo, sha: "abc", attempt: 0, tokens: 0, kind: "sentry" });
+    expect(row).not.toHaveProperty("files");
+  });
 });

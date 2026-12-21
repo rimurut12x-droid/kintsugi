@@ -65,7 +65,8 @@ export function makeTools(c: ToolCtx) {
       if (bad) return `REFUSED: ${bad}`;
       const check = canWrite(c.phase, path, c.reproPath);
       if (!check.ok) return `REFUSED: ${check.reason}`;
-      const b64 = Buffer.from(content, "utf8").toString("base64");
+      const body = content === "" || content.endsWith("\n") ? content : content + "\n"; // models often drop the final newline
+      const b64 = Buffer.from(body, "utf8").toString("base64");
       const dir = path.includes("/") ? path.slice(0, path.lastIndexOf("/")) : ".";
       const r = await sh(`mkdir -p -- '${dir}' && printf '%s' '${b64}' | base64 -d > '${path}'`, 30);
       await c.onEvent(`wrote ${path} (${content.split("\n").length} lines)`);

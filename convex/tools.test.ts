@@ -35,7 +35,14 @@ describe("write_file", () => {
     const cmd = vi.mocked(sandbox.exec).mock.calls[0][1];
     expect(cmd).not.toContain("rm -rf");
     expect(cmd).not.toContain("pwned");
-    expect(cmd).toContain(Buffer.from(evil).toString("base64"));
+    expect(cmd).toContain(Buffer.from(evil + "\n").toString("base64"));
+  });
+  it("ends a written file with exactly one newline, so diffs stay clean", async () => {
+    await call(makeTools(ctx("patch")), "write_file", { path: "src/a.ts", content: "x\n" });
+    await call(makeTools(ctx("patch")), "write_file", { path: "src/b.ts", content: "y" });
+    const [a, b] = vi.mocked(sandbox.exec).mock.calls.map((c) => c[1] as string);
+    expect(a).toContain(Buffer.from("x\n").toString("base64"));
+    expect(b).toContain(Buffer.from("y\n").toString("base64"));
   });
   it("refuses paths with shell characters", async () => {
     const out = await call(makeTools(ctx("patch")), "write_file", { path: "src/a';rm -rf .;'.ts", content: "x" });
