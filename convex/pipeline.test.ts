@@ -50,6 +50,7 @@ function baseScript() {
     [/cat package\.json/, ok(PKG)],
     [/^.*ls -a/, ok(".\n..\npackage.json\npackage-lock.json\nsrc\ntest")],
     [/git ls-files/, ok("src/split.ts\ntest/split.test.ts\n")],
+    [/cat -- 'test\/kintsugi\.repro\.test\.ts'/, ok("it('repro', () => {});\n")],
     [/kintsugi\.repro\.test\.ts'/, () => (patched ? ok(" ✓ kintsugi.repro.test.ts") : fail(RED))],
     [/git diff --name-only/, ok("src/split.ts\n")],
     [/git diff HEAD/, ok("diff --git a/src/split.ts b/src/split.ts\n-bad\n+good\n")],
@@ -86,7 +87,12 @@ describe("pipeline", () => {
     run = await get(t, id);
     expect(run).toMatchObject({ status: "done", verdict: "fixed", attempt: 1 });
     expect(run?.diff).toContain("+good");
-    expect(run?.files).toEqual([{ path: "src/split.ts", content: "export const x = 1;\n" }]);
+    expect(run?.files).toEqual([
+      { path: "test/kintsugi.repro.test.ts", content: "it('repro', () => {});\n" },
+      { path: "src/split.ts", content: "export const x = 1;\n" },
+    ]);
+    const sched = await t.run((ctx) => ctx.db.system.query("_scheduled_functions").collect());
+    expect(sched.map((s) => s.name)).toContain("github:openPr");
     const events = await t.run((ctx) => ctx.db.query("events").collect());
     expect(new Set(events.map((e) => e.phase))).toEqual(new Set(["baseline", "repro", "patch", "verdict"]));
     expect(run?.tokens).toBe(2000);

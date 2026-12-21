@@ -191,13 +191,15 @@ export const patch = internalAction({
         const diff = (await exec(box, "git diff HEAD", { cwd: DIR, timeoutSec: 30 })).output.slice(0, MAX_DIFF);
         const files: { path: string; content: string }[] = [];
         let bytes = 0;
-        for (const p of changed) {
+        for (const p of [run.reproPath!, ...changed]) {
           const c = (await exec(box, `cat -- '${p}'`, { cwd: DIR, timeoutSec: 30 })).output;
           bytes += c.length;
           if (bytes > MAX_FILES_BYTES) break;
           files.push({ path: p, content: c });
         }
-        return finish(ctx, after, "fixed", MSG_FIXED, { diff, files, greenLog: errorExcerpt(reproAfter.output + "\n" + suiteAfter.output, 40) });
+        await finish(ctx, after, "fixed", MSG_FIXED, { diff, files, greenLog: errorExcerpt(reproAfter.output + "\n" + suiteAfter.output, 40) });
+        if (run.kind !== "backtest") await ctx.scheduler.runAfter(0, internal.github.openPr, { runId });
+        return;
       }
       const lastOutput = errorExcerpt(reproAfter.output + "\n" + suiteAfter.output, 60);
       if (attempt >= MAX_ATTEMPTS) return finish(ctx, after, "not_fixed", MSG_NOT_FIXED, { lastOutput });
