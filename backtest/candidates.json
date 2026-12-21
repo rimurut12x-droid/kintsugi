@@ -1,0 +1,1704 @@
+{
+  "foundAt": "2026-12-21T09:34:27Z",
+  "candidates": [
+    {
+      "id": "validatorjs__validator.js__2849",
+      "repo": "validatorjs/validator.js",
+      "pr": 2849,
+      "url": "https://github.com/validatorjs/validator.js/pull/2849",
+      "title": "fix(isVAT): accept Spanish digit controls",
+      "parentSha": "cdb7dafc281d14125b924969bf3ee5bc482ec169",
+      "fixSha": "a79ff980ab14257e795332989e497bdff3218e87",
+      "srcFiles": [
+        "src/lib/isVAT.js"
+      ],
+      "testFiles": [
+        "test/validators.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "validatorjs__validator.js__2839",
+      "repo": "validatorjs/validator.js",
+      "pr": 2839,
+      "url": "https://github.com/validatorjs/validator.js/pull/2839",
+      "title": "fix(index): export the real toString implementation",
+      "parentSha": "d4e02eea6b1e831b01857214982b8389dc46bbc9",
+      "fixSha": "cdb7dafc281d14125b924969bf3ee5bc482ec169",
+      "srcFiles": [
+        "src/index.js"
+      ],
+      "testFiles": [
+        "test/exports.test.js",
+        "test/sanitizers.test.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "validatorjs__validator.js__2814",
+      "repo": "validatorjs/validator.js",
+      "pr": 2814,
+      "url": "https://github.com/validatorjs/validator.js/pull/2814",
+      "title": "fix(isVAT): reject stray comma in DO and VE VAT numbers",
+      "parentSha": "ae1323ba55df25fea3b55b058ad6ac7cba37e571",
+      "fixSha": "b18bde8b7fda9d0150346b31460875606471e61d",
+      "srcFiles": [
+        "src/lib/isVAT.js"
+      ],
+      "testFiles": [
+        "test/validators.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "validatorjs__validator.js__2827",
+      "repo": "validatorjs/validator.js",
+      "pr": 2827,
+      "url": "https://github.com/validatorjs/validator.js/pull/2827",
+      "title": "fix(isTaxID): reduce pl-PL and lv-LV check digit modulo 10",
+      "parentSha": "0b9654ac9f377170716f1179d9234eca262882bb",
+      "fixSha": "ae1323ba55df25fea3b55b058ad6ac7cba37e571",
+      "srcFiles": [
+        "src/lib/isTaxID.js"
+      ],
+      "testFiles": [
+        "test/validators.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "validatorjs__validator.js__2822",
+      "repo": "validatorjs/validator.js",
+      "pr": 2822,
+      "url": "https://github.com/validatorjs/validator.js/pull/2822",
+      "title": "fix(isByteLength): handle unpaired UTF-16 surrogates",
+      "parentSha": "d563b1584cedb66a7ebea75e5ba8d8a8babc86a8",
+      "fixSha": "7d42ed2dcffc229ae7aaab87f77f612d04850096",
+      "srcFiles": [
+        "src/lib/isByteLength.js"
+      ],
+      "testFiles": [
+        "test/validators.test.js"
+      ],
+      "srcLines": 26
+    },
+    {
+      "id": "validatorjs__validator.js__2825",
+      "repo": "validatorjs/validator.js",
+      "pr": 2825,
+      "url": "https://github.com/validatorjs/validator.js/pull/2825",
+      "title": "fix(isRgbColor): allow longer alpha decimal precision",
+      "parentSha": "ce62eb4c80c82a711bdd3a545256c5f0237849c1",
+      "fixSha": "d563b1584cedb66a7ebea75e5ba8d8a8babc86a8",
+      "srcFiles": [
+        "src/lib/isRgbColor.js"
+      ],
+      "testFiles": [
+        "test/validators.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "iamkun__dayjs__3180",
+      "repo": "iamkun/dayjs",
+      "pr": 3180,
+      "url": "https://github.com/iamkun/dayjs/pull/3180",
+      "title": "fix(plugin/timezone): prevent RangeError for invalid Day.js values",
+      "parentSha": "ae3a55025cdf0f06c8705b5e8b61cd4edb33697a",
+      "fixSha": "dad46e6fe5198d77d87ed3b121937f77adaee0a6",
+      "srcFiles": [
+        "src/plugin/timezone/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/timezone.test.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "iamkun__dayjs__3016",
+      "repo": "iamkun/dayjs",
+      "pr": 3016,
+      "url": "https://github.com/iamkun/dayjs/pull/3016",
+      "title": "fix: preserve unsupported year tokens in format (#3015)",
+      "parentSha": "d87ead6d113250b0f86483b8a53814b4568fb3d1",
+      "fixSha": "8fda602beac5abbc64230ddc49085aa532320f26",
+      "srcFiles": [
+        "src/constant.js",
+        "src/plugin/duration/index.js"
+      ],
+      "testFiles": [
+        "test/display.test.js",
+        "test/plugin/duration.test.js"
+      ],
+      "srcLines": 12
+    },
+    {
+      "id": "iamkun__dayjs__3012",
+      "repo": "iamkun/dayjs",
+      "pr": 3012,
+      "url": "https://github.com/iamkun/dayjs/pull/3012",
+      "title": "fix(updateLocale): merge nested objects for partial locale updates",
+      "parentSha": "9d2b6a1ec744ad5db13afd4d701f93349135dfec",
+      "fixSha": "99691c5f3bd1371d3b763d5f9dfaed9a1945a477",
+      "srcFiles": [
+        "src/plugin/updateLocale/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/updateLocale.test.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "iamkun__dayjs__2693",
+      "repo": "iamkun/dayjs",
+      "pr": 2693,
+      "url": "https://github.com/iamkun/dayjs/pull/2693",
+      "title": "fix: timezone plugin correct parse UTC tz",
+      "parentSha": "f3ef705613af83333fe132b470896a65e12f31b0",
+      "fixSha": "b575c81a8c9c85c7a0baf6f608a12f9d3ba95bd1",
+      "srcFiles": [
+        "src/index.js",
+        "src/plugin/timezone/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/timezone.test.js",
+        "test/timezone.test.js"
+      ],
+      "srcLines": 19
+    },
+    {
+      "id": "iamkun__dayjs__2930",
+      "repo": "iamkun/dayjs",
+      "pr": 2930,
+      "url": "https://github.com/iamkun/dayjs/pull/2930",
+      "title": "fix: replace italian \"un' ora fa\" with \"un'ora fa\", add tests for it locale",
+      "parentSha": "1b0989a651c2371408417cb760e6db9c915a0e20",
+      "fixSha": "9e9f76cf117fa834260b30193434bc4481b4b6be",
+      "srcFiles": [
+        "src/locale/it.js"
+      ],
+      "testFiles": [
+        "test/locale/it.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "iamkun__dayjs__2505",
+      "repo": "iamkun/dayjs",
+      "pr": 2505,
+      "url": "https://github.com/iamkun/dayjs/pull/2505",
+      "title": "fix: .utcOffset(0, true) result and its clone are different",
+      "parentSha": "1547bffb048e5a2a716cd39b79ffd52e51e21777",
+      "fixSha": "fefdcd4b6b807786f65139b6dd801e0014d7dc6f",
+      "srcFiles": [
+        "src/plugin/utc/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/utc-utcOffset.test.js"
+      ],
+      "srcLines": 26
+    },
+    {
+      "id": "nodeca__js-yaml__797",
+      "repo": "nodeca/js-yaml",
+      "pr": 797,
+      "url": "https://github.com/nodeca/js-yaml/pull/797",
+      "title": "fix: count empty merge sources against maxTotalMergeKeys",
+      "parentSha": "6b4ff5e92474186b0c0381021ba4120f883c1995",
+      "fixSha": "6a8e05f9a485188ed730ac81e81ae221352ef480",
+      "srcFiles": [
+        "src/parser/constructor.ts"
+      ],
+      "testFiles": [
+        "test/core/pathological.test.mjs"
+      ],
+      "srcLines": 18
+    },
+    {
+      "id": "nodeca__js-yaml__773",
+      "repo": "nodeca/js-yaml",
+      "pr": 773,
+      "url": "https://github.com/nodeca/js-yaml/pull/773",
+      "title": "fix: quote flow scalars where a colon precedes a flow indicator",
+      "parentSha": "ac16b42c46c11c5c7f66062bfc78b168b5f07ecd",
+      "fixSha": "bd7ebb2b7818873407c942c6371504e427c99cba",
+      "srcFiles": [
+        "src/ast/presenter.ts"
+      ],
+      "testFiles": [
+        "test/core/units/dump-options.test.mjs"
+      ],
+      "srcLines": 9
+    },
+    {
+      "id": "nodeca__js-yaml__771",
+      "repo": "nodeca/js-yaml",
+      "pr": 771,
+      "url": "https://github.com/nodeca/js-yaml/pull/771",
+      "title": "fix: round-trip integers that stringify in exponential notation",
+      "parentSha": "89024c43d898b0dab53b82cb9b29c2cef3aca961",
+      "fixSha": "eb5cb5b846446b7bd2d416f36ffdd5824da81cad",
+      "srcFiles": [
+        "src/tag/scalar/float_core.ts",
+        "src/tag/scalar/float_json.ts",
+        "src/tag/scalar/float_yaml11.ts",
+        "src/tag/scalar/int_core.ts",
+        "src/tag/scalar/int_json.ts",
+        "src/tag/scalar/int_yaml11.ts"
+      ],
+      "testFiles": [
+        "test/core/tags/int.test.mjs"
+      ],
+      "srcLines": 27
+    },
+    {
+      "id": "nodeca__js-yaml__751",
+      "repo": "nodeca/js-yaml",
+      "pr": 751,
+      "url": "https://github.com/nodeca/js-yaml/pull/751",
+      "title": "Revert \"fix: throw error on zero-indentation block scalar (close #280)\"",
+      "parentSha": "3d7d34aeb2bc27dc386dc5ace6d5600c5ac1d67a",
+      "fixSha": "9996738a477270310b6d7e6303a65aecfa4dcec7",
+      "srcFiles": [
+        "lib/loader.js"
+      ],
+      "testFiles": [
+        "test/issues/0144.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "nodeca__js-yaml__731",
+      "repo": "nodeca/js-yaml",
+      "pr": 731,
+      "url": "https://github.com/nodeca/js-yaml/pull/731",
+      "title": "fix prototype pollution in merge (<<)",
+      "parentSha": "37caaad57dc37d350d9a4577a5da53f482bb2983",
+      "fixSha": "5278870a17454fe8621dbd8c445c412529525266",
+      "srcFiles": [
+        "lib/js-yaml/loader.js"
+      ],
+      "testFiles": [
+        "test/issues/0164.js"
+      ],
+      "srcLines": 20
+    },
+    {
+      "id": "nodeca__js-yaml__480",
+      "repo": "nodeca/js-yaml",
+      "pr": 480,
+      "url": "https://github.com/nodeca/js-yaml/pull/480",
+      "title": "Fix possible code execution in (already unsafe) load()",
+      "parentSha": "9d4ce5e2895365c943d2bdf7e7c8ac1be3ec51a3",
+      "fixSha": "b2f9e882397660da37c5c5bb92e8ccc7bb9eb668",
+      "srcFiles": [
+        "lib/js-yaml/loader.js"
+      ],
+      "testFiles": [
+        "test/issues/0480.js"
+      ],
+      "srcLines": 19
+    },
+    {
+      "id": "yargs__yargs-parser__584",
+      "repo": "yargs/yargs-parser",
+      "pr": 584,
+      "url": "https://github.com/yargs/yargs-parser/pull/584",
+      "title": "fix: do not automatically convert hex arguments to numbers if larger than MAX_SAFE_INTEGER",
+      "parentSha": "f13101345b245764586fb523a5338f0a33d69f16",
+      "fixSha": "cd9807bd36343ae565fed0a463b4679a4183fd8d",
+      "srcFiles": [
+        "lib/yargs-parser.ts"
+      ],
+      "testFiles": [
+        "test/yargs-parser.mjs"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "yargs__yargs-parser__576",
+      "repo": "yargs/yargs-parser",
+      "pr": 576,
+      "url": "https://github.com/yargs/yargs-parser/pull/576",
+      "title": "fix: an array option followed by an equals and no value is now processed correctly. e.g. -a= --arr=",
+      "parentSha": "495259fb3d3af0bed01daac5136eb76461dfb709",
+      "fixSha": "667550d9872a8d8911c2e0ffc3cff035dedeb1b7",
+      "srcFiles": [
+        "lib/yargs-parser.ts"
+      ],
+      "testFiles": [
+        "test/yargs-parser.mjs"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "yargs__yargs-parser__19",
+      "repo": "yargs/yargs-parser",
+      "pr": 19,
+      "url": "https://github.com/yargs/yargs-parser/pull/19",
+      "title": "Fix issue with numeric character in group of options",
+      "parentSha": "3976d66c079c10bf1d22e7d6522bd78ef4f8b8a5",
+      "fixSha": "f743236743577798d95bd5c18d25abaa9b370002",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/yargs-parser.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "yargs__yargs-parser__509",
+      "repo": "yargs/yargs-parser",
+      "pr": 509,
+      "url": "https://github.com/yargs/yargs-parser/pull/509",
+      "title": "fix: unknown-options-as-args should treat negated boolean as unknown when boolean-negation:false",
+      "parentSha": "c58adb0af4316a99241f9e341d23653215041586",
+      "fixSha": "b82ba0f90d7e7eaac404a77ed6675d8d3fbda5f3",
+      "srcFiles": [
+        "lib/yargs-parser.ts"
+      ],
+      "testFiles": [
+        "test/yargs-parser.mjs"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "yargs__yargs-parser__568",
+      "repo": "yargs/yargs-parser",
+      "pr": 568,
+      "url": "https://github.com/yargs/yargs-parser/pull/568",
+      "title": "Fix short and double dash",
+      "parentSha": "117417d935ab6ac1abae948f831ce1db84082cf8",
+      "fixSha": "6b2b58e85d0fb9c64e17aa01f65d1ceaa9153f7a",
+      "srcFiles": [
+        "lib/yargs-parser.ts"
+      ],
+      "testFiles": [
+        "test/browser/yargs-test.cjs",
+        "test/deno/yargs-test.ts",
+        "test/fixtures/settings.cjs",
+        "test/string-utils.mjs",
+        "test/yargs-parser.mjs"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "yargs__yargs-parser__541",
+      "repo": "yargs/yargs-parser",
+      "pr": 541,
+      "url": "https://github.com/yargs/yargs-parser/pull/541",
+      "title": "fix: parse short option with trailing equals and empty value (-o=) as empty string",
+      "parentSha": "add38aafb96709e8eeecdc86b825419b3f1d5f96",
+      "fixSha": "aa386be666df974a127904020c61b9febc10301f",
+      "srcFiles": [
+        "lib/yargs-parser.ts"
+      ],
+      "testFiles": [
+        "test/yargs-parser.mjs"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "pillarjs__path-to-regexp__456",
+      "repo": "pillarjs/path-to-regexp",
+      "pr": 456,
+      "url": "https://github.com/pillarjs/path-to-regexp/pull/456",
+      "title": "Fix stringify lookahead across empty text tokens",
+      "parentSha": "8877f41873e37a30258d3935feaf1d2679321735",
+      "fixSha": "7dd6f8f7bd63ae8bffca0968144508228dc61729",
+      "srcFiles": [
+        "src/index.ts"
+      ],
+      "testFiles": [
+        "src/index.spec.ts"
+      ],
+      "srcLines": 27
+    },
+    {
+      "id": "pillarjs__path-to-regexp__445",
+      "repo": "pillarjs/path-to-regexp",
+      "pr": 445,
+      "url": "https://github.com/pillarjs/path-to-regexp/pull/445",
+      "title": "Fix stringify of param names with control characters",
+      "parentSha": "b42b3d01cfb23bdb538b8e0f24905b4938d26665",
+      "fixSha": "bd12a33e7e18c994e9cf0f7e6175fcd0ba41db22",
+      "srcFiles": [
+        "src/index.ts"
+      ],
+      "testFiles": [
+        "src/cases.spec.ts"
+      ],
+      "srcLines": 15
+    },
+    {
+      "id": "pillarjs__path-to-regexp__448",
+      "repo": "pillarjs/path-to-regexp",
+      "pr": 448,
+      "url": "https://github.com/pillarjs/path-to-regexp/pull/448",
+      "title": "fix: reject wildcard array that compiles to an empty path",
+      "parentSha": "c83a925ba75a4f75e035805b9ea9c46bd33d3a35",
+      "fixSha": "b42b3d01cfb23bdb538b8e0f24905b4938d26665",
+      "srcFiles": [
+        "src/index.ts"
+      ],
+      "testFiles": [
+        "src/cases.spec.ts",
+        "src/index.spec.ts"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "pillarjs__path-to-regexp__444",
+      "repo": "pillarjs/path-to-regexp",
+      "pr": 444,
+      "url": "https://github.com/pillarjs/path-to-regexp/pull/444",
+      "title": "fix: reject an empty-string param in compile",
+      "parentSha": "cbf30259e6d34d6135f9e7dbaa3371e7188f9936",
+      "fixSha": "c83a925ba75a4f75e035805b9ea9c46bd33d3a35",
+      "srcFiles": [
+        "src/index.ts"
+      ],
+      "testFiles": [
+        "src/cases.spec.ts",
+        "src/index.spec.ts"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "pillarjs__path-to-regexp__261",
+      "repo": "pillarjs/path-to-regexp",
+      "pr": 261,
+      "url": "https://github.com/pillarjs/path-to-regexp/pull/261",
+      "title": "Fix the invalid matching of the \":name*\" parameter",
+      "parentSha": "b45871bb2e844d6ec05f13ddb76dceb52ac6d8c1",
+      "fixSha": "762bc6b0d637874e4dba04e9d21e4ce9c4c1bcf3",
+      "srcFiles": [
+        "src/index.ts"
+      ],
+      "testFiles": [
+        "src/index.spec.ts"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "expressjs__body-parser__781",
+      "repo": "expressjs/body-parser",
+      "pr": 781,
+      "url": "https://github.com/expressjs/body-parser/pull/781",
+      "title": "fix: handle premature closure of compressed requests",
+      "parentSha": "db2d4a068385b52cea1dd33a59948f0784699388",
+      "fixSha": "9db6218536cffc8405c35c2665b45521eb8fd78c",
+      "srcFiles": [
+        "lib/read.js"
+      ],
+      "testFiles": [
+        "test/json.js",
+        "test/raw.js",
+        "test/text.js",
+        "test/urlencoded.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "expressjs__body-parser__698",
+      "repo": "expressjs/body-parser",
+      "pr": 698,
+      "url": "https://github.com/expressjs/body-parser/pull/698",
+      "title": "fix: improve limit option validation",
+      "parentSha": "f644408dd10e2a0d9c137480076346981cb0a46f",
+      "fixSha": "2322e111cc321413ec2b7b76d01be533d3de9d7d",
+      "srcFiles": [
+        "lib/utils.js"
+      ],
+      "testFiles": [
+        "test/utils.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "expressjs__body-parser__542",
+      "repo": "expressjs/body-parser",
+      "pr": 542,
+      "url": "https://github.com/expressjs/body-parser/pull/542",
+      "title": "fix: remove brotli support check",
+      "parentSha": "f316637ef863cca5a8ca3369694c79830aa9a462",
+      "fixSha": "cd985a855405abd66c33bd33d941fc6ff7a7826e",
+      "srcFiles": [
+        "lib/read.js"
+      ],
+      "testFiles": [
+        "test/json.js",
+        "test/raw.js",
+        "test/text.js",
+        "test/urlencoded.js"
+      ],
+      "srcLines": 14
+    },
+    {
+      "id": "expressjs__express__7509",
+      "repo": "expressjs/express",
+      "pr": 7509,
+      "url": "https://github.com/expressjs/express/pull/7509",
+      "title": "docs: fix pass-through typos",
+      "parentSha": "2717ae3cbf2bdc3f946d22ea6a4e0b5bd438b87b",
+      "fixSha": "9efc29e280018dafc1f0617f3a3d28f4e463b7be",
+      "srcFiles": [
+        "lib/response.js"
+      ],
+      "testFiles": [
+        "test/app.router.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "expressjs__express__7459",
+      "repo": "expressjs/express",
+      "pr": 7459,
+      "url": "https://github.com/expressjs/express/pull/7459",
+      "title": "fix(res.send): preserve ETag generation with Transfer-Encoding",
+      "parentSha": "3ce6d0eb86e9d93529ff3191c6bb5db8ce6e72c8",
+      "fixSha": "9a34acf03cb818ff3f8bc40e44176e277a25cbb9",
+      "srcFiles": [
+        "lib/response.js"
+      ],
+      "testFiles": [
+        "test/res.send.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "expressjs__express__5555",
+      "repo": "expressjs/express",
+      "pr": 5555,
+      "url": "https://github.com/expressjs/express/pull/5555",
+      "title": "fix #5554 passing URL instances with new location encoding",
+      "parentSha": "a1fa90fcea7d8e844e1c9938ad095d62669c3abd",
+      "fixSha": "116f69a4d11f580d098df0005e1ab3cadb5b5195",
+      "srcFiles": [
+        "lib/response.js"
+      ],
+      "testFiles": [
+        "test/res.location.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "expressjs__express__4893",
+      "repo": "expressjs/express",
+      "pr": 4893,
+      "url": "https://github.com/expressjs/express/pull/4893",
+      "title": "fix(res.send): add Content-Length header only if Transfer-Encoding is not present",
+      "parentSha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+      "fixSha": "18e5985b8a9d5e8423db0a9121f22bdaecd5b120",
+      "srcFiles": [
+        "lib/response.js"
+      ],
+      "testFiles": [
+        "test/res.send.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "expressjs__express__7181",
+      "repo": "expressjs/express",
+      "pr": 7181,
+      "url": "https://github.com/expressjs/express/pull/7181",
+      "title": "fix: restore array parsing for req.query repeated keys (#7147)",
+      "parentSha": "d39e8ad1778a0b8a606a5a7b17096d0cc5ec722d",
+      "fixSha": "8d09bfe6d88983da5c3e12cfdd54782c4dc675db",
+      "srcFiles": [
+        "lib/utils.js"
+      ],
+      "testFiles": [
+        "test/req.query.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "expressjs__multer__1481",
+      "repo": "expressjs/multer",
+      "pr": 1481,
+      "url": "https://github.com/expressjs/multer/pull/1481",
+      "title": "fix: allow a field value exactly at the fieldSize limit",
+      "parentSha": "6dac92f65503c188168bf5e0a9115a63598c4f10",
+      "fixSha": "7661ce786485a1363801588206967accf796e1df",
+      "srcFiles": [
+        "lib/make-middleware.js"
+      ],
+      "testFiles": [
+        "test/error-handling.js"
+      ],
+      "srcLines": 49
+    },
+    {
+      "id": "expressjs__multer__1489",
+      "repo": "expressjs/multer",
+      "pr": 1489,
+      "url": "https://github.com/expressjs/multer/pull/1489",
+      "title": "fix: don't add a failed upload to the abort cleanup list",
+      "parentSha": "dd9f0628e1288046b0f6a3c81f4aa13aa70622a4",
+      "fixSha": "6dac92f65503c188168bf5e0a9115a63598c4f10",
+      "srcFiles": [
+        "lib/make-middleware.js"
+      ],
+      "testFiles": [
+        "test/abort-storage-error-cleanup.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "expressjs__multer__1473",
+      "repo": "expressjs/multer",
+      "pr": 1473,
+      "url": "https://github.com/expressjs/multer/pull/1473",
+      "title": "fix: decode escaped field names, not just filenames",
+      "parentSha": "2661325ba8ca2a72b7fb554b63d2df51da9290c4",
+      "fixSha": "bc3f72d5edaa19b993771348e3fb47b366316a88",
+      "srcFiles": [
+        "lib/make-middleware.js"
+      ],
+      "testFiles": [
+        "test/fieldname-decoding.js"
+      ],
+      "srcLines": 15
+    },
+    {
+      "id": "expressjs__multer__1478",
+      "repo": "expressjs/multer",
+      "pr": 1478,
+      "url": "https://github.com/expressjs/multer/pull/1478",
+      "title": "fix: report the decoded filename on LIMIT_FILE_SIZE",
+      "parentSha": "bc3f72d5edaa19b993771348e3fb47b366316a88",
+      "fixSha": "02f6e8265b6bf6b6921a819db3b84276efa03ed2",
+      "srcFiles": [
+        "lib/make-middleware.js"
+      ],
+      "testFiles": [
+        "test/filename-decoding.js"
+      ],
+      "srcLines": 12
+    },
+    {
+      "id": "expressjs__multer__1480",
+      "repo": "expressjs/multer",
+      "pr": 1480,
+      "url": "https://github.com/expressjs/multer/pull/1480",
+      "title": "fix: reserve the maxCount slot before yielding to an async fileFilter",
+      "parentSha": "fcf95006d7bac5396ea8e8d24485d637f069134c",
+      "fixSha": "74b4ac06f03dad45f412d804312d9151f18c928c",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/maxcount-async-filefilter.js"
+      ],
+      "srcLines": 17
+    },
+    {
+      "id": "expressjs__multer__1479",
+      "repo": "expressjs/multer",
+      "pr": 1479,
+      "url": "https://github.com/expressjs/multer/pull/1479",
+      "title": "fix: wait for the flush descriptor before unlinking on aborted uploads",
+      "parentSha": "5434bb4b5f7b5f389da45c7ed853198b4869e572",
+      "fixSha": "fcf95006d7bac5396ea8e8d24485d637f069134c",
+      "srcFiles": [
+        "storage/disk.js"
+      ],
+      "testFiles": [
+        "test/abort-flush-fd-race.js"
+      ],
+      "srcLines": 55
+    },
+    {
+      "id": "cheeriojs__cheerio__5485",
+      "repo": "cheeriojs/cheerio",
+      "pr": 5485,
+      "url": "https://github.com/cheeriojs/cheerio/pull/5485",
+      "title": "fix(manipulation): clone Cheerio content in the html() setter for all targets but the last",
+      "parentSha": "1cc073f4c70cc633a1e6dd95e0f1d2ab8235ff26",
+      "fixSha": "5529da460846598380d5f324ca6632a32a5c5083",
+      "srcFiles": [
+        "src/api/manipulation.ts"
+      ],
+      "testFiles": [
+        "src/api/manipulation.spec.ts"
+      ],
+      "srcLines": 35
+    },
+    {
+      "id": "cheeriojs__cheerio__5776",
+      "repo": "cheeriojs/cheerio",
+      "pr": 5776,
+      "url": "https://github.com/cheeriojs/cheerio/pull/5776",
+      "title": "fix(css): do not return inherited Object.prototype members (#5775)",
+      "parentSha": "14fcb2b609a36f3c7921a4eb5c70e0bcaac88b24",
+      "fixSha": "aa952cd0ad3773b701d0687262b068c794f2a2c9",
+      "srcFiles": [
+        "src/api/css.ts"
+      ],
+      "testFiles": [
+        "src/api/css.spec.ts"
+      ],
+      "srcLines": 21
+    },
+    {
+      "id": "cheeriojs__cheerio__5858",
+      "repo": "cheeriojs/cheerio",
+      "pr": 5858,
+      "url": "https://github.com/cheeriojs/cheerio/pull/5858",
+      "title": "fix(manipulation): link cloned nodes so sibling traversal and :first-child work",
+      "parentSha": "d2fb777f6fd5feab3bb30f124d76d263127a545f",
+      "fixSha": "14fcb2b609a36f3c7921a4eb5c70e0bcaac88b24",
+      "srcFiles": [
+        "src/api/manipulation.ts"
+      ],
+      "testFiles": [
+        "src/api/manipulation.spec.ts"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "cheeriojs__cheerio__5563",
+      "repo": "cheeriojs/cheerio",
+      "pr": 5563,
+      "url": "https://github.com/cheeriojs/cheerio/pull/5563",
+      "title": "fix: wrap removed elements",
+      "parentSha": "c64ee59facbad372d3ca80e99ac30afa80b9359a",
+      "fixSha": "8eaa0ebc1e690ae2dc37de4a74bf6c12aeabe947",
+      "srcFiles": [
+        "src/api/manipulation.ts"
+      ],
+      "testFiles": [
+        "src/api/manipulation.spec.ts"
+      ],
+      "srcLines": 38
+    },
+    {
+      "id": "cheeriojs__cheerio__5484",
+      "repo": "cheeriojs/cheerio",
+      "pr": 5484,
+      "url": "https://github.com/cheeriojs/cheerio/pull/5484",
+      "title": "fix(attributes): return option values, not text, from val() on a multiple select",
+      "parentSha": "e56efb750f3f644e5e8776ee14b9a301cbbb02b1",
+      "fixSha": "c64ee59facbad372d3ca80e99ac30afa80b9359a",
+      "srcFiles": [
+        "src/api/attributes.ts"
+      ],
+      "testFiles": [
+        "src/api/attributes.spec.ts"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "cheeriojs__cheerio__5621",
+      "repo": "cheeriojs/cheerio",
+      "pr": 5621,
+      "url": "https://github.com/cheeriojs/cheerio/pull/5621",
+      "title": "fix(attributes): read values from the first matched control",
+      "parentSha": "3a1993ac71f52222a06c5cd3c38b541304f1a42b",
+      "fixSha": "e56efb750f3f644e5e8776ee14b9a301cbbb02b1",
+      "srcFiles": [
+        "src/api/attributes.ts"
+      ],
+      "testFiles": [
+        "src/api/attributes.spec.ts"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "fb55__htmlparser2__2614",
+      "repo": "fb55/htmlparser2",
+      "pr": 2614,
+      "url": "https://github.com/fb55/htmlparser2/pull/2614",
+      "title": "fix(parser): drop the pending tag when an implied close resets the parser",
+      "parentSha": "094dca8ad70302186f7d5f22fe4b03418f07e96a",
+      "fixSha": "48811477e2a683807b1940242768bfa4761b9d78",
+      "srcFiles": [
+        "src/Parser.ts",
+        "src/Tokenizer.ts"
+      ],
+      "testFiles": [
+        "src/Parser.spec.ts"
+      ],
+      "srcLines": 23
+    },
+    {
+      "id": "fb55__htmlparser2__2600",
+      "repo": "fb55/htmlparser2",
+      "pr": 2600,
+      "url": "https://github.com/fb55/htmlparser2/pull/2600",
+      "title": "fix(tokenizer): decode RCDATA entities after < or partial closing tags",
+      "parentSha": "83742c83f05c17b8dddd382c457124c3c95d2c00",
+      "fixSha": "094dca8ad70302186f7d5f22fe4b03418f07e96a",
+      "srcFiles": [
+        "src/Tokenizer.ts"
+      ],
+      "testFiles": [
+        "src/Tokenizer.spec.ts"
+      ],
+      "srcLines": 19
+    },
+    {
+      "id": "fb55__htmlparser2__2604",
+      "repo": "fb55/htmlparser2",
+      "pr": 2604,
+      "url": "https://github.com/fb55/htmlparser2/pull/2604",
+      "title": "fix(parser): close <colgroup> before the next colgroup, section or row",
+      "parentSha": "133f4c6e6b9a6e7a8b7881da7fd23cbf4a09bad4",
+      "fixSha": "2698a205aaa8e1d320a5c3e699002889d429e408",
+      "srcFiles": [
+        "src/Parser.ts"
+      ],
+      "testFiles": [
+        "src/Parser.spec.ts"
+      ],
+      "srcLines": 20
+    },
+    {
+      "id": "fb55__htmlparser2__2596",
+      "repo": "fb55/htmlparser2",
+      "pr": 2596,
+      "url": "https://github.com/fb55/htmlparser2/pull/2596",
+      "title": "fix(tokenizer): drop unfinished tag names like <scr at EOF",
+      "parentSha": "f26cd90d33ac74bdb2850b66bf7f53701b45e0b1",
+      "fixSha": "133f4c6e6b9a6e7a8b7881da7fd23cbf4a09bad4",
+      "srcFiles": [
+        "src/Tokenizer.ts"
+      ],
+      "testFiles": [
+        "src/Tokenizer.spec.ts"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "fb55__htmlparser2__2568",
+      "repo": "fb55/htmlparser2",
+      "pr": 2568,
+      "url": "https://github.com/fb55/htmlparser2/pull/2568",
+      "title": "fix(tokenizer): drop unfinished tags after a closing tag name or slash at EOF",
+      "parentSha": "fd2e61dbad55ddaf8708a74be673b9de5f1b622c",
+      "fixSha": "4428592f40cdb0cae03a0619f3d5ab36a6972c84",
+      "srcFiles": [
+        "src/Tokenizer.ts"
+      ],
+      "testFiles": [
+        "src/Tokenizer.spec.ts"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "fb55__htmlparser2__2542",
+      "repo": "fb55/htmlparser2",
+      "pr": 2542,
+      "url": "https://github.com/fb55/htmlparser2/pull/2542",
+      "title": "fix(stream): preserve byte order when string chunks interrupt decoding",
+      "parentSha": "1765516bdf55f1287c8458ed6dd9c88648d0db73",
+      "fixSha": "1d2f3f1c361bc08fce1000f2dfc5305c8a9b3912",
+      "srcFiles": [
+        "src/WebWritableStream.ts",
+        "src/WritableStream.ts"
+      ],
+      "testFiles": [
+        "src/WebWritableStream.spec.ts",
+        "src/WritableStream.spec.ts"
+      ],
+      "srcLines": 25
+    },
+    {
+      "id": "markedjs__marked__4395",
+      "repo": "markedjs/marked",
+      "pr": 4395,
+      "url": "https://github.com/markedjs/marked/pull/4395",
+      "title": "fix(types): type the receiver of direct walkTokens callbacks",
+      "parentSha": "d006325aac9cfdc54715be2360b9d4b2fc527638",
+      "fixSha": "94c307d2bc9dc3b970c4f675fc34b529a89f61c9",
+      "srcFiles": [
+        "src/Instance.ts",
+        "src/marked.ts"
+      ],
+      "testFiles": [
+        "test/types/walk-tokens.ts"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "markedjs__marked__4399",
+      "repo": "markedjs/marked",
+      "pr": 4399,
+      "url": "https://github.com/markedjs/marked/pull/4399",
+      "title": "fix: walk extension child tokens using the current parse options",
+      "parentSha": "507b647b0c2ce4d574c1c57878a9e705f2d1907e",
+      "fixSha": "75b6610d14ed1e2e65e2d96fd486b4b9644d97f1",
+      "srcFiles": [
+        "src/Instance.ts"
+      ],
+      "testFiles": [
+        "test/unit/marked.test.js"
+      ],
+      "srcLines": 25
+    },
+    {
+      "id": "markedjs__marked__4381",
+      "repo": "markedjs/marked",
+      "pr": 4381,
+      "url": "https://github.com/markedjs/marked/pull/4381",
+      "title": "fix: strip blockquote markers when replaying quoted list continuations",
+      "parentSha": "533e323c2587e10cfe71f5a284c3fac42d54f7d0",
+      "fixSha": "2496cd7476256e12b035b20d75e0f6fd7aa9b21e",
+      "srcFiles": [
+        "src/Tokenizer.ts"
+      ],
+      "testFiles": [
+        "test/specs/redos/quadratic_blockquote_list_lazy.cjs",
+        "test/unit/Lexer.test.js"
+      ],
+      "srcLines": 27
+    },
+    {
+      "id": "markedjs__marked__4371",
+      "repo": "markedjs/marked",
+      "pr": 4371,
+      "url": "https://github.com/markedjs/marked/pull/4371",
+      "title": "fix: isolate standard hooks during nested synchronous parses",
+      "parentSha": "382330e307f7ce89ec7dcd6102e534aea88ae939",
+      "fixSha": "533e323c2587e10cfe71f5a284c3fac42d54f7d0",
+      "srcFiles": [
+        "src/Instance.ts"
+      ],
+      "testFiles": [
+        "test/unit/Hooks.test.js"
+      ],
+      "srcLines": 15
+    },
+    {
+      "id": "markedjs__marked__4367",
+      "repo": "markedjs/marked",
+      "pr": 4367,
+      "url": "https://github.com/markedjs/marked/pull/4367",
+      "title": "fix(cli): handle closed stdout pipes",
+      "parentSha": "70e64a34fa2862b9c7a856da3e6d3a122e630b54",
+      "fixSha": "ba874fb7f7311be5b8a84b80c63274cbb89aa731",
+      "srcFiles": [
+        "bin/main.js"
+      ],
+      "testFiles": [
+        "test/unit/bin.test.js"
+      ],
+      "srcLines": 16
+    },
+    {
+      "id": "markedjs__marked__4362",
+      "repo": "markedjs/marked",
+      "pr": 4362,
+      "url": "https://github.com/markedjs/marked/pull/4362",
+      "title": "fix(cli): show bundled help when man exits unsuccessfully",
+      "parentSha": "83adb8b5686f05f864a00d73561890b08fbcc87f",
+      "fixSha": "70e64a34fa2862b9c7a856da3e6d3a122e630b54",
+      "srcFiles": [
+        "bin/main.js"
+      ],
+      "testFiles": [
+        "test/unit/bin.test.js"
+      ],
+      "srcLines": 21
+    },
+    {
+      "id": "moment__luxon__1790",
+      "repo": "moment/luxon",
+      "pr": 1790,
+      "url": "https://github.com/moment/luxon/pull/1790",
+      "title": "fix(interval): respect endpoint zones in hasSame for empty intervals",
+      "parentSha": "f2e767dbc74f0b037683a362571f6ec26df035db",
+      "fixSha": "aeb7427a8d27f9737bf6d93f836296fe964471de",
+      "srcFiles": [
+        "src/interval.js"
+      ],
+      "testFiles": [
+        "test/interval/info.test.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "moment__luxon__1786",
+      "repo": "moment/luxon",
+      "pr": 1786,
+      "url": "https://github.com/moment/luxon/pull/1786",
+      "title": "Fix lost negative sign in Duration#toFormat when largest unit is zero (signMode negativeLargestOnly)",
+      "parentSha": "781d962d5e77982ba9c51a587915fd2ffd4b29d4",
+      "fixSha": "8a798d11be628373a5f7742391162950e5b222be",
+      "srcFiles": [
+        "src/impl/formatter.js"
+      ],
+      "testFiles": [
+        "test/duration/format.test.js"
+      ],
+      "srcLines": 16
+    },
+    {
+      "id": "moment__luxon__1784",
+      "repo": "moment/luxon",
+      "pr": 1784,
+      "url": "https://github.com/moment/luxon/pull/1784",
+      "title": "fix: avoid exponential notation in Duration#toISO",
+      "parentSha": "d249e0eda7180720e741cab1feaebd9234dc196b",
+      "fixSha": "781d962d5e77982ba9c51a587915fd2ffd4b29d4",
+      "srcFiles": [
+        "src/duration.js"
+      ],
+      "testFiles": [
+        "test/duration/format.test.js"
+      ],
+      "srcLines": 24
+    },
+    {
+      "id": "moment__luxon__1781",
+      "repo": "moment/luxon",
+      "pr": 1781,
+      "url": "https://github.com/moment/luxon/pull/1781",
+      "title": "Fix FixedOffsetZone reporting isValid=true for unsupported inputs",
+      "parentSha": "cb02c9b01abdcfe318a7eaa5ce56ed6f296ea048",
+      "fixSha": "9ae1ab928bab18dae0b1b788ab6aa870805860dc",
+      "srcFiles": [
+        "src/zones/fixedOffsetZone.js"
+      ],
+      "testFiles": [
+        "test/zones/fixedOffset.test.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "moment__luxon__1752",
+      "repo": "moment/luxon",
+      "pr": 1752,
+      "url": "https://github.com/moment/luxon/pull/1752",
+      "title": "fixes for newer v8",
+      "parentSha": "f57f7e4f9c7840e85a5603f1d234e6e88e837670",
+      "fixSha": "90a6edae47921ca7b6c7d9fe12877a8c63e4e49a",
+      "srcFiles": [
+        "jest.config.js",
+        "src/impl/tokenParser.js"
+      ],
+      "testFiles": [
+        "test/datetime/format.test.js",
+        "test/datetime/tokenParse.test.js",
+        "test/interval/format.test.js",
+        "test/setupTests.js"
+      ],
+      "srcLines": 13
+    },
+    {
+      "id": "moment__luxon__1369",
+      "repo": "moment/luxon",
+      "pr": 1369,
+      "url": "https://github.com/moment/luxon/pull/1369",
+      "title": "Fix support for Node.js 18.13+",
+      "parentSha": "c5a6b0a02dff9172da05c8cf06342f696b883b06",
+      "fixSha": "0c50b707dc1a5019e37133f8ffdefb86538fd4a7",
+      "srcFiles": [
+        "src/impl/formatter.js",
+        "src/impl/tokenParser.js"
+      ],
+      "testFiles": [
+        "test/datetime/format.test.js",
+        "test/datetime/toFormat.test.js",
+        "test/datetime/tokenParse.test.js",
+        "test/interval/format.test.js"
+      ],
+      "srcLines": 18
+    },
+    {
+      "id": "chaijs__chai__1919",
+      "repo": "chaijs/chai",
+      "pr": 1919,
+      "url": "https://github.com/chaijs/chai/pull/1919",
+      "title": "fix: reject ordered prefixes longer than the actual iterable",
+      "parentSha": "c7071420591e2b4d874e9669d75ceb0ffb665253",
+      "fixSha": "ff7d86f7271c7af7cad1a9fcc6c4de5f6d1b3cec",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/expect.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "chaijs__chai__1923",
+      "repo": "chaijs/chai",
+      "pr": 1923,
+      "url": "https://github.com/chaijs/chai/pull/1923",
+      "title": "fix: deep equal subset members",
+      "parentSha": "6b66834cb808e385c0eb8c9448cd146e572153f5",
+      "fixSha": "c7071420591e2b4d874e9669d75ceb0ffb665253",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/subset.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "chaijs__chai__1920",
+      "repo": "chaijs/chai",
+      "pr": 1920,
+      "url": "https://github.com/chaijs/chai/pull/1920",
+      "title": "fix: match each key once in exact deep key assertions",
+      "parentSha": "520b98dfb5e6a9228ea6a3b66a43c40cfb931c06",
+      "fixSha": "6b66834cb808e385c0eb8c9448cd146e572153f5",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/expect.js"
+      ],
+      "srcLines": 16
+    },
+    {
+      "id": "chaijs__chai__1917",
+      "repo": "chaijs/chai",
+      "pr": 1917,
+      "url": "https://github.com/chaijs/chai/pull/1917",
+      "title": "fix: respect deep equality in deep.contain.oneOf for arrays",
+      "parentSha": "366827b571aef0641c081bee9f3190a09a5a4ccc",
+      "fixSha": "1fabaeb1ffbeef10e91a630f7d43dd65f1911151",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/expect.js"
+      ],
+      "srcLines": 14
+    },
+    {
+      "id": "chaijs__chai__1916",
+      "repo": "chaijs/chai",
+      "pr": 1916,
+      "url": "https://github.com/chaijs/chai/pull/1916",
+      "title": "fix: compare dates across realms in containSubset",
+      "parentSha": "71a397f80e9c7d64998e59a5795144c689f05482",
+      "fixSha": "366827b571aef0641c081bee9f3190a09a5a4ccc",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/virtual-machines.js"
+      ],
+      "srcLines": 9
+    },
+    {
+      "id": "chaijs__chai__1831",
+      "repo": "chaijs/chai",
+      "pr": 1831,
+      "url": "https://github.com/chaijs/chai/pull/1831",
+      "title": "fix: don't show a misleading diff for ordering assertions",
+      "parentSha": "d61d604ef97e879b90fcd7a91e24b2ba8f0e12f9",
+      "fixSha": "c2f8ca4cc9d72152099cc31b890aa9e1ca63bb7d",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/assert.js",
+        "test/expect.js"
+      ],
+      "srcLines": 28
+    },
+    {
+      "id": "pinojs__pino-pretty__677",
+      "repo": "pinojs/pino-pretty",
+      "pr": 677,
+      "url": "https://github.com/pinojs/pino-pretty/pull/677",
+      "title": "fix: support nested keys in the include filter",
+      "parentSha": "0ebe244e63619f7ec5fd0abb9e89f5038cfd25dd",
+      "fixSha": "ce577713de80fe1ff1b2646aa027d9f2a2aace6f",
+      "srcFiles": [
+        "lib/utils/filter-log.js"
+      ],
+      "testFiles": [
+        "lib/utils/filter-log.test.js"
+      ],
+      "srcLines": 58
+    },
+    {
+      "id": "pinojs__pino-pretty__649",
+      "repo": "pinojs/pino-pretty",
+      "pr": 649,
+      "url": "https://github.com/pinojs/pino-pretty/pull/649",
+      "title": "fix: preserve newlines in messageFormat",
+      "parentSha": "0a26a6701dabe2cd288c830b8bba3bddcea331c7",
+      "fixSha": "ccc5b69b9f8850fb5fcfcc671889a9b817380611",
+      "srcFiles": [
+        "lib/utils/interpret-conditionals.js"
+      ],
+      "testFiles": [
+        "lib/utils/interpret-conditionals.test.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "pinojs__pino-pretty__635",
+      "repo": "pinojs/pino-pretty",
+      "pr": 635,
+      "url": "https://github.com/pinojs/pino-pretty/pull/635",
+      "title": "fix: messageFormat print 0 value",
+      "parentSha": "70c73ea737f02d4670e3c150730ee99734f90c46",
+      "fixSha": "6afb5248cd94365ffb338a8f62002ddda32cd460",
+      "srcFiles": [
+        "lib/utils/prettify-message.js"
+      ],
+      "testFiles": [
+        "lib/utils/prettify-message.test.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "pinojs__pino-pretty__625",
+      "repo": "pinojs/pino-pretty",
+      "pr": 625,
+      "url": "https://github.com/pinojs/pino-pretty/pull/625",
+      "title": "fix: missing `property` on objectColorizer",
+      "parentSha": "6e8bf04dcf28dd3ce94b34953c06c57b667e9905",
+      "fixSha": "f0373559919ae9459283786a3327a202a61b560b",
+      "srcFiles": [
+        "lib/colors.js"
+      ],
+      "testFiles": [
+        "lib/utils/prettify-object.test.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "pinojs__pino-pretty__553",
+      "repo": "pinojs/pino-pretty",
+      "pr": 553,
+      "url": "https://github.com/pinojs/pino-pretty/pull/553",
+      "title": "Add magenta as the color for printed object properties. Fixes suport for `--no-colorizeObjects`",
+      "parentSha": "152ad6327367cfb7dd780fc371b59613e394a424",
+      "fixSha": "cd738ccdaa51653a82f3a0026a99fb5a142e8b7a",
+      "srcFiles": [
+        "bin.js",
+        "lib/colors.js",
+        "lib/utils/prettify-object.js"
+      ],
+      "testFiles": [
+        "lib/utils/prettify-error-log.test.js",
+        "lib/utils/prettify-object.test.js"
+      ],
+      "srcLines": 13
+    },
+    {
+      "id": "pinojs__pino-pretty__538",
+      "repo": "pinojs/pino-pretty",
+      "pr": 538,
+      "url": "https://github.com/pinojs/pino-pretty/pull/538",
+      "title": "fix: unescape \\\\ for levelKey",
+      "parentSha": "163ef0b834c40814add3ed246fe005bd954c7ee5",
+      "fixSha": "2a85c0dcdb72fdc5d63966613ea1436662cd155e",
+      "srcFiles": [
+        "lib/pretty.js"
+      ],
+      "testFiles": [
+        "test/basic.test.js"
+      ],
+      "srcLines": 12
+    },
+    {
+      "id": "fastify__fastify-cors__130",
+      "repo": "fastify/fastify-cors",
+      "pr": 130,
+      "url": "https://github.com/fastify/fastify-cors/pull/130",
+      "title": "fix: cors options pass by promise",
+      "parentSha": "fe1b50b556332352197b3cc33f526025d058c72d",
+      "fixSha": "28133a85e1002435278177a20d6f16e73d353541",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/cors.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "fastify__fastify-cors__142",
+      "repo": "fastify/fastify-cors",
+      "pr": 142,
+      "url": "https://github.com/fastify/fastify-cors/pull/142",
+      "title": "Fix hideOptionsRoute default behavior",
+      "parentSha": "ca5e6069e8a2ff3c4f0731945c7884af8a65394d",
+      "fixSha": "2b846697bd42b96ed498ed9b44cd9beb029a0bd7",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/preflight.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "fastify__fastify-cors__420",
+      "repo": "fastify/fastify-cors",
+      "pr": 420,
+      "url": "https://github.com/fastify/fastify-cors/pull/420",
+      "title": "fix: normalize dynamic origin wildcard arrays",
+      "parentSha": "84c86052712abfd982feea3f874f9ac4df52c616",
+      "fixSha": "59a9ce6b6f6a31354500e969cd7918e6f5e1f810",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/cors.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "fastify__fastify-cors__430",
+      "repo": "fastify/fastify-cors",
+      "pr": 430,
+      "url": "https://github.com/fastify/fastify-cors/pull/430",
+      "title": "fix: skip origin resolution when route disables cors (#428)",
+      "parentSha": "33424f5b3454caea4ad491e4a3304b8da026c38f",
+      "fixSha": "6c5e0f0d4cf5920731ecdd36723e25f87275ab88",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/cors.test.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "fastify__fastify-cors__423",
+      "repo": "fastify/fastify-cors",
+      "pr": 423,
+      "url": "https://github.com/fastify/fastify-cors/pull/423",
+      "title": "fix: preserve header tokens with whitespace preceding commas in vary parser",
+      "parentSha": "a84d816364ca679a580afd7d25679fab393290d3",
+      "fixSha": "115ff7c729769c648f56118383ddf8a41d5a3f82",
+      "srcFiles": [
+        "vary.js"
+      ],
+      "testFiles": [
+        "test/cors.test.js",
+        "test/vary.test.js"
+      ],
+      "srcLines": 35
+    },
+    {
+      "id": "fastify__fastify-cors__152",
+      "repo": "fastify/fastify-cors",
+      "pr": 152,
+      "url": "https://github.com/fastify/fastify-cors/pull/152",
+      "title": "Fix 'isRequestOriginAllowed' returns mixed results when regex is used",
+      "parentSha": "2d6c2721adebc5c28547e7a515c52cce2829d5cd",
+      "fixSha": "dc7ad95270bdcbce9cf03c48ac8eef30c669f96d",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/cors.test.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1080",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1080,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1080",
+      "title": "fix: propagate emptyDir directory read errors",
+      "parentSha": "53a8d1a63c8eb30573110ed0f6528975f98801f0",
+      "fixSha": "f829cc9c1f05eb74c1ddd95fbacf2da87bff8db5",
+      "srcFiles": [
+        "lib/empty/index.js"
+      ],
+      "testFiles": [
+        "lib/empty/__tests__/empty-dir-sync.test.js",
+        "lib/empty/__tests__/empty-dir.test.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1076",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1076,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1076",
+      "title": "Throw EEXIST when ensureSymlink dest is a broken symlink",
+      "parentSha": "62a4e720804aaa45d377d06788e258375cc544fa",
+      "fixSha": "9c2d3c9736f7e7d38216259b45df0b618429661e",
+      "srcFiles": [
+        "lib/ensure/symlink.js"
+      ],
+      "testFiles": [
+        "lib/ensure/__tests__/symlink.test.js"
+      ],
+      "srcLines": 24
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1073",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1073,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1073",
+      "title": "Fix copy/move recursing into source through a symlinked destination ancestor",
+      "parentSha": "726825010ce2b4fef7c46e4e1dd4db914568abe9",
+      "fixSha": "01c0ca6ea81ff9b24239a875aeaa8d787dec5f0c",
+      "srcFiles": [
+        "lib/util/stat.js"
+      ],
+      "testFiles": [
+        "lib/copy/__tests__/copy-prevent-copying-into-itself.test.js",
+        "lib/copy/__tests__/copy-sync-prevent-copying-into-itself.test.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1066",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1066,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1066",
+      "title": "Fix file descriptor leak in `utimesMillisSync`",
+      "parentSha": "a4000d6c9dcd9db8c8f82f7bd966c68710a3d737",
+      "fixSha": "1c248ed4b309072c5e1a14287db6b9e6de14d172",
+      "srcFiles": [
+        "lib/util/utimes.js"
+      ],
+      "testFiles": [
+        "lib/util/__tests__/utimes.test.js"
+      ],
+      "srcLines": 20
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1064",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1064,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1064",
+      "title": "fix(ensureSymlink): resolve relative srcpath correctly when symlink exists",
+      "parentSha": "e2615e501e7b261b832170b3eb7e26c82668b215",
+      "fixSha": "3e65fbe81e565e2cd16a5f0ff1b3d8623610bb7a",
+      "srcFiles": [
+        "lib/ensure/symlink.js"
+      ],
+      "testFiles": [
+        "lib/ensure/__tests__/symlink.test.js"
+      ],
+      "srcLines": 35
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1060",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1060,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1060",
+      "title": "Fix symlink copy failing when source and dest symlinks point to same target",
+      "parentSha": "5023c22431e2341385d6c4b7645bb896d2e477b6",
+      "fixSha": "ddc46f7cb980e5f2cc2174c73342cfe18e875895",
+      "srcFiles": [
+        "lib/copy/copy-sync.js",
+        "lib/copy/copy.js"
+      ],
+      "testFiles": [
+        "lib/copy/__tests__/copy-symlink-same-target.test.js",
+        "lib/copy/__tests__/copy-sync-symlink-same-target.test.js"
+      ],
+      "srcLines": 44
+    },
+    {
+      "id": "node-fetch__node-fetch__1605",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1605,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1605",
+      "title": "fix(headers): don't forward secure headers on protocol change",
+      "parentSha": "50536d1e02ad42bdf262381034805378b98bfa53",
+      "fixSha": "fddad0e7ea3fd6da01cc006fdf0ed304ccdd7990",
+      "srcFiles": [
+        "src/index.js"
+      ],
+      "testFiles": [
+        "test/test.js"
+      ],
+      "srcLines": 16
+    },
+    {
+      "id": "node-fetch__node-fetch__1449",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1449,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1449",
+      "title": "fix(Headers): don't forward secure headers to 3th party",
+      "parentSha": "f2c3d563755d4d357df987fe871607e296463cef",
+      "fixSha": "f5d3cf5e2579cb8f4c76c291871e69696aef8f80",
+      "srcFiles": [
+        "src/index.js",
+        "src/utils/is.js"
+      ],
+      "testFiles": [
+        "test/main.js",
+        "test/utils/server.js"
+      ],
+      "srcLines": 30
+    },
+    {
+      "id": "node-fetch__node-fetch__1268",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1268,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1268",
+      "title": "fix: Pass url string to http.request",
+      "parentSha": "471f08c15c66c52944b883b9ddb539d25fff1fe0",
+      "fixSha": "8b54ab4509b541dadcd2d66aa5cf0995ad54ac15",
+      "srcFiles": [
+        "src/index.js",
+        "src/request.js"
+      ],
+      "testFiles": [
+        "test/main.js",
+        "test/request.js",
+        "test/utils/server.js"
+      ],
+      "srcLines": 36
+    },
+    {
+      "id": "node-fetch__node-fetch__1064",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1064,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1064",
+      "title": "Fix premature close with chunked transfer encoding (Node 10+) and for async iterators in Node 12",
+      "parentSha": "6ee9d3186f8b4bdc4288ccf92f0a776aa17644ae",
+      "fixSha": "8eeeec18c115f7bf2f2b737a72356be34ed7ba02",
+      "srcFiles": [
+        "src/index.js"
+      ],
+      "testFiles": [
+        "test/main.js",
+        "test/utils/server.js"
+      ],
+      "srcLines": 52
+    },
+    {
+      "id": "node-fetch__node-fetch__1599",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1599,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1599",
+      "title": "fix(Headers): don't forward secure headers on protocol change",
+      "parentSha": "bcfb71c7d10da252280d13818daab6925e12c368",
+      "fixSha": "e87b093fd678a9ea39c5b17b2a1bdfc4691eedc7",
+      "srcFiles": [
+        "src/index.js",
+        "src/utils/is.js"
+      ],
+      "testFiles": [
+        "test/main.js"
+      ],
+      "srcLines": 21
+    },
+    {
+      "id": "node-fetch__node-fetch__1542",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1542,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1542",
+      "title": "fix: don't uppercase unknown methods",
+      "parentSha": "c33e393c479392ff201c9c3b69bc2d18b8d88a23",
+      "fixSha": "004b3ac8324e6cdbfb5d04b8bbdc6664ea48fbcf",
+      "srcFiles": [
+        "src/request.js"
+      ],
+      "testFiles": [
+        "test/request.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "micromatch__picomatch__202",
+      "repo": "micromatch/picomatch",
+      "pr": 202,
+      "url": "https://github.com/micromatch/picomatch/pull/202",
+      "title": "fix: allow globstars to match paths containing newlines",
+      "parentSha": "1fc1284b0d7201acc266ca5f585f6800d5d600b9",
+      "fixSha": "838c9d791cbd0e7c92e858f71ae38f6597416c09",
+      "srcFiles": [
+        "lib/parse.js"
+      ],
+      "testFiles": [
+        "test/globstars.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "micromatch__picomatch__181",
+      "repo": "micromatch/picomatch",
+      "pr": 181,
+      "url": "https://github.com/micromatch/picomatch/pull/181",
+      "title": "fix: treat `**` adjacent to a literal as a single star (#99)",
+      "parentSha": "838c9d791cbd0e7c92e858f71ae38f6597416c09",
+      "fixSha": "9fab7bf61913ea334c4203ed321c426cfde44a42",
+      "srcFiles": [
+        "lib/parse.js"
+      ],
+      "testFiles": [
+        "test/issue-related.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "micromatch__picomatch__203",
+      "repo": "micromatch/picomatch",
+      "pr": 203,
+      "url": "https://github.com/micromatch/picomatch/pull/203",
+      "title": "fix: include the backslash in [[:punct:]]",
+      "parentSha": "36bc4615479355c30eac88b60a12e79cdaf892fd",
+      "fixSha": "1fc1284b0d7201acc266ca5f585f6800d5d600b9",
+      "srcFiles": [
+        "lib/constants.js"
+      ],
+      "testFiles": [
+        "test/posix-classes.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "micromatch__picomatch__196",
+      "repo": "micromatch/picomatch",
+      "pr": 196,
+      "url": "https://github.com/micromatch/picomatch/pull/196",
+      "title": "fix: translate POSIX bracket negation by default",
+      "parentSha": "ea09356af3d0de0a7c7c21c6acf2e5ddd500ce97",
+      "fixSha": "ef533d0d80b7481cfdf07e77197469bb6546ffc3",
+      "srcFiles": [
+        "lib/parse.js"
+      ],
+      "testFiles": [
+        "test/brackets.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "micromatch__picomatch__198",
+      "repo": "micromatch/picomatch",
+      "pr": 198,
+      "url": "https://github.com/micromatch/picomatch/pull/198",
+      "title": "fix: handle terminal globstars in parenthesized patterns",
+      "parentSha": "38c6b7aefe50af10cfa978f362120d295d39cfa2",
+      "fixSha": "fdfb1559e4ef761f95c3009c1fd7afceb8830f55",
+      "srcFiles": [
+        "lib/parse.js"
+      ],
+      "testFiles": [
+        "test/issue-related.js"
+      ],
+      "srcLines": 11
+    },
+    {
+      "id": "micromatch__picomatch__199",
+      "repo": "micromatch/picomatch",
+      "pr": 199,
+      "url": "https://github.com/micromatch/picomatch/pull/199",
+      "title": "fix: return complete pattern parts from scan",
+      "parentSha": "9b74f6fc70ed828ea4ef7106833a31428b8d7329",
+      "fixSha": "ada9d3fe9eb5a606bb4f6d87bc5cd7ac87fe63a4",
+      "srcFiles": [
+        "lib/scan.js"
+      ],
+      "testFiles": [
+        "test/api.scan.js"
+      ],
+      "srcLines": 48
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+09:35:37 skip validatorjs__validator.js__2849: install failed (npm, node 22)
+09:36:03 skip yargs__yargs-parser__584: fails at parent, but not with a crash from source
+09:36:05 skip pillarjs__path-to-regexp__456: fails at parent, but not with a crash from source
+09:36:24 skip nodeca__js-yaml__797: fails at parent, but not with a crash from source
+09:36:25 skip iamkun__dayjs__3180: still fails with the fix applied (exit 1)
+09:36:26 skip expressjs__express__7509: tests already pass at parent
+09:36:39 skip expressjs__body-parser__781: fails at parent, but not with a crash from source
+09:36:48 skip cheeriojs__cheerio__5485: fails at parent, but not with a crash from source
+09:36:49 skip fb55__htmlparser2__2614: fails at parent, but not with a crash from source
+09:36:50 skip expressjs__multer__1481: fails at parent, but not with a crash from source
+09:37:03 skip chaijs__chai__1919: fails at parent, but not with a crash from source
+09:37:17 skip pinojs__pino-pretty__677: fails at parent, but not with a crash from source
+09:37:18 skip moment__luxon__1790: fails at parent, but not with a crash from source
+09:37:19 skip markedjs__marked__4395: fails at parent, but not with a crash from source
+09:37:36 skip fastify__fastify-cors__130: fails at parent, but not with a crash from source
+09:37:41 skip jprichardson__node-fs-extra__1080: fails at parent, but not with a crash from source
+09:37:46 skip node-fetch__node-fetch__1605: fails at parent, but not with a crash from source
+09:37:46 skip validatorjs__validator.js__2839: install failed (npm, node 22)
+09:38:15 skip micromatch__picomatch__202: fails at parent, but not with a crash from source
+09:38:15 skip yargs__yargs-parser__576: fails at parent, but not with a crash from source
+09:38:31 skip nodeca__js-yaml__773: fails at parent, but not with a crash from source
+09:38:33 skip expressjs__body-parser__698: fails at parent, but not with a crash from source
+09:38:40 skip pillarjs__path-to-regexp__445: fails at parent, but not with a crash from source
+09:38:41 skip iamkun__dayjs__3016: fails at parent, but not with a crash from source
+09:38:55 skip expressjs__express__7459: fails at parent, but not with a crash from source
+09:39:00 skip fb55__htmlparser2__2600: fails at parent, but not with a crash from source
+09:39:05 skip cheeriojs__cheerio__5776: fails at parent, but not with a crash from source
+09:39:14 skip markedjs__marked__4399: fails at parent, but not with a crash from source
+09:39:25 skip chaijs__chai__1923: fails at parent, but not with a crash from source
+09:39:30 skip moment__luxon__1786: fails at parent, but not with a crash from source
+09:39:39 skip pinojs__pino-pretty__649: fails at parent, but not with a crash from source
+09:39:53 skip jprichardson__node-fs-extra__1076: fails at parent, but not with a crash from source
+09:39:54 skip micromatch__picomatch__181: clone failed
+09:39:55 skip fastify__fastify-cors__142: fails at parent, but not with a crash from source
+09:40:03 skip validatorjs__validator.js__2814: install failed (npm, node 22)
+09:40:22 skip node-fetch__node-fetch__1449: fails at parent, but not with a crash from source
+09:40:44 skip yargs__yargs-parser__19: fails at parent, but not with a crash from source
+09:40:45 skip iamkun__dayjs__3012: fails at parent, but not with a crash from source
+09:41:06 skip nodeca__js-yaml__771: fails at parent, but not with a crash from source
+09:41:08 skip pillarjs__path-to-regexp__448: fails at parent, but not with a crash from source
+09:41:13 skip expressjs__body-parser__542: tests already pass at parent
+09:41:29 LOCK expressjs__express__5555: TypeError: loc.toLowerCase is not a function (1/30)
+09:41:30 skip expressjs__multer__1473: fails at parent, but not with a crash from source
+09:41:33 skip cheeriojs__cheerio__5858: fails at parent, but not with a crash from source
+09:41:43 skip fb55__htmlparser2__2604: fails at parent, but not with a crash from source
+09:41:49 skip markedjs__marked__4381: fails at parent, but not with a crash from source
+09:41:57 skip chaijs__chai__1920: fails at parent, but not with a crash from source
+09:42:05 skip moment__luxon__1784: fails at parent, but not with a crash from source
+09:42:17 skip fastify__fastify-cors__420: fails at parent, but not with a crash from source
+09:42:23 skip pinojs__pino-pretty__635: fails at parent, but not with a crash from source
+09:42:41 skip micromatch__picomatch__203: fails at parent, but not with a crash from source
+09:42:41 skip jprichardson__node-fs-extra__1073: fails at parent, but not with a crash from source
+09:42:49 skip validatorjs__validator.js__2827: install failed (npm, node 22)
+09:43:01 skip expressjs__multer__1489: tests timed out at parent
+09:43:08 skip node-fetch__node-fetch__1268: still fails with the fix applied (exit 146)
+09:43:09 LOCK nodeca__js-yaml__751: YAMLException: missing indentation for block scalar (2:1) (2/30)
+09:43:20 skip iamkun__dayjs__2693: fails at parent, but not with a crash from source
+09:43:30 skip pillarjs__path-to-regexp__444: fails at parent, but not with a crash from source
+09:43:34 skip expressjs__express__4893: fails at parent, but not with a crash from source
+09:43:49 skip cheeriojs__cheerio__5563: fails at parent, but not with a crash from source
+09:43:50 skip expressjs__multer__1478: fails at parent, but not with a crash from source
+09:43:55 skip fb55__htmlparser2__2596: fails at parent, but not with a crash from source
+09:44:08 skip markedjs__marked__4371: fails at parent, but not with a crash from source
+09:44:08 skip yargs__yargs-parser__509: fails at parent, but not with a crash from source
+09:44:13 skip chaijs__chai__1917: fails at parent, but not with a crash from source
+09:44:18 skip moment__luxon__1781: fails at parent, but not with a crash from source
+09:44:29 skip fastify__fastify-cors__430: fails at parent, but not with a crash from source
+09:44:37 skip pinojs__pino-pretty__625: fails at parent, but not with a crash from source
+09:44:40 skip jprichardson__node-fs-extra__1066: fails at parent, but not with a crash from source
+09:44:48 skip validatorjs__validator.js__2822: install failed (npm, node 22)
+09:44:51 skip micromatch__picomatch__196: fails at parent, but not with a crash from source
+09:45:16 skip nodeca__js-yaml__731: fails at parent, but not with a crash from source
+09:45:22 skip node-fetch__node-fetch__1064: fails at parent, but not with a crash from source
+09:45:39 skip iamkun__dayjs__2930: fails at parent, but not with a crash from source
+09:45:43 skip expressjs__express__7181: fails at parent, but not with a crash from source
+09:45:55 skip pillarjs__path-to-regexp__261: fails at parent, but not with a crash from source
+09:46:02 skip expressjs__multer__1480: fails at parent, but not with a crash from source
+09:46:02 skip cheeriojs__cheerio__5484: fails at parent, but not with a crash from source
+09:46:18 skip yargs__yargs-parser__568: fails at parent, but not with a crash from source
+09:46:19 skip markedjs__marked__4367: fails at parent, but not with a crash from source
+09:46:31 skip moment__luxon__1752: fails at parent, but not with a crash from source
+09:46:31 skip chaijs__chai__1916: fails at parent, but not with a crash from source
+09:46:43 skip fb55__htmlparser2__2568: fails at parent, but not with a crash from source
+09:46:45 skip pinojs__pino-pretty__553: fails at parent, but not with a crash from source
+09:46:52 skip fastify__fastify-cors__423: fails at parent, but not with a crash from source
+09:47:00 LOCK jprichardson__node-fs-extra__1064: Error: ENOENT: no such file or directory, stat '../target-1038' (3/30)
+09:47:02 skip validatorjs__validator.js__2825: install failed (npm, node 22)
+09:47:05 skip micromatch__picomatch__198: fails at parent, but not with a crash from source
+09:47:27 skip nodeca__js-yaml__480: fails at parent, but not with a crash from source
+09:47:30 skip node-fetch__node-fetch__1599: fails at parent, but not with a crash from source
+09:47:37 skip iamkun__dayjs__2505: tests already pass at parent
+09:47:50 skip cheeriojs__cheerio__5621: fails at parent, but not with a crash from source
+09:47:51 skip expressjs__multer__1479: fails at parent, but not with a crash from source
+09:48:09 skip markedjs__marked__4362: fails at parent, but not with a crash from source
+09:48:22 skip fb55__htmlparser2__2542: fails at parent, but not with a crash from source
+09:48:30 skip yargs__yargs-parser__541: fails at parent, but not with a crash from source
+09:48:34 skip moment__luxon__1369: fails at parent, but not with a crash from source
+09:48:41 skip chaijs__chai__1831: fails at parent, but not with a crash from source
+09:48:50 skip pinojs__pino-pretty__538: fails at parent, but not with a crash from source
+09:49:11 LOCK jprichardson__node-fs-extra__1060: Error: Cannot copy '/tmp/fs-extra/copy-symlink-same-target/target' to a subdirectory of (4/30)
+09:49:13 skip micromatch__picomatch__199: fails at parent, but not with a crash from source
+09:49:24 skip node-fetch__node-fetch__1542: fails at parent, but not with a crash from source
+09:49:29 skip fastify__fastify-cors__152: fails at parent, but not with a crash from source
+09:49:29 done: 4 locked of 103 replayed
+09:55:20 replaying 71 new candidates from backtest/candidates.crash.json; 4 already locked
+09:55:33 skip validatorjs__validator.js__2416: install failed (npm, node 22)
+09:55:34 skip nodeca__js-yaml__155: fails at parent, but not with a crash from source
+09:55:46 skip yargs__yargs-parser__90: fails at parent, but not with a crash from source
+09:55:53 skip markedjs__marked__4266: fails at parent, but not with a crash from source
+09:55:58 skip iamkun__dayjs__2369: fails at parent, but not with a crash from source
+09:56:03 skip expressjs__multer__1427: fails at parent, but not with a crash from source
+09:56:17 skip chaijs__chai__1878: fails at parent, but not with a crash from source
+09:56:18 skip moment__luxon__1539: fails at parent, but not with a crash from source
+09:56:30 skip pinojs__pino-pretty__46: fails at parent, but not with a crash from source
+09:56:33 LOCK jprichardson__node-fs-extra__955: TypeError: Cannot read properties of undefined (reading 'overwrite') (5/30)
+09:56:43 LOCK micromatch__picomatch__144: TypeError: output.startsWith is not a function (6/30)
+09:56:50 skip axios__axios__10899: fails at parent, but not with a crash from source
+09:57:23 skip jquery__jquery__4766: fails at parent, but not with a crash from source
+09:57:25 skip knex__knex__4289: tests already pass at parent
+09:57:42 skip node-fetch__node-fetch__1019: fails at parent, but not with a crash from source
+09:57:44 skip hapijs__joi__3160: fails at parent, but not with a crash from source
+09:58:09 skip mongodb__node-mongodb-native__4718: fails at parent, but not with a crash from source
+09:58:20 skip validatorjs__validator.js__1777: install failed (npm, node 22)
+09:58:41 skip jquense__yup__1982: fails at parent, but not with a crash from source
+09:58:55 skip nodeca__js-yaml__88: tests already pass at parent
+09:59:12 skip iamkun__dayjs__2334: tests already pass at parent
+09:59:20 skip ajv-validator__ajv__2487: install failed (npm, node 22)
+09:59:20 skip yargs__yargs-parser__167: fails at parent, but not with a crash from source
+09:59:28 skip expressjs__multer__380: fails at parent, but not with a crash from source
+09:59:48 skip chaijs__chai__1893: fails at parent, but not with a crash from source
+09:59:53 skip pinojs__pino-pretty__41: fails at parent, but not with a crash from source
+09:59:56 skip moment__luxon__1026: fails at parent, but not with a crash from source
+10:00:16 skip axios__axios__7276: fails at parent, but not with a crash from source
+10:00:39 skip jquery__jquery__4799: fails at parent, but not with a crash from source
+10:00:55 skip node-fetch__node-fetch__1050: fails at parent, but not with a crash from source
+10:01:13 skip hapijs__joi__2208: tests already pass at parent
+10:01:57 skip knex__knex__5181: install failed (npm, node 22)
+10:02:00 skip mongodb__node-mongodb-native__4711: fails at parent, but not with a crash from source
+10:02:15 skip jquense__yup__1177: fails at parent, but not with a crash from source
+10:02:50 skip immutable-js__immutable-js__2065: fails at parent, but not with a crash from source
+10:02:51 skip yargs__yargs-parser__108: fails at parent, but not with a crash from source
+10:02:51 skip iamkun__dayjs__2175: tests already pass at parent
+10:03:14 skip pinojs__pino-pretty__21: fails at parent, but not with a crash from source
+10:03:16 skip node-fetch__node-fetch__700: clone failed
+10:03:26 skip chaijs__chai__721: fails at parent, but not with a crash from source
+10:03:53 skip moment__luxon__928: fails at parent, but not with a crash from source
+10:03:57 skip jquery__jquery__5106: fails at parent, but not with a crash from source
+10:04:00 skip axios__axios__7260: tests already pass at parent
+10:04:12 skip immutable-js__immutable-js__2235: install failed (npm, node 22)
+10:04:19 skip hapijs__joi__1652: tests already pass at parent
+10:04:50 skip knex__knex__4720: still fails with the fix applied (exit 6)
+10:05:03 skip jquense__yup__950: fails at parent, but not with a crash from source
+10:05:04 skip mongodb__node-mongodb-native__4488: fails at parent, but not with a crash from source
+10:05:22 skip immutable-js__immutable-js__1994: fails at parent, but not with a crash from source
+10:05:30 skip chaijs__chai__823: fails at parent, but not with a crash from source
+10:05:44 skip pinojs__pino-pretty__19: fails at parent, but not with a crash from source
+10:05:52 skip iamkun__dayjs__633: still fails with the fix applied (exit 1)
+10:06:06 skip moment__luxon__633: fails at parent, but not with a crash from source
+10:06:07 skip hapijs__joi__102: tests already pass at parent
+10:06:14 skip jquery__jquery__5120: fails at parent, but not with a crash from source
+10:06:43 skip iamkun__dayjs__76: fails at parent, but not with a crash from source
+10:06:56 skip immutable-js__immutable-js__1368: install failed (yarn, node 22)
+10:07:18 skip pinojs__pino-pretty__11: fails at parent, but not with a crash from source
+10:07:18 skip chaijs__chai__812: fails at parent, but not with a crash from source
+10:07:24 skip moment__luxon__497: install failed (npm, node 22)
+10:07:49 skip jquery__jquery__5139: fails at parent, but not with a crash from source
+10:08:06 skip chaijs__chai__133: fails at parent, but not with a crash from source
+10:08:10 skip immutable-js__immutable-js__1334: install failed (yarn, node 22)
+10:08:18 LOCK moment__luxon__138: TypeError: Cannot read properties of null (reading '1') (7/30)
+10:08:53 skip jquery__jquery__4108: fails at parent, but not with a crash from source
+10:09:08 skip axios__axios__10687: still fails with the fix applied (exit 1)
+10:09:08 skip immutable-js__immutable-js__1319: install failed (yarn, node 22)
+10:09:14 skip chaijs__chai__115: fails at parent, but not with a crash from source
+10:09:23 skip pinojs__pino-pretty__2: fails at parent, but not with a crash from source
+10:09:58 skip immutable-js__immutable-js__1233: install failed (yarn, node 22)
+10:10:19 skip immutable-js__immutable-js__1226: install failed (yarn, node 22)
+10:10:19 done: 7 locked of 71 replayed
+10:24:37 replaying 60 new candidates from backtest/candidates.crash2.json; 7 already locked
+10:25:02 LOCK winstonjs__winston__2208: TypeError: Cannot destructure property 'message' of 'err' as it is undefined. (8/30)
+10:25:08 LOCK expressjs__session__649: TypeError: Cannot set property data of #<Object> which has only a getter (9/30)
+10:25:16 skip uuidjs__uuid__28: tests already pass at parent
+10:25:22 skip tj__commander.js__2706: fails at parent, but not with a crash from source
+10:25:35 skip nodemailer__nodemailer__1863: fails at parent, but not with a crash from source
+10:25:41 skip browserify__resolve__183: fails at parent, but not with a crash from source
+10:25:49 skip moment__moment__5647: fails at parent, but not with a crash from source
+10:26:03 skip ladjs__supertest__260: fails at parent, but not with a crash from source
+10:26:10 skip yargs__yargs__2322: install failed (npm, node 22)
+10:26:22 skip ladjs__superagent__1154: fails at parent, but not with a crash from source
+10:26:22 skip jashkenas__underscore__3018: fails at parent, but not with a crash from source
+10:26:33 skip caolan__async__420: tests already pass at parent
+10:26:50 skip petkaantonov__bluebird__153: install failed (npm, node 22)
+10:26:56 LOCK eemeli__yaml__29: TypeError: Cannot read properties of null (reading 'value') (10/30)
+10:27:23 skip chimurai__http-proxy-middleware__1163: fails at parent, but not with a crash from source
+10:27:56 skip sindresorhus__got__2258: install failed (npm, node 22)
+10:27:57 skip Automattic__mongoose__16826: fails at parent, but not with a crash from source
+10:28:20 LOCK winstonjs__winston__1961: TypeError: Cannot destructure property 'message' of 'err' as it is undefined. (11/30)
+10:29:03 skip tj__commander.js__2653: fails at parent, but not with a crash from source
+10:29:04 skip acornjs__acorn__900: tests already pass at parent
+10:29:22 skip browserify__resolve__80: fails at parent, but not with a crash from source
+10:29:47 skip moment__moment__4966: fails at parent, but not with a crash from source
+10:30:06 skip yargs__yargs__1988: install failed (npm, node 22)
+10:30:23 skip ladjs__superagent__1510: fails at parent, but not with a crash from source
+10:30:38 skip jashkenas__underscore__2843: fails at parent, but not with a crash from source
+10:30:43 skip caolan__async__200: tests already pass at parent
+10:31:48 skip http-party__node-http-proxy__1050: tests timed out at parent
+10:31:53 skip Automattic__mongoose__16820: fails at parent, but not with a crash from source
+10:32:15 skip websockets__ws__2231: tests timed out at parent
+10:32:37 skip winstonjs__winston__1234: fails at parent, but not with a crash from source
+10:32:38 skip sindresorhus__got__2367: install failed (npm, node 22)
+10:32:48 skip chimurai__http-proxy-middleware__517: fails at parent, but not with a crash from source
+10:33:05 LOCK yargs__yargs__1376: TypeError: config.hasOwnProperty is not a function (12/30)
+10:33:18 skip ladjs__superagent__1124: fails at parent, but not with a crash from source
+10:33:32 skip jashkenas__underscore__2779: fails at parent, but not with a crash from source
+10:33:53 skip tj__commander.js__2270: fails at parent, but not with a crash from source
+10:34:03 skip sindresorhus__got__1491: install failed (npm, node 22)
+10:34:54 skip Automattic__mongoose__16764: fails at parent, but not with a crash from source
+10:34:54 skip tj__commander.js__2055: fails at parent, but not with a crash from source
+10:35:18 skip yargs__yargs__908: tests already pass at parent
+10:35:23 skip ladjs__superagent__1029: fails at parent, but not with a crash from source
+10:36:13 skip websockets__ws__1980: tests timed out at parent
+10:36:26 skip Automattic__mongoose__16744: fails at parent, but not with a crash from source
+10:36:34 skip websockets__ws__810: install failed (npm, node 22)
+10:36:53 skip sindresorhus__got__1448: install failed (npm, node 22)
+10:37:02 skip tj__commander.js__1928: tests already pass at parent
+10:37:03 skip yargs__yargs__907: tests already pass at parent
+10:37:08 skip ladjs__superagent__216: fails at parent, but not with a crash from source
+10:37:46 skip tj__commander.js__1930: tests already pass at parent
+10:38:10 skip Automattic__mongoose__16629: fails at parent, but not with a crash from source
+10:38:16 skip websockets__ws__1742: tests timed out at parent
+10:38:24 skip sindresorhus__got__917: install failed (npm, node 22)
+10:38:49 skip sindresorhus__got__767: fails at parent, but not with a crash from source
+10:38:54 skip sindresorhus__got__651: fails at parent, but not with a crash from source
+10:39:08 skip Automattic__mongoose__16616: fails at parent, but not with a crash from source
+10:39:13 skip tj__commander.js__1275: fails at parent, but not with a crash from source
+10:39:27 skip tj__commander.js__1165: fails at parent, but not with a crash from source
+10:39:54 skip Automattic__mongoose__16600: fails at parent, but not with a crash from source
+10:39:55 skip sindresorhus__got__514: fails at parent, but not with a crash from source
+10:40:27 skip Automattic__mongoose__16483: fails at parent, but not with a crash from source
+10:40:27 done: 12 locked of 60 replayed

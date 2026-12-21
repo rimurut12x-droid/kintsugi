@@ -1,0 +1,999 @@
+{
+  "lockedAt": "2026-12-21T10:40:27Z",
+  "bugs": [
+    {
+      "id": "expressjs__express__5555",
+      "repo": "expressjs/express",
+      "pr": 5555,
+      "url": "https://github.com/expressjs/express/pull/5555",
+      "title": "fix #5554 passing URL instances with new location encoding",
+      "parentSha": "a1fa90fcea7d8e844e1c9938ad095d62669c3abd",
+      "fixSha": "116f69a4d11f580d098df0005e1ab3cadb5b5195",
+      "srcFiles": [
+        "lib/response.js"
+      ],
+      "testFiles": [
+        "test/res.location.js"
+      ],
+      "srcLines": 2,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "loc.toLowerCase is not a function",
+        "frames": [
+          {
+            "file": "lib/response.js",
+            "fn": "ServerResponse.location",
+            "line": 915
+          },
+          {
+            "file": "test/res.location.js",
+            "fn": null,
+            "line": 154
+          },
+          {
+            "file": "lib/router/layer.js",
+            "fn": "Layer.handle [as handle_request]",
+            "line": 95
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "trim_prefix",
+            "line": 328
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": null,
+            "line": 286
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "Function.process_params",
+            "line": 346
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "next",
+            "line": 280
+          },
+          {
+            "file": "lib/middleware/init.js",
+            "fn": "expressInit",
+            "line": 40
+          },
+          {
+            "file": "lib/router/layer.js",
+            "fn": "Layer.handle [as handle_request]",
+            "line": 95
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "trim_prefix",
+            "line": 328
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": null,
+            "line": 286
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "Function.process_params",
+            "line": 346
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "next",
+            "line": 280
+          },
+          {
+            "file": "lib/middleware/query.js",
+            "fn": "query",
+            "line": 45
+          },
+          {
+            "file": "lib/router/layer.js",
+            "fn": "Layer.handle [as handle_request]",
+            "line": 95
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "trim_prefix",
+            "line": 328
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": null,
+            "line": 286
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "Function.process_params",
+            "line": 346
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "next",
+            "line": 280
+          },
+          {
+            "file": "lib/router/index.js",
+            "fn": "Function.handle",
+            "line": 175
+          },
+          {
+            "file": "lib/application.js",
+            "fn": "Function.handle",
+            "line": 181
+          },
+          {
+            "file": "lib/express.js",
+            "fn": "Server.app",
+            "line": 39
+          },
+          {
+            "file": "node:events",
+            "fn": "Server.emit",
+            "line": 519
+          },
+          {
+            "file": "node:_http_server",
+            "fn": "parserOnIncoming",
+            "line": 1199
+          },
+          {
+            "file": "node:_http_common",
+            "fn": "HTTPParser.parserOnHeadersComplete",
+            "line": 125
+          },
+          {
+            "file": "test/res.location.js",
+            "fn": "Context.<anonymous>",
+            "line": 159
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          },
+          {
+            "file": "node_modules/supertest/lib/test.js",
+            "fn": "Test._assertHeader",
+            "line": 224
+          },
+          {
+            "file": "node_modules/supertest/lib/test.js",
+            "fn": null,
+            "line": 308
+          },
+          {
+            "file": "node_modules/supertest/lib/test.js",
+            "fn": "Test._assertFunction",
+            "line": 285
+          },
+          {
+            "file": "node_modules/supertest/lib/test.js",
+            "fn": "Test.assert",
+            "line": 164
+          },
+          {
+            "file": "node_modules/supertest/lib/test.js",
+            "fn": "Server.localAssert",
+            "line": 120
+          },
+          {
+            "file": "node:events",
+            "fn": "Object.onceWrapper",
+            "line": 633
+          },
+          {
+            "file": "node:events",
+            "fn": "Server.emit",
+            "line": 519
+          },
+          {
+            "file": "node:net",
+            "fn": "emitCloseNT",
+            "line": 2420
+          },
+          {
+            "file": "node:internal/process/task_queues",
+            "fn": "process.processTicksAndRejections",
+            "line": 88
+          }
+        ]
+      }
+    },
+    {
+      "id": "nodeca__js-yaml__751",
+      "repo": "nodeca/js-yaml",
+      "pr": 751,
+      "url": "https://github.com/nodeca/js-yaml/pull/751",
+      "title": "Revert \"fix: throw error on zero-indentation block scalar (close #280)\"",
+      "parentSha": "3d7d34aeb2bc27dc386dc5ace6d5600c5ac1d67a",
+      "fixSha": "9996738a477270310b6d7e6303a65aecfa4dcec7",
+      "srcFiles": [
+        "lib/loader.js"
+      ],
+      "testFiles": [
+        "test/issues/0144.js"
+      ],
+      "srcLines": 7,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "YAMLException",
+        "message": "missing indentation for block scalar (2:1)",
+        "frames": [
+          {
+            "file": "lib/loader.js",
+            "fn": "generateError",
+            "line": 199
+          },
+          {
+            "file": "lib/loader.js",
+            "fn": "throwError",
+            "line": 203
+          },
+          {
+            "file": "lib/loader.js",
+            "fn": "readBlockScalar",
+            "line": 909
+          },
+          {
+            "file": "lib/loader.js",
+            "fn": "composeNode",
+            "line": 1458
+          },
+          {
+            "file": "lib/loader.js",
+            "fn": "readDocument",
+            "line": 1638
+          },
+          {
+            "file": "lib/loader.js",
+            "fn": "loadDocuments",
+            "line": 1701
+          },
+          {
+            "file": "lib/loader.js",
+            "fn": "Object.load",
+            "line": 1727
+          },
+          {
+            "file": "test/issues/0144.js",
+            "fn": "Context.<anonymous>",
+            "line": 9
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1064",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1064,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1064",
+      "title": "fix(ensureSymlink): resolve relative srcpath correctly when symlink exists",
+      "parentSha": "e2615e501e7b261b832170b3eb7e26c82668b215",
+      "fixSha": "3e65fbe81e565e2cd16a5f0ff1b3d8623610bb7a",
+      "srcFiles": [
+        "lib/ensure/symlink.js"
+      ],
+      "testFiles": [
+        "lib/ensure/__tests__/symlink.test.js"
+      ],
+      "srcLines": 35,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "Error",
+        "message": "ENOENT: no such file or directory, stat '../target-1038'",
+        "frames": [
+          {
+            "file": "node:fs",
+            "fn": "Object.statSync",
+            "line": 1746
+          },
+          {
+            "file": "node_modules/graceful-fs/polyfills.js",
+            "fn": "Object.statSync",
+            "line": 319
+          },
+          {
+            "file": "lib/ensure/symlink.js",
+            "fn": "createSymlinkSync",
+            "line": 49
+          },
+          {
+            "file": "lib/ensure/__tests__/symlink.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 394
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1060",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1060,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1060",
+      "title": "Fix symlink copy failing when source and dest symlinks point to same target",
+      "parentSha": "5023c22431e2341385d6c4b7645bb896d2e477b6",
+      "fixSha": "ddc46f7cb980e5f2cc2174c73342cfe18e875895",
+      "srcFiles": [
+        "lib/copy/copy-sync.js",
+        "lib/copy/copy.js"
+      ],
+      "testFiles": [
+        "lib/copy/__tests__/copy-symlink-same-target.test.js",
+        "lib/copy/__tests__/copy-sync-symlink-same-target.test.js"
+      ],
+      "srcLines": 44,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "Error",
+        "message": "Cannot copy '/tmp/fs-extra/copy-symlink-same-target/target' to a subdirectory of itself, '/tmp/fs-extra/copy-symlink-same-target/target'.",
+        "frames": [
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "onLink",
+            "line": 160
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": null,
+            "line": 128
+          },
+          {
+            "file": "lib/util/async.js",
+            "fn": "asyncIteratorConcurrentProcess",
+            "line": 18
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "onDir",
+            "line": 118
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "Object.copy",
+            "line": 43
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "onLink",
+            "line": 160
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": null,
+            "line": 128
+          },
+          {
+            "file": "lib/util/async.js",
+            "fn": "asyncIteratorConcurrentProcess",
+            "line": 18
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "onDir",
+            "line": 118
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "Object.copy",
+            "line": 43
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "onLink",
+            "line": 160
+          },
+          {
+            "file": "lib/copy/copy.js",
+            "fn": "Object.copy",
+            "line": 43
+          },
+          {
+            "file": "lib/copy/__tests__/copy-sync-symlink-same-target.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 61
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          },
+          {
+            "file": "lib/copy/__tests__/copy-sync-symlink-same-target.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 115
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          },
+          {
+            "file": "lib/copy/__tests__/copy-sync-symlink-same-target.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 164
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "jprichardson__node-fs-extra__955",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 955,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/955",
+      "title": "Allow passing undefined opts to move()",
+      "parentSha": "7bb0120cec3690243f86e3eaafd9371aaaeb306a",
+      "fixSha": "5cadd767cc1ffb989abd29f19c23bff56a2a364b",
+      "srcFiles": [
+        "lib/move/move.js"
+      ],
+      "testFiles": [
+        "lib/__tests__/promise.test.js",
+        "lib/move/__tests__/move.test.js"
+      ],
+      "srcLines": 2,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'overwrite')",
+        "frames": [
+          {
+            "file": "lib/move/move.js",
+            "fn": "Object.move",
+            "line": 17
+          },
+          {
+            "file": "node_modules/universalify/index.js",
+            "fn": "Object.move",
+            "line": 5
+          },
+          {
+            "file": "lib/move/__tests__/move.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 292
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          },
+          {
+            "file": "lib/move/move.js",
+            "fn": "Object.move",
+            "line": 17
+          },
+          {
+            "file": "node_modules/universalify/index.js",
+            "fn": null,
+            "line": 9
+          },
+          {
+            "file": "node_modules/universalify/index.js",
+            "fn": "Object.move",
+            "line": 7
+          },
+          {
+            "file": "lib/move/__tests__/move.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 307
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "micromatch__picomatch__144",
+      "repo": "micromatch/picomatch",
+      "pr": 144,
+      "url": "https://github.com/micromatch/picomatch/pull/144",
+      "title": "fix: exception when glob pattern contains `constructor`",
+      "parentSha": "bf6a33bd3db990edfbfd20b3b160eed926cd07dd",
+      "fixSha": "cc761526c226ba919ae54d8cfa6227d7cceeed96",
+      "srcFiles": [
+        "lib/constants.js"
+      ],
+      "testFiles": [
+        "test/malicious.js"
+      ],
+      "srcLines": 1,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "output.startsWith is not a function",
+        "frames": [
+          {
+            "file": "lib/utils.js",
+            "fn": "exports.removePrefix",
+            "line": 45
+          },
+          {
+            "file": "lib/parse.js",
+            "fn": "parse",
+            "line": 129
+          },
+          {
+            "file": "lib/picomatch.js",
+            "fn": "picomatch.makeRe",
+            "line": 297
+          },
+          {
+            "file": "lib/picomatch.js",
+            "fn": "picomatch",
+            "line": 54
+          },
+          {
+            "file": "lib/picomatch.js",
+            "fn": "picomatch.isMatch",
+            "line": 182
+          },
+          {
+            "file": "test/malicious.js",
+            "fn": "Context.<anonymous>",
+            "line": 34
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "moment__luxon__138",
+      "repo": "moment/luxon",
+      "pr": 138,
+      "url": "https://github.com/moment/luxon/pull/138",
+      "title": "fix #124: return undefined from min/max if called with no argument",
+      "parentSha": "8445647d0741c0b5eaa55ff559fce61c30b76dbe",
+      "fixSha": "5cf0fb97ef93136191a5a7e2ce8b4f82640fd77d",
+      "srcFiles": [
+        "src/datetime.js",
+        "src/impl/util.js"
+      ],
+      "testFiles": [
+        "test/datetime/many.test.js"
+      ],
+      "srcLines": 7,
+      "node": "22",
+      "pm": "npm",
+      "runner": "jest",
+      "error": {
+        "type": "TypeError",
+        "message": "Cannot read properties of null (reading '1')",
+        "frames": [
+          {
+            "file": "src/impl/util.js",
+            "fn": "Function.bestBy",
+            "line": 55
+          },
+          {
+            "file": "src/datetime.js",
+            "fn": "Function.min",
+            "line": 1931
+          },
+          {
+            "file": "test/datetime/many.test.js",
+            "fn": null,
+            "line": 24
+          },
+          {
+            "file": "node:internal/process/task_queues",
+            "fn": "processTicksAndRejections",
+            "line": 103
+          },
+          {
+            "file": "src/impl/util.js",
+            "fn": "Function.bestBy",
+            "line": 55
+          },
+          {
+            "file": "src/datetime.js",
+            "fn": "Function.max",
+            "line": 1935
+          },
+          {
+            "file": "test/datetime/many.test.js",
+            "fn": null,
+            "line": 56
+          },
+          {
+            "file": "node:internal/process/task_queues",
+            "fn": "processTicksAndRejections",
+            "line": 103
+          }
+        ]
+      }
+    },
+    {
+      "id": "winstonjs__winston__2208",
+      "repo": "winstonjs/winston",
+      "pr": 2208,
+      "url": "https://github.com/winstonjs/winston/pull/2208",
+      "title": "Handle undefined errors in getAllInfo in exception-handler",
+      "parentSha": "a52608c08b93a943d67a55e7d3b0388e6131c6b6",
+      "fixSha": "8769d47a8b23dbda0069e285fbf1cda9e3e9f265",
+      "srcFiles": [
+        "lib/winston/exception-handler.js"
+      ],
+      "testFiles": [
+        "test/unit/winston/exception-handler.test.js"
+      ],
+      "srcLines": 10,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "Cannot destructure property 'message' of 'err' as it is undefined.",
+        "frames": [
+          {
+            "file": "lib/winston/exception-handler.js",
+            "fn": "ExceptionHandler.getAllInfo",
+            "line": 76
+          },
+          {
+            "file": "test/unit/winston/exception-handler.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 112
+          },
+          {
+            "file": "node_modules/mocha/lib/runnable.js",
+            "fn": "callFn",
+            "line": 358
+          },
+          {
+            "file": "node_modules/mocha/lib/runnable.js",
+            "fn": "Runnable.run",
+            "line": 346
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "Runner.runTest",
+            "line": 618
+          },
+          {
+            "file": "test/unit/winston/exception-handler.test.js",
+            "fn": "mocha.Runner.runTest",
+            "line": 23
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": null,
+            "line": 745
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "next",
+            "line": 538
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": null,
+            "line": 548
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "next",
+            "line": 430
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "Immediate.<anonymous>",
+            "line": 516
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "expressjs__session__649",
+      "repo": "expressjs/session",
+      "pr": 649,
+      "url": "https://github.com/expressjs/session/pull/649",
+      "title": "TypeError: Cannot set property data of #<Object> which has only a getter fix",
+      "parentSha": "b1f0984086c8ed15162aa6ce22562ff829bf5ba7",
+      "fixSha": "1e3fc39a3fc3810772dfa00a7535a710042c42aa",
+      "srcFiles": [
+        "session/cookie.js"
+      ],
+      "testFiles": [
+        "test/cookie.js"
+      ],
+      "srcLines": 4,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "Cannot set property data of #<Object> which has only a getter",
+        "frames": [
+          {
+            "file": "session/cookie.js",
+            "fn": "Cookie",
+            "line": 36
+          },
+          {
+            "file": "test/cookie.js",
+            "fn": "Context.<anonymous>",
+            "line": 48
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "eemeli__yaml__29",
+      "repo": "eemeli/yaml",
+      "pr": 29,
+      "url": "https://github.com/eemeli/yaml/pull/29",
+      "title": "fix(merge): no error when key is null",
+      "parentSha": "3b962c9245cb23f10b654c4384f70f96079b691b",
+      "fixSha": "3f5fda1692bfc9816d78485bae3b45d611614126",
+      "srcFiles": [
+        "src/schema/parseMap.js"
+      ],
+      "testFiles": [
+        "__tests__/anchors.js"
+      ],
+      "srcLines": 2,
+      "node": "22",
+      "pm": "npm",
+      "runner": "jest",
+      "error": {
+        "type": "TypeError",
+        "message": "Cannot read properties of null (reading 'value')",
+        "frames": [
+          {
+            "file": "src/schema/parseMap.js",
+            "fn": "Object.parseMap [as resolve]",
+            "line": 25
+          },
+          {
+            "file": "src/schema/index.js",
+            "fn": "Schema.resolveNode",
+            "line": 83
+          },
+          {
+            "file": "src/schema/index.js",
+            "fn": "Schema.resolveNodeWithFallback",
+            "line": 103
+          },
+          {
+            "file": "src/Document.js",
+            "fn": "Document.resolveNode",
+            "line": 334
+          },
+          {
+            "file": "src/Document.js",
+            "fn": null,
+            "line": 115
+          },
+          {
+            "file": "src/Document.js",
+            "fn": "Document.parse",
+            "line": 109
+          },
+          {
+            "file": "src/index.js",
+            "fn": "parseDocument",
+            "line": 25
+          },
+          {
+            "file": "src/index.js",
+            "fn": "Object.parse",
+            "line": 35
+          },
+          {
+            "file": "__tests__/anchors.js",
+            "fn": null,
+            "line": 156
+          },
+          {
+            "file": "node_modules/expect/build/to_throw_matchers.js",
+            "fn": null,
+            "line": 51
+          },
+          {
+            "file": "node_modules/expect/build/index.js",
+            "fn": "Object.throwingMatcher [as toThrow]",
+            "line": 320
+          },
+          {
+            "file": "__tests__/anchors.js",
+            "fn": null,
+            "line": 156
+          },
+          {
+            "file": "node:internal/process/task_queues",
+            "fn": "processTicksAndRejections",
+            "line": 103
+          },
+          {
+            "file": "__tests__/anchors.js",
+            "fn": null,
+            "line": 156
+          },
+          {
+            "file": "node:internal/process/task_queues",
+            "fn": "processTicksAndRejections",
+            "line": 103
+          }
+        ]
+      }
+    },
+    {
+      "id": "winstonjs__winston__1961",
+      "repo": "winstonjs/winston",
+      "pr": 1961,
+      "url": "https://github.com/winstonjs/winston/pull/1961",
+      "title": "fix: handle undefined rejections",
+      "parentSha": "4572c2ab3ba7687a491dd1369a5f02b15eb1e01f",
+      "fixSha": "2299d19b17e330de588580a2c225ca89fa9a65f2",
+      "srcFiles": [
+        "lib/winston/rejection-handler.js"
+      ],
+      "testFiles": [
+        "test/rejection-handler.test.js"
+      ],
+      "srcLines": 10,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "Cannot destructure property 'message' of 'err' as it is undefined.",
+        "frames": [
+          {
+            "file": "lib/winston/rejection-handler.js",
+            "fn": "RejectionHandler.getAllInfo",
+            "line": 77
+          },
+          {
+            "file": "test/rejection-handler.test.js",
+            "fn": "Context.<anonymous>",
+            "line": 112
+          },
+          {
+            "file": "node_modules/mocha/lib/runnable.js",
+            "fn": "callFn",
+            "line": 357
+          },
+          {
+            "file": "node_modules/mocha/lib/runnable.js",
+            "fn": "Runnable.run",
+            "line": 345
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "Runner.runTest",
+            "line": 622
+          },
+          {
+            "file": "test/rejection-handler.test.js",
+            "fn": "mocha.Runner.runTest",
+            "line": 23
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": null,
+            "line": 749
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "next",
+            "line": 542
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": null,
+            "line": 552
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "next",
+            "line": 453
+          },
+          {
+            "file": "node_modules/mocha/lib/runner.js",
+            "fn": "Immediate.<anonymous>",
+            "line": 520
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    },
+    {
+      "id": "yargs__yargs__1376",
+      "repo": "yargs/yargs",
+      "pr": 1376,
+      "url": "https://github.com/yargs/yargs/pull/1376",
+      "title": "fix: tolerate null prototype for config objects with `extends`",
+      "parentSha": "015eeb9eec7f89c74140722c9587e334e6596f82",
+      "fixSha": "3d26d114148118763b37886da32ee2ee2af2d8dc",
+      "srcFiles": [
+        "lib/apply-extends.js"
+      ],
+      "testFiles": [
+        "test/yargs.js"
+      ],
+      "srcLines": 2,
+      "node": "22",
+      "pm": "npm",
+      "runner": "mocha",
+      "error": {
+        "type": "TypeError",
+        "message": "config.hasOwnProperty is not a function",
+        "frames": [
+          {
+            "file": "lib/apply-extends.js",
+            "fn": "applyExtends",
+            "line": 22
+          },
+          {
+            "file": "yargs.js",
+            "fn": "Object.config",
+            "line": 329
+          },
+          {
+            "file": "test/yargs.js",
+            "fn": "Context.<anonymous>",
+            "line": 1297
+          },
+          {
+            "file": "node:internal/timers",
+            "fn": "process.processImmediate",
+            "line": 484
+          }
+        ]
+      }
+    }
+  ]
+}

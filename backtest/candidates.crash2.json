@@ -1,0 +1,1001 @@
+{
+  "foundAt": "2026-12-21T10:24:37Z",
+  "candidates": [
+    {
+      "id": "nodemailer__nodemailer__1863",
+      "repo": "nodemailer/nodemailer",
+      "pr": 1863,
+      "url": "https://github.com/nodemailer/nodemailer/pull/1863",
+      "title": "Throw a configuration error when the SES client is missing",
+      "parentSha": "7f502bee4a6b0386099c66c0a35d92850ec462f7",
+      "fixSha": "4d9c4c966aaca61ff6d7649a1ac0aa0ceac6ef1e",
+      "srcFiles": [
+        "src/ses-transport/index.ts"
+      ],
+      "testFiles": [
+        "test/ses-transport/ses-transport-test.ts"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "winstonjs__winston__2208",
+      "repo": "winstonjs/winston",
+      "pr": 2208,
+      "url": "https://github.com/winstonjs/winston/pull/2208",
+      "title": "Handle undefined errors in getAllInfo in exception-handler",
+      "parentSha": "a52608c08b93a943d67a55e7d3b0388e6131c6b6",
+      "fixSha": "8769d47a8b23dbda0069e285fbf1cda9e3e9f265",
+      "srcFiles": [
+        "lib/winston/exception-handler.js"
+      ],
+      "testFiles": [
+        "test/unit/winston/exception-handler.test.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "winstonjs__winston__1961",
+      "repo": "winstonjs/winston",
+      "pr": 1961,
+      "url": "https://github.com/winstonjs/winston/pull/1961",
+      "title": "fix: handle undefined rejections",
+      "parentSha": "4572c2ab3ba7687a491dd1369a5f02b15eb1e01f",
+      "fixSha": "2299d19b17e330de588580a2c225ca89fa9a65f2",
+      "srcFiles": [
+        "lib/winston/rejection-handler.js"
+      ],
+      "testFiles": [
+        "test/rejection-handler.test.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "winstonjs__winston__1234",
+      "repo": "winstonjs/winston",
+      "pr": 1234,
+      "url": "https://github.com/winstonjs/winston/pull/1234",
+      "title": "logger.info(/*Error, null, undefined */)",
+      "parentSha": "4b6740272d3b0e5b693b663a5c0f8b8822f7811b",
+      "fixSha": "5a6196bc8d30cafcedf46b904916e1a162faab1a",
+      "srcFiles": [
+        "lib/winston/create-logger.js",
+        "lib/winston/logger.js"
+      ],
+      "testFiles": [
+        "test/logger-legacy.test.js",
+        "test/logger.test.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "expressjs__session__649",
+      "repo": "expressjs/session",
+      "pr": 649,
+      "url": "https://github.com/expressjs/session/pull/649",
+      "title": "TypeError: Cannot set property data of #<Object> which has only a getter fix",
+      "parentSha": "b1f0984086c8ed15162aa6ce22562ff829bf5ba7",
+      "fixSha": "1e3fc39a3fc3810772dfa00a7535a710042c42aa",
+      "srcFiles": [
+        "session/cookie.js"
+      ],
+      "testFiles": [
+        "test/cookie.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "tj__commander.js__2706",
+      "repo": "tj/commander.js",
+      "pr": 2706,
+      "url": "https://github.com/tj/commander.js/pull/2706",
+      "title": "Throw for relative executableDir so author can fix setup",
+      "parentSha": "29a3ee3f4a37eca4a20b393ee2953dfc00414fbb",
+      "fixSha": "70a4ddfa14cabef65b4e6393f8f238769978513f",
+      "srcFiles": [
+        "lib/command.js"
+      ],
+      "testFiles": [
+        "tests/command.executableSubcommand.search.test.cjs"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "tj__commander.js__2653",
+      "repo": "tj/commander.js",
+      "pr": 2653,
+      "url": "https://github.com/tj/commander.js/pull/2653",
+      "title": "Fix option source masking when source is unknown (aka undefined)",
+      "parentSha": "c807ce933836d0d99719bac82ee477f3d7eb4268",
+      "fixSha": "1536d5bb9da38d1d94926aedfa31c8ece1f7dce5",
+      "srcFiles": [
+        "lib/command.js"
+      ],
+      "testFiles": [
+        "tests/options.optsWithGlobals.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "tj__commander.js__2270",
+      "repo": "tj/commander.js",
+      "pr": 2270,
+      "url": "https://github.com/tj/commander.js/pull/2270",
+      "title": "Throw for unsupported option setup",
+      "parentSha": "2c9051a59fa8e4a1297538a828e9e14592901879",
+      "fixSha": "966720af9470fdf47b67f8ac9ed3ea558dfed8f2",
+      "srcFiles": [
+        "lib/option.js"
+      ],
+      "testFiles": [
+        "tests/option.bad-flags.test.js",
+        "tests/options.registerClash.test.js"
+      ],
+      "srcLines": 37
+    },
+    {
+      "id": "tj__commander.js__2055",
+      "repo": "tj/commander.js",
+      "pr": 2055,
+      "url": "https://github.com/tj/commander.js/pull/2055",
+      "title": "Throw error when add option with clashing flags",
+      "parentSha": "d90e81eddf9fbef9f265c3f05be93836b809f629",
+      "fixSha": "b96af407cd7980aa9cd6d0a08c793a8c09122cee",
+      "srcFiles": [
+        "lib/command.js"
+      ],
+      "testFiles": [
+        "tests/options.registerClash.test.js"
+      ],
+      "srcLines": 29
+    },
+    {
+      "id": "tj__commander.js__1928",
+      "repo": "tj/commander.js",
+      "pr": 1928,
+      "url": "https://github.com/tj/commander.js/pull/1928",
+      "title": "Throw error on `storeOptionsAsProperties()` after setting option values",
+      "parentSha": "6871e68632aeb2c387905d40e56bf48a498138bd",
+      "fixSha": "96f076d8f0d10a951f825c335e033deb717bbef9",
+      "srcFiles": [
+        "lib/command.js"
+      ],
+      "testFiles": [
+        "tests/commander.configureCommand.test.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "tj__commander.js__1930",
+      "repo": "tj/commander.js",
+      "pr": 1930,
+      "url": "https://github.com/tj/commander.js/pull/1930",
+      "title": "[PR with tiny fixes] Fix help command for subcommands with an executable handler and only a short help flag. Do not use undefined long help option flag in legacy code. Change initial variable values in test for better error messages. ",
+      "parentSha": "f3431d1571a7c55d0606b2ddb85310a454df1a2d",
+      "fixSha": "c1171729b7aa79e4b0ef3f4687e7f8615bfddb9e",
+      "srcFiles": [
+        "lib/command.js"
+      ],
+      "testFiles": [
+        "tests/command.addHelpText.test.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "tj__commander.js__1275",
+      "repo": "tj/commander.js",
+      "pr": 1275,
+      "url": "https://github.com/tj/commander.js/pull/1275",
+      "title": "Throw for likely option name problems",
+      "parentSha": "0576033ced31a931a6825f0a844dc59eb25b46fc",
+      "fixSha": "42f61cae193f7ac6f4b301dd7e64af91b76d32e5",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "tests/options.detectClash.test.js"
+      ],
+      "srcLines": 45
+    },
+    {
+      "id": "tj__commander.js__1165",
+      "repo": "tj/commander.js",
+      "pr": 1165,
+      "url": "https://github.com/tj/commander.js/pull/1165",
+      "title": "Throw for author errors and improve",
+      "parentSha": "cb84f6e0b368f58268f4b7c4bc3e839d0581abd9",
+      "fixSha": "d9ac483eee0065b497a986f8ce9d6fac015f6e93",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "tests/args.variadic.test.js",
+        "tests/command.executableSubcommand.lookup.test.js",
+        "tests/command.exitOverride.test.js"
+      ],
+      "srcLines": 34
+    },
+    {
+      "id": "uuidjs__uuid__28",
+      "repo": "uuidjs/uuid",
+      "pr": 28,
+      "url": "https://github.com/uuidjs/uuid/pull/28",
+      "title": "Don't throw 10k error so early, add another test",
+      "parentSha": "411046520abd8bf86ca3476f7ed8c08a3b74de54",
+      "fixSha": "9f44e587bcfb9b2ef23ba34f350da1299253c60a",
+      "srcFiles": [
+        "uuid.js"
+      ],
+      "testFiles": [
+        "test/test.js"
+      ],
+      "srcLines": 12
+    },
+    {
+      "id": "moment__moment__5647",
+      "repo": "moment/moment",
+      "pr": 5647,
+      "url": "https://github.com/moment/moment/pull/5647",
+      "title": "[bugfix] allow moment().calendar(undefined)",
+      "parentSha": "5bce32405615f3694ceb1b6b011b9510ec1505d1",
+      "fixSha": "503219eb470ce0339a53572fb6e5f920591f77d7",
+      "srcFiles": [
+        "src/lib/moment/calendar.js"
+      ],
+      "testFiles": [
+        "src/test/moment/calendar.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "moment__moment__4966",
+      "repo": "moment/moment",
+      "pr": 4966,
+      "url": "https://github.com/moment/moment/pull/4966",
+      "title": "[bugfix] Fix #4962 updateLocale with null to reset",
+      "parentSha": "e3d82a860b35296f1aafdfcbfeab78d7b48d3684",
+      "fixSha": "6a06e7a0db2c83fb92aa72bbf6bde955d4c75a16",
+      "srcFiles": [
+        "src/lib/locale/locales.js"
+      ],
+      "testFiles": [
+        "src/test/moment/locale_update.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "browserify__resolve__183",
+      "repo": "browserify/resolve",
+      "pr": 183,
+      "url": "https://github.com/browserify/resolve/pull/183",
+      "title": "[Fix] TypeError: Path must be a string. Received undefined",
+      "parentSha": "3296106c519fc9f0866ebfd5ca6d57de22fdc505",
+      "fixSha": "ce163e34451581ff11aea33f67a48889682c99d2",
+      "srcFiles": [
+        "lib/async.js"
+      ],
+      "testFiles": [
+        "test/faulty_basedir.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "browserify__resolve__80",
+      "repo": "browserify/resolve",
+      "pr": 80,
+      "url": "https://github.com/browserify/resolve/pull/80",
+      "title": "[fixes #79] resolve.sync should re-throw non ENOENT errors",
+      "parentSha": "7e98547319f1dada4f26d7a24f3b92a08f85c56b",
+      "fixSha": "3325ec15cfe3eceac992f5a4946f8d45a105ad3f",
+      "srcFiles": [
+        "lib/sync.js"
+      ],
+      "testFiles": [
+        "test/resolver_sync.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "yargs__yargs__2322",
+      "repo": "yargs/yargs",
+      "pr": 2322,
+      "url": "https://github.com/yargs/yargs/pull/2322",
+      "title": "    fix: do not crash completion when having negable options",
+      "parentSha": "2b6ba3139396b2e623aed404293f467f16590039",
+      "fixSha": "7f428485e75e9b1b0db1320216d1c31469770563",
+      "srcFiles": [
+        "lib/completion.ts"
+      ],
+      "testFiles": [
+        "test/completion.cjs"
+      ],
+      "srcLines": 44
+    },
+    {
+      "id": "yargs__yargs__1988",
+      "repo": "yargs/yargs",
+      "pr": 1988,
+      "url": "https://github.com/yargs/yargs/pull/1988",
+      "title": "fix: wrap(null) no longer causes strange indentation behavior",
+      "parentSha": "b737d680aeaae1e396cec167ec94fa9c9895c88e",
+      "fixSha": "e1871aa792de219b221179417d410931af70d405",
+      "srcFiles": [
+        "lib/usage.ts"
+      ],
+      "testFiles": [
+        "test/usage.cjs"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "yargs__yargs__1376",
+      "repo": "yargs/yargs",
+      "pr": 1376,
+      "url": "https://github.com/yargs/yargs/pull/1376",
+      "title": "fix: tolerate null prototype for config objects with `extends`",
+      "parentSha": "015eeb9eec7f89c74140722c9587e334e6596f82",
+      "fixSha": "3d26d114148118763b37886da32ee2ee2af2d8dc",
+      "srcFiles": [
+        "lib/apply-extends.js"
+      ],
+      "testFiles": [
+        "test/yargs.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "yargs__yargs__908",
+      "repo": "yargs/yargs",
+      "pr": 908,
+      "url": "https://github.com/yargs/yargs/pull/908",
+      "title": "fix: 'undefined' default value for choices resulted in validation failing",
+      "parentSha": "086d662f6a904b375c557521f18d12b092ac82f8",
+      "fixSha": "782b89690ecc22f969f381f8eff7e69413f2cbc5",
+      "srcFiles": [
+        "lib/validation.js"
+      ],
+      "testFiles": [
+        "test/validation.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "yargs__yargs__907",
+      "repo": "yargs/yargs",
+      "pr": 907,
+      "url": "https://github.com/yargs/yargs/pull/907",
+      "title": "fix: defaulting keys to 'undefined' interfered with conflicting key logic",
+      "parentSha": "9168fdfa20bb0c1b59728feb1db78701948c1817",
+      "fixSha": "a8e0cffbdd36eda0b6f93ca48f0ccfcf6e4af355",
+      "srcFiles": [
+        "lib/validation.js"
+      ],
+      "testFiles": [
+        "test/validation.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "acornjs__acorn__900",
+      "repo": "acornjs/acorn",
+      "pr": 900,
+      "url": "https://github.com/acornjs/acorn/pull/900",
+      "title": "fix: triple __proto__ in patterns should not throw",
+      "parentSha": "4a44b8b8e493e0a990aaf4d4a3410b896e5296e1",
+      "fixSha": "15a87cdd7d125e8351ac4d8577e0a6c6d416c97d",
+      "srcFiles": [
+        "acorn/src/expression.js"
+      ],
+      "testFiles": [
+        "test/tests-harmony.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "ladjs__superagent__1154",
+      "repo": "ladjs/superagent",
+      "pr": 1154,
+      "url": "https://github.com/forwardemail/superagent/pull/1154",
+      "title": "Throw when using unsupported mix of send and field",
+      "parentSha": "b3c8ed81d82e71e6df8ef88ab215279983f23268",
+      "fixSha": "d0b135d3e436669bbfbae311c1ebb80d01628923",
+      "srcFiles": [
+        "lib/request-base.js"
+      ],
+      "testFiles": [
+        "test/client/request.js",
+        "test/form.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "ladjs__superagent__1510",
+      "repo": "ladjs/superagent",
+      "pr": 1510,
+      "url": "https://github.com/forwardemail/superagent/pull/1510",
+      "title": "fix: throw timeout error in promise interface when timedout",
+      "parentSha": "6cb8d9542fdec61ef10a3794ad945d37ffa1ea5a",
+      "fixSha": "56ce51728083392132505218c05edd5cf9f60c58",
+      "srcFiles": [
+        "src/request-base.js"
+      ],
+      "testFiles": [
+        "test/timeout.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "ladjs__superagent__1124",
+      "repo": "ladjs/superagent",
+      "pr": 1124,
+      "url": "https://github.com/forwardemail/superagent/pull/1124",
+      "title": "Fixed undefined query when sorting without query strings",
+      "parentSha": "813a5bf358f2d6e2d8f1fe5e630cbf1916873038",
+      "fixSha": "dc8d1061a1f2b0122dcc118ff273c992dabf1a22",
+      "srcFiles": [
+        "lib/client.js",
+        "lib/node/index.js"
+      ],
+      "testFiles": [
+        "test/basic.js"
+      ],
+      "srcLines": 45
+    },
+    {
+      "id": "ladjs__superagent__1029",
+      "repo": "ladjs/superagent",
+      "pr": 1029,
+      "url": "https://github.com/forwardemail/superagent/pull/1029",
+      "title": "Skip null querystring values in node environment.",
+      "parentSha": "83892f35fe15676a4567a0eb51eecd096939ad36",
+      "fixSha": "b39aac1c101585f2ade9bb0b0fa587795a007122",
+      "srcFiles": [
+        "lib/client.js",
+        "lib/node/index.js"
+      ],
+      "testFiles": [
+        "test/client/request.js",
+        "test/client/serialize.js",
+        "test/node/query.js"
+      ],
+      "srcLines": 30
+    },
+    {
+      "id": "ladjs__superagent__216",
+      "repo": "ladjs/superagent",
+      "pr": 216,
+      "url": "https://github.com/forwardemail/superagent/pull/216",
+      "title": "Avoid undefined values on query parameters at 'serialize(obj)'",
+      "parentSha": "78efc0384e91ed3c937b906f7281d25e371aa76d",
+      "fixSha": "8b99a91dc6ed706bbebeb612b813d46dd125f2e7",
+      "srcFiles": [
+        "lib/client.js"
+      ],
+      "testFiles": [
+        "test/test.utils.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "ladjs__supertest__260",
+      "repo": "ladjs/supertest",
+      "pr": 260,
+      "url": "https://github.com/forwardemail/supertest/pull/260",
+      "title": "Fixes #258, handles undefined Response object rather than throwing an…",
+      "parentSha": "67381281851f4069cd2478d25963bc205571d4cf",
+      "fixSha": "22ddab703473474c1c28cbfe6bc72fba3c89aad4",
+      "srcFiles": [
+        "lib/test.js"
+      ],
+      "testFiles": [
+        "test/supertest.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "jashkenas__underscore__3018",
+      "repo": "jashkenas/underscore",
+      "pr": 3018,
+      "url": "https://github.com/jashkenas/underscore/pull/3018",
+      "title": "Fix TypeError in _.max/_.min on nullish collection with numeric iteratee",
+      "parentSha": "9239e2999aa32d7c70efcb930e27fb4c0d977246",
+      "fixSha": "db2025c3c55b3e0cac2b46dd01ee103d4c9e7b1a",
+      "srcFiles": [
+        "modules/max.js",
+        "modules/min.js",
+        "underscore-esm.js",
+        "underscore-node-f.cjs",
+        "underscore-umd.js"
+      ],
+      "testFiles": [
+        "test/collections.js"
+      ],
+      "srcLines": 24
+    },
+    {
+      "id": "jashkenas__underscore__2843",
+      "repo": "jashkenas/underscore",
+      "pr": 2843,
+      "url": "https://github.com/jashkenas/underscore/pull/2843",
+      "title": "Array method null check",
+      "parentSha": "35579bc6b987879faa0937aa8660fa338236473c",
+      "fixSha": "77dae23f8c706b92511f3531c0fd2681732d3d73",
+      "srcFiles": [
+        "modules/index.js",
+        "underscore.js"
+      ],
+      "testFiles": [
+        "test/chaining.js"
+      ],
+      "srcLines": 24
+    },
+    {
+      "id": "jashkenas__underscore__2779",
+      "repo": "jashkenas/underscore",
+      "pr": 2779,
+      "url": "https://github.com/jashkenas/underscore/pull/2779",
+      "title": "fixed return undefined in first and last with guard",
+      "parentSha": "4cf715f593805ba8d7c5685cd06c82b3cd9b55ae",
+      "fixSha": "a831bfea42d8b63b4c62d5250981ef2ce32dc3f5",
+      "srcFiles": [
+        "underscore.js"
+      ],
+      "testFiles": [
+        "test/arrays.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "caolan__async__420",
+      "repo": "caolan/async",
+      "pr": 420,
+      "url": "https://github.com/caolan/async/pull/420",
+      "title": "Fixes #410: Auto final callback gets called too many times in case of exception",
+      "parentSha": "39e1e657ed1632c6e7c3c7a0a77118ef41e90c08",
+      "fixSha": "bf5bc5b86d464d856f906f4304c82708b33c5dcf",
+      "srcFiles": [
+        "lib/async.js"
+      ],
+      "testFiles": [
+        "test/test-async.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "caolan__async__200",
+      "repo": "caolan/async",
+      "pr": 200,
+      "url": "https://github.com/caolan/async/pull/200",
+      "title": "Throw Error when callback is called too many times.",
+      "parentSha": "d39b8f995d41b23f52acbe3d0ea8aeae31c87287",
+      "fixSha": "72eaf57c3d241f47bee4d646f5266ad2fbd9351d",
+      "srcFiles": [
+        "lib/async.js"
+      ],
+      "testFiles": [
+        "test/test-async.js"
+      ],
+      "srcLines": 17
+    },
+    {
+      "id": "petkaantonov__bluebird__153",
+      "repo": "petkaantonov/bluebird",
+      "pr": 153,
+      "url": "https://github.com/petkaantonov/bluebird/pull/153",
+      "title": "nodeify: return undefined in the presence of a callback",
+      "parentSha": "6569df166a1a00064e68c44fe8fa7db6fc2c0681",
+      "fixSha": "5fe8840f62dc6c46614551dbc59dade06b9e0ac0",
+      "srcFiles": [
+        "src/nodeify.js"
+      ],
+      "testFiles": [
+        "test/mocha/q_nodeify.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "eemeli__yaml__29",
+      "repo": "eemeli/yaml",
+      "pr": 29,
+      "url": "https://github.com/eemeli/yaml/pull/29",
+      "title": "fix(merge): no error when key is null",
+      "parentSha": "3b962c9245cb23f10b654c4384f70f96079b691b",
+      "fixSha": "3f5fda1692bfc9816d78485bae3b45d611614126",
+      "srcFiles": [
+        "src/schema/parseMap.js"
+      ],
+      "testFiles": [
+        "__tests__/anchors.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "sindresorhus__got__2258",
+      "repo": "sindresorhus/got",
+      "pr": 2258,
+      "url": "https://github.com/sindresorhus/got/pull/2258",
+      "title": "Allow specifying `undefined` for options",
+      "parentSha": "03373111750a0ef1fa7f35eb318ea8997fe4d0bf",
+      "fixSha": "1cefe8bb00c959942f9fc0a98b6160f2d9f38f97",
+      "srcFiles": [
+        "source/core/options.ts"
+      ],
+      "testFiles": [
+        "test/agent.ts"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "sindresorhus__got__2367",
+      "repo": "sindresorhus/got",
+      "pr": 2367,
+      "url": "https://github.com/sindresorhus/got/pull/2367",
+      "title": "Fix: allow invalid arguments to throw appropriate Error message",
+      "parentSha": "bc17e8120b527bb54352474300b5c71cf465ee7f",
+      "fixSha": "f44ef4388e0b56c8b0abd30d5161fe39053e3ce8",
+      "srcFiles": [
+        "source/create.ts"
+      ],
+      "testFiles": [
+        "test/arguments.ts"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "sindresorhus__got__1491",
+      "repo": "sindresorhus/got",
+      "pr": 1491,
+      "url": "https://github.com/sindresorhus/got/pull/1491",
+      "title": "Do not throw on custom stack traces",
+      "parentSha": "2b8ed1f5a185f30603d24e2ceb8181782de3bc5a",
+      "fixSha": "49c16ee54fb19ea7aa77e24ac8c2b602f0aad265",
+      "srcFiles": [
+        "source/core/index.ts"
+      ],
+      "testFiles": [
+        "test/error.ts"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "sindresorhus__got__1448",
+      "repo": "sindresorhus/got",
+      "pr": 1448,
+      "url": "https://github.com/sindresorhus/got/pull/1448",
+      "title": "Inherit the `prefixUrl` option from parent if it's `undefined`",
+      "parentSha": "f2486180207dba30624901761a457694096441c1",
+      "fixSha": "a3da70a78aeb7f44dd3e0d0fa47cebe9541eb91e",
+      "srcFiles": [
+        "source/core/index.ts"
+      ],
+      "testFiles": [
+        "test/arguments.ts",
+        "test/cache.ts",
+        "test/merge-instances.ts",
+        "test/stream.ts",
+        "test/timeout.ts"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "sindresorhus__got__917",
+      "repo": "sindresorhus/got",
+      "pr": 917,
+      "url": "https://github.com/sindresorhus/got/pull/917",
+      "title": "Throw when passing an object with no protocol",
+      "parentSha": "a6a7e8c4d70565f70b80514b158b90521bc220c7",
+      "fixSha": "e09dfcd3f5a1ec9abe3adc600cd8e5091f4f0dca",
+      "srcFiles": [
+        "source/normalize-arguments.ts"
+      ],
+      "testFiles": [
+        "test/arguments.ts"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "sindresorhus__got__767",
+      "repo": "sindresorhus/got",
+      "pr": 767,
+      "url": "https://github.com/sindresorhus/got/pull/767",
+      "title": "Throw if request canceled and received incomplete response",
+      "parentSha": "8cc6e03de0b4a9a26457d040cc758f6efa9b77d8",
+      "fixSha": "92b1005cc4098a71f9ac8f984b61c07180ff77e8",
+      "srcFiles": [
+        "source/as-promise.ts",
+        "source/as-stream.ts"
+      ],
+      "testFiles": [
+        "test/cancel.ts",
+        "test/helpers/slow-data-stream.ts",
+        "test/timeout.ts"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "sindresorhus__got__651",
+      "repo": "sindresorhus/got",
+      "pr": 651,
+      "url": "https://github.com/sindresorhus/got/pull/651",
+      "title": "Don't set content-length header when uploadBodySize is null",
+      "parentSha": "46c09513dee5898cb2a49e355b052053fcb6b15e",
+      "fixSha": "311b1849009b4f742b2e2dae54c7042d70658be8",
+      "srcFiles": [
+        "source/request-as-event-emitter.js"
+      ],
+      "testFiles": [
+        "test/stream.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "sindresorhus__got__514",
+      "repo": "sindresorhus/got",
+      "pr": 514,
+      "url": "https://github.com/sindresorhus/got/pull/514",
+      "title": "Throw a nice error when `url` is passed as an option",
+      "parentSha": "3eac42a5fd07059a1e284a671e1062cc0b363da4",
+      "fixSha": "28888fa151a75c5560da8950ad8018c42730e66c",
+      "srcFiles": [
+        "source/normalize-arguments.js"
+      ],
+      "testFiles": [
+        "test/arguments.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "Automattic__mongoose__16826",
+      "repo": "Automattic/mongoose",
+      "pr": 16826,
+      "url": "https://github.com/Automattic/mongoose/pull/16826",
+      "title": "fix(populate): throw readable error when inclusive projection leaves out refPath",
+      "parentSha": "a5eca8108e7804f6796713bc5cef8bd4cc5c6c96",
+      "fixSha": "92771652baf0465a0b05af720d0ea90b91480d3b",
+      "srcFiles": [
+        "lib/helpers/projection/isPathExcluded.js"
+      ],
+      "testFiles": [
+        "test/helpers/projection.test.js",
+        "test/model.populate.test.js"
+      ],
+      "srcLines": 29
+    },
+    {
+      "id": "Automattic__mongoose__16820",
+      "repo": "Automattic/mongoose",
+      "pr": 16820,
+      "url": "https://github.com/Automattic/mongoose/pull/16820",
+      "title": "fix(schema): treat `enum(null)` as adding `null` to enum values for backwards compatibility",
+      "parentSha": "6aff8259915afd27dae3535c8217ac25cc83a2e6",
+      "fixSha": "ae6d662c5831bddfc0748c2a3bba0b91182c4744",
+      "srcFiles": [
+        "lib/schema/number.js",
+        "lib/schema/string.js"
+      ],
+      "testFiles": [
+        "test/schema.validation.test.js"
+      ],
+      "srcLines": 10
+    },
+    {
+      "id": "Automattic__mongoose__16764",
+      "repo": "Automattic/mongoose",
+      "pr": 16764,
+      "url": "https://github.com/Automattic/mongoose/pull/16764",
+      "title": "fix: treat objects with a null prototype as plain objects",
+      "parentSha": "c101f2eb8eeadd680113ef1018e49e4f10f9e41a",
+      "fixSha": "e351b6f72188c294fb2c9a5b5cf6e3f4431c0484",
+      "srcFiles": [
+        "lib/aggregate.js",
+        "lib/query.js",
+        "lib/utils.js"
+      ],
+      "testFiles": [
+        "test/aggregate.test.js",
+        "test/query.test.js",
+        "test/schema.test.js",
+        "test/types.map.test.js"
+      ],
+      "srcLines": 12
+    },
+    {
+      "id": "Automattic__mongoose__16744",
+      "repo": "Automattic/mongoose",
+      "pr": 16744,
+      "url": "https://github.com/Automattic/mongoose/pull/16744",
+      "title": "fix(helpers): handle NaN/fractional limits, null rejections, and sync throws in parallelLimit",
+      "parentSha": "4d039ea433d7e5c2c3927696fecbb39372a8a82d",
+      "fixSha": "be1388fefa6047a9f0421c5aaf46600acf7aa938",
+      "srcFiles": [
+        "lib/helpers/parallelLimit.js"
+      ],
+      "testFiles": [
+        "test/parallelLimit.test.js"
+      ],
+      "srcLines": 42
+    },
+    {
+      "id": "Automattic__mongoose__16629",
+      "repo": "Automattic/mongoose",
+      "pr": 16629,
+      "url": "https://github.com/Automattic/mongoose/pull/16629",
+      "title": "fix(query): throw cast errors and respect strict option in replaceOne()",
+      "parentSha": "b77ec9039b6501d26ced8ee555ed026efb9a9e6b",
+      "fixSha": "3d49853f1732ce2973496fa36b3b7d97dae09171",
+      "srcFiles": [
+        "lib/query.js"
+      ],
+      "testFiles": [
+        "test/model.updateOne.test.js"
+      ],
+      "srcLines": 35
+    },
+    {
+      "id": "Automattic__mongoose__16616",
+      "repo": "Automattic/mongoose",
+      "pr": 16616,
+      "url": "https://github.com/Automattic/mongoose/pull/16616",
+      "title": "fix(connection): avoid ReferenceError in Connection.bulkWrite()",
+      "parentSha": "bf971b3d3e41ddaceb496594c5983d29a344bcab",
+      "fixSha": "4aa1f5a9ed52f8393286e7e923edb724b568ccfe",
+      "srcFiles": [
+        "lib/connection.js"
+      ],
+      "testFiles": [
+        "test/connection.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "Automattic__mongoose__16600",
+      "repo": "Automattic/mongoose",
+      "pr": 16600,
+      "url": "https://github.com/Automattic/mongoose/pull/16600",
+      "title": "fix(model): stop Model.validate() crashing on missing nested objects",
+      "parentSha": "0f746df5071f7f290723150bd8633d7be9342cb1",
+      "fixSha": "ac05ac23dc8c3fb5e385dbc5c1a69c3c7087d4d1",
+      "srcFiles": [
+        "lib/model.js"
+      ],
+      "testFiles": [
+        "test/model.validate.test.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "Automattic__mongoose__16483",
+      "repo": "Automattic/mongoose",
+      "pr": 16483,
+      "url": "https://github.com/Automattic/mongoose/pull/16483",
+      "title": "fix(cast): cast empty strings to null",
+      "parentSha": "e5ef14ae3e3d6812400997d1501cf0a07bfdefa8",
+      "fixSha": "f054fdd4bb1222522dd8d131dcb88691698f569f",
+      "srcFiles": [
+        "lib/cast/boolean.js",
+        "lib/cast/decimal128.js",
+        "lib/cast/objectid.js",
+        "lib/cast/uuid.js"
+      ],
+      "testFiles": [
+        "test/cast.emptyString.test.js",
+        "test/document.test.js",
+        "test/schema.test.js"
+      ],
+      "srcLines": 13
+    },
+    {
+      "id": "chimurai__http-proxy-middleware__1163",
+      "repo": "chimurai/http-proxy-middleware",
+      "pr": 1163,
+      "url": "https://github.com/chimurai/http-proxy-middleware/pull/1163",
+      "title": "fix: prevent TypeError when ws enabled but server is undefined",
+      "parentSha": "a6ebb0379b89a00710001af3aa16e8fb827d00c3",
+      "fixSha": "b67d34d6d204c22587296f50b792a13b1ddd9e63",
+      "srcFiles": [
+        "src/http-proxy-middleware.ts"
+      ],
+      "testFiles": [
+        "test/e2e/websocket.spec.ts"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "chimurai__http-proxy-middleware__517",
+      "repo": "chimurai/http-proxy-middleware",
+      "pr": 517,
+      "url": "https://github.com/chimurai/http-proxy-middleware/pull/517",
+      "title": "fix(error handler): re-throw http-proxy missing target error",
+      "parentSha": "40e8763b7cde9157622c99ae4238282e2832d82a",
+      "fixSha": "030ea2e9b40b7205017aab71607a6774ef770a4f",
+      "srcFiles": [
+        "src/handlers.ts"
+      ],
+      "testFiles": [
+        "test/unit/handlers.spec.ts"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "http-party__node-http-proxy__1050",
+      "repo": "http-party/node-http-proxy",
+      "pr": 1050,
+      "url": "https://github.com/http-party/node-http-proxy/pull/1050",
+      "title": "Made it not to crash with omited Host http header",
+      "parentSha": "cbd577706019a62181414c29b97fdba07e46a649",
+      "fixSha": "b781af641ade623b7a1537e32cf9f8fffd3e551e",
+      "srcFiles": [
+        "lib/http-proxy/passes/web-incoming.js"
+      ],
+      "testFiles": [
+        "test/lib-http-proxy-test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "websockets__ws__2231",
+      "repo": "websockets/ws",
+      "pr": 2231,
+      "url": "https://github.com/websockets/ws/pull/2231",
+      "title": "Fix crash when the Upgrade header cannot be read",
+      "parentSha": "6a00029edd924499f892aed8003cef1fa724cfe5",
+      "fixSha": "fac8994f104ff55a64a9d8128e1346d30997de78",
+      "srcFiles": [
+        "lib/websocket-server.js",
+        "lib/websocket.js"
+      ],
+      "testFiles": [
+        "test/websocket-server.test.js",
+        "test/websocket.test.js"
+      ],
+      "srcLines": 9
+    },
+    {
+      "id": "websockets__ws__1980",
+      "repo": "websockets/ws",
+      "pr": 1980,
+      "url": "https://github.com/websockets/ws/pull/1980",
+      "title": "Do not throw if the redirect URL is invalid",
+      "parentSha": "5a905e49be91203c04a2546bfc292717b8e9bee9",
+      "fixSha": "b8186dd11577979d5870a933fc0ce4ac29f893eb",
+      "srcFiles": [
+        "lib/websocket.js"
+      ],
+      "testFiles": [
+        "test/websocket.test.js"
+      ],
+      "srcLines": 50
+    },
+    {
+      "id": "websockets__ws__1742",
+      "repo": "websockets/ws",
+      "pr": 1742,
+      "url": "https://github.com/websockets/ws/pull/1742",
+      "title": "Throw an error on invalid method usage",
+      "parentSha": "79dfbcf9f2d45032748f8471b3c147ecd0634cfb",
+      "fixSha": "62f71d1aa67f2803a121539580b3d4695a69c39c",
+      "srcFiles": [
+        "lib/websocket-server.js"
+      ],
+      "testFiles": [
+        "test/websocket-server.test.js"
+      ],
+      "srcLines": 20
+    },
+    {
+      "id": "websockets__ws__810",
+      "repo": "websockets/ws",
+      "pr": 810,
+      "url": "https://github.com/websockets/ws/pull/810",
+      "title": "Fix stack overflow crash",
+      "parentSha": "e0776e5c0198784cd3c1d27cf7164baba0c3b74f",
+      "fixSha": "9475ebbb09e8de7b713985d3ec75d81d64c04102",
+      "srcFiles": [
+        "lib/Sender.js"
+      ],
+      "testFiles": [
+        "test/Sender.test.js"
+      ],
+      "srcLines": 4
+    }
+  ]
+}

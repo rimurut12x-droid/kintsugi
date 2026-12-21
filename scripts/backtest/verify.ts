@@ -1,8 +1,9 @@
 // Phase B of the backtest: replay each candidate in a Daytona sandbox and lock the ones that behave like a production crash.
 // Kept only if the fix PR's own tests, run at the parent commit, crash with an error thrown from source,
 // and the same tests pass once the PR's source changes are applied.
-// Usage: npx tsx --env-file=.env.local scripts/backtest/verify.ts [maxLocked=30]
-import { appendFileSync, readFileSync, writeFileSync } from "node:fs";
+// Usage: npx tsx --env-file=.env.local scripts/backtest/verify.ts [maxLocked=30] [candidates=backtest/candidates.json]
+// Resumable: bugs already in backtest/bugs.lock.json stay locked, and ids already in the log are not replayed again.
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { closeBox, exec, openBox, type Box } from "../../convex/sandbox";
 import { pickNode } from "../../core/node";
 import { detectPM, pmCommands } from "../../core/pm";
@@ -13,6 +14,7 @@ import type { Candidate } from "./find";
 
 const DIR = "/home/daytona/repo";
 const MAX = Number(process.argv[2] ?? 30);
+const SOURCE = process.argv[3] ?? "backtest/candidates.json";
 const WORKERS = 4;
 const LOG = "backtest/verify.log";
 
@@ -73,9 +75,13 @@ function interleave(cs: Candidate[]): Candidate[] {
 }
 
 async function main() {
-  const { candidates } = JSON.parse(readFileSync("backtest/candidates.json", "utf8")) as { candidates: Candidate[] };
-  const queue = interleave(candidates);
-  const locked: LockedBug[] = [];
+  const { candidates } = JSON.parse(readFileSync(SOURCE, "utf8")) as { candidates: Candidate[] };
+  const locked: LockedBug[] = existsSync("backtest/bugs.lock.json")
+    ? (JSON.parse(readFileSync("backtest/bugs.lock.json", "utf8")) as { bugs: LockedBug[] }).bugs
+    : [];
+  const tried = new Set((existsSync(LOG) ? readFileSync(LOG, "utf8") : "").split("\n").map((l) => / (?:skip|LOCK) (\S+):/.exec(l)?.[1]).filter(Boolean));
+  const queue = interleave(candidates.filter((c) => !tried.has(c.id) && !locked.some((b) => b.id === c.id)));
+  say(`replaying ${queue.length} new candidates from ${SOURCE}; ${locked.length} already locked`);
   const save = () =>
     writeFileSync("backtest/bugs.lock.json", JSON.stringify({ lockedAt: new Date().toISOString().replace(/\.\d+Z$/, "Z"), bugs: locked }, null, 2) + "\n");
   let next = 0;

@@ -1,0 +1,1240 @@
+{
+  "foundAt": "2026-12-21T09:48:26Z",
+  "candidates": [
+    {
+      "id": "validatorjs__validator.js__2416",
+      "repo": "validatorjs/validator.js",
+      "pr": 2416,
+      "url": "https://github.com/validatorjs/validator.js/pull/2416",
+      "title": "fix(isInt, isFloat): Handle undefined and null values",
+      "parentSha": "2b6b0fa62f5be13202cf376782df154fe42c5c88",
+      "fixSha": "acdebd613824cfaafc3a1a53cd59837068f37011",
+      "srcFiles": [
+        "src/lib/isFloat.js",
+        "src/lib/isInt.js",
+        "src/lib/util/nullUndefinedCheck.js"
+      ],
+      "testFiles": [
+        "test/validators.test.js"
+      ],
+      "srcLines": 21
+    },
+    {
+      "id": "validatorjs__validator.js__1777",
+      "repo": "validatorjs/validator.js",
+      "pr": 1777,
+      "url": "https://github.com/validatorjs/validator.js/pull/1777",
+      "title": "fix(isUUID): handle of null version value",
+      "parentSha": "29ed3a05e3004d086079051473eaef83e8974804",
+      "fixSha": "9347d6d70141d71c5923cfdb02e712879d00895a",
+      "srcFiles": [
+        "src/lib/isUUID.js"
+      ],
+      "testFiles": [
+        "test/validators.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "iamkun__dayjs__3180",
+      "repo": "iamkun/dayjs",
+      "pr": 3180,
+      "url": "https://github.com/iamkun/dayjs/pull/3180",
+      "title": "fix(plugin/timezone): prevent RangeError for invalid Day.js values",
+      "parentSha": "ae3a55025cdf0f06c8705b5e8b61cd4edb33697a",
+      "fixSha": "dad46e6fe5198d77d87ed3b121937f77adaee0a6",
+      "srcFiles": [
+        "src/plugin/timezone/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/timezone.test.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "iamkun__dayjs__2369",
+      "repo": "iamkun/dayjs",
+      "pr": 2369,
+      "url": "https://github.com/iamkun/dayjs/pull/2369",
+      "title": "fix: duration plugin getter get result  0 instead of undefined",
+      "parentSha": "f0a0b546b074b3b511c2319a1ce83d412894b91f",
+      "fixSha": "061aa7ed6c31696974665fc9b11a74d30841ebed",
+      "srcFiles": [
+        "src/plugin/duration/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/duration.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "iamkun__dayjs__2334",
+      "repo": "iamkun/dayjs",
+      "pr": 2334,
+      "url": "https://github.com/iamkun/dayjs/pull/2334",
+      "title": "fix: dayjs(null) throws error, not return dayjs object as invalid date",
+      "parentSha": "24e303871b8bba08afe85a121f2873ae5b282192",
+      "fixSha": "c79e2f5d03eef5660b1f13385b69c0c9668d2f98",
+      "srcFiles": [
+        "src/plugin/objectSupport/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/objectSupport.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "iamkun__dayjs__2175",
+      "repo": "iamkun/dayjs",
+      "pr": 2175,
+      "url": "https://github.com/iamkun/dayjs/pull/2175",
+      "title": "fix(plugin): check if null passed to objectSupport parser",
+      "parentSha": "c79e2f5d03eef5660b1f13385b69c0c9668d2f98",
+      "fixSha": "013968f609c32e2269df69b4dd1feb2e8e1e035a",
+      "srcFiles": [
+        "src/plugin/objectSupport/index.js"
+      ],
+      "testFiles": [
+        "test/plugin/objectSupport.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "iamkun__dayjs__633",
+      "repo": "iamkun/dayjs",
+      "pr": 633,
+      "url": "https://github.com/iamkun/dayjs/pull/633",
+      "title": "Return null in toJSON if not valid",
+      "parentSha": "fef135e19945b19edd8259dae82a0dc8ef7b7ecc",
+      "fixSha": "19affc84bbec84bad840e310b390db5f92b2499a",
+      "srcFiles": [
+        "src/index.js",
+        "src/locale/pt-br.js"
+      ],
+      "testFiles": [
+        "test/display.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "iamkun__dayjs__76",
+      "repo": "iamkun/dayjs",
+      "pr": 76,
+      "url": "https://github.com/iamkun/dayjs/pull/76",
+      "title": "fix(parse): treat null as an invalid date",
+      "parentSha": "33151dac2b86b1a620e91573e42c2e8df6cf3d67",
+      "fixSha": "c4b64ebbfb261e99a3a6694227ca284982779b2e",
+      "srcFiles": [
+        "src/index.js"
+      ],
+      "testFiles": [
+        "test/parse.test.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "nodeca__js-yaml__751",
+      "repo": "nodeca/js-yaml",
+      "pr": 751,
+      "url": "https://github.com/nodeca/js-yaml/pull/751",
+      "title": "Revert \"fix: throw error on zero-indentation block scalar (close #280)\"",
+      "parentSha": "3d7d34aeb2bc27dc386dc5ace6d5600c5ac1d67a",
+      "fixSha": "9996738a477270310b6d7e6303a65aecfa4dcec7",
+      "srcFiles": [
+        "lib/loader.js"
+      ],
+      "testFiles": [
+        "test/issues/0144.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "nodeca__js-yaml__155",
+      "repo": "nodeca/js-yaml",
+      "pr": 155,
+      "url": "https://github.com/nodeca/js-yaml/pull/155",
+      "title": "error parsing named null",
+      "parentSha": "a6cd5657603496c7128d3b9fa621ce9274283194",
+      "fixSha": "cb5a2d8409ead31a0a99eab109cf8f922294821a",
+      "srcFiles": [
+        "lib/js-yaml/type/null.js"
+      ],
+      "testFiles": [
+        "test/issues/0155.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "nodeca__js-yaml__88",
+      "repo": "nodeca/js-yaml",
+      "pr": 88,
+      "url": "https://github.com/nodeca/js-yaml/pull/88",
+      "title": "remove extra commas & add quotes around \"null\" key to make jshint happy",
+      "parentSha": "1250af6703117ff6aa059bbce2e921794f684e50",
+      "fixSha": "911251763143129af67243a9970239591ae8aa74",
+      "srcFiles": [
+        "lib/js-yaml/type/js/function.js",
+        "lib/js-yaml/type/null.js"
+      ],
+      "testFiles": [
+        "test/functional/loader/construct-float.js",
+        "test/functional/loader/construct-null.js",
+        "test/functional/loader/construct-value.js",
+        "test/support/assert-paranoid-equal/report.js",
+        "test/support/classes.js",
+        "test/support/schema.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "yargs__yargs-parser__90",
+      "repo": "yargs/yargs-parser",
+      "pr": 90,
+      "url": "https://github.com/yargs/yargs-parser/pull/90",
+      "title": "fix: default '--' to undefined, allowing for smoother transition in yargs",
+      "parentSha": "4a383cf0902f4f7205847267ef0f2c4220ace660",
+      "fixSha": "4e739ccb9e21ffe861dcae1e0b9799e65d50724d",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/yargs-parser.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "yargs__yargs-parser__167",
+      "repo": "yargs/yargs-parser",
+      "pr": 167,
+      "url": "https://github.com/yargs/yargs-parser/pull/167",
+      "title": "Fix: \"TypeError: next.match is not a function\" with \"number\" values",
+      "parentSha": "6055974a23b1a5fb8769eff433e7dd122cefba79",
+      "fixSha": "57b788303e1119ba5260b273e486b73d0d638ad8",
+      "srcFiles": [
+        "lib/tokenize-arg-string.js"
+      ],
+      "testFiles": [
+        "test/tokenize-arg-string.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "yargs__yargs-parser__108",
+      "repo": "yargs/yargs-parser",
+      "pr": 108,
+      "url": "https://github.com/yargs/yargs-parser/pull/108",
+      "title": "Fix: Allow null config values",
+      "parentSha": "c7eee910d73ad24970f3addbf884cfa47092b3f8",
+      "fixSha": "d8b14f94e7ab4228c54370c183ef265824b41287",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/yargs-parser.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "expressjs__multer__1427",
+      "repo": "expressjs/multer",
+      "pr": 1427,
+      "url": "https://github.com/expressjs/multer/pull/1427",
+      "title": "fix: prevent process crash when fileFilter calls its callback more than once",
+      "parentSha": "e4e3826a8a4a0f8e21f2fe0e04541ef04c1f5c49",
+      "fixSha": "f8e759fd8b0bc6b3cbf2367846ae7f87d161a3f5",
+      "srcFiles": [
+        "lib/file-appender.js"
+      ],
+      "testFiles": [
+        "test/file-filter.js"
+      ],
+      "srcLines": 12
+    },
+    {
+      "id": "expressjs__multer__380",
+      "repo": "expressjs/multer",
+      "pr": 380,
+      "url": "https://github.com/expressjs/multer/pull/380",
+      "title": "Prevent Multiple Errors from Crashing",
+      "parentSha": "c6fee616dbfe58affc8d68affa9694cf98710fb6",
+      "fixSha": "a946f146bf2b80ed56129010c50cf1ebf21104f1",
+      "srcFiles": [
+        "lib/make-middleware.js"
+      ],
+      "testFiles": [
+        "test/error-handling.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "markedjs__marked__4266",
+      "repo": "markedjs/marked",
+      "pr": 4266,
+      "url": "https://github.com/markedjs/marked/pull/4266",
+      "title": "fix: ignore undefined renderer, tokenizer, hooks, and extension methods in use()",
+      "parentSha": "9fb076a4619d49b57cb31bc4b5bd0c1bc8f27504",
+      "fixSha": "7916f9fd7ece3f66e56fe0636a37edf8321c07fd",
+      "srcFiles": [
+        "src/Instance.ts"
+      ],
+      "testFiles": [
+        "test/unit/instance.test.js"
+      ],
+      "srcLines": 24
+    },
+    {
+      "id": "moment__luxon__1539",
+      "repo": "moment/luxon",
+      "pr": 1539,
+      "url": "https://github.com/moment/luxon/pull/1539",
+      "title": "fix: DateTime throws when year is invalid and throwOnInvalid is true",
+      "parentSha": "825b77a6cc16a75d6e8609c484a61c2ffe66b845",
+      "fixSha": "11ad01110c57d64ba9cd1cb0c2abb9c38852204d",
+      "srcFiles": [
+        "src/datetime.js"
+      ],
+      "testFiles": [
+        "test/datetime/invalid.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "moment__luxon__1026",
+      "repo": "moment/luxon",
+      "pr": 1026,
+      "url": "https://github.com/moment/luxon/pull/1026",
+      "title": "Protect IANAZone.isValidZone from undefined",
+      "parentSha": "a4ba371ac7d523f8e3fb5cd9344f1f9db8146bca",
+      "fixSha": "402cfab6c199b6ff04f8ddc4cd3ce2022723beee",
+      "srcFiles": [
+        "src/zones/IANAZone.js"
+      ],
+      "testFiles": [
+        "test/zones/IANA.test.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "moment__luxon__928",
+      "repo": "moment/luxon",
+      "pr": 928,
+      "url": "https://github.com/moment/luxon/pull/928",
+      "title": "#927: Return null when calling intersection() on abutting Intervals",
+      "parentSha": "91c5f87e7eed66f09165419455f47809990bd4f8",
+      "fixSha": "c3be6a4b54e2cdc52b11fe68234ad2cdf4be4f42",
+      "srcFiles": [
+        "src/interval.js"
+      ],
+      "testFiles": [
+        "test/interval/many.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "moment__luxon__633",
+      "repo": "moment/luxon",
+      "pr": 633,
+      "url": "https://github.com/moment/luxon/pull/633",
+      "title": "Throw error when specifying 24-hour format with meridiem",
+      "parentSha": "9421d71c2ed604a1db277fc73ed9e89dd40f7e40",
+      "fixSha": "0d4ae03fe2b76a72e15aa52382b5cab87405b710",
+      "srcFiles": [
+        "src/impl/tokenParser.js"
+      ],
+      "testFiles": [
+        "test/datetime/tokenParse.test.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "moment__luxon__497",
+      "repo": "moment/luxon",
+      "pr": 497,
+      "url": "https://github.com/moment/luxon/pull/497",
+      "title": "throw error on invalid date if throwOnInvalid  is true",
+      "parentSha": "bb14969151638d2e0a43556ed01a7d6f20ab42af",
+      "fixSha": "f6e0eb0ab323f38bd1a9145a838c7a6cf6318410",
+      "srcFiles": [
+        "src/datetime.js"
+      ],
+      "testFiles": [
+        "test/datetime/create.test.js"
+      ],
+      "srcLines": 14
+    },
+    {
+      "id": "moment__luxon__138",
+      "repo": "moment/luxon",
+      "pr": 138,
+      "url": "https://github.com/moment/luxon/pull/138",
+      "title": "fix #124: return undefined from min/max if called with no argument",
+      "parentSha": "8445647d0741c0b5eaa55ff559fce61c30b76dbe",
+      "fixSha": "5cf0fb97ef93136191a5a7e2ce8b4f82640fd77d",
+      "srcFiles": [
+        "src/datetime.js",
+        "src/impl/util.js"
+      ],
+      "testFiles": [
+        "test/datetime/many.test.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "chaijs__chai__1878",
+      "repo": "chaijs/chai",
+      "pr": 1878,
+      "url": "https://github.com/chaijs/chai/pull/1878",
+      "title": "fix: validate throw matchers for falsy thrown values",
+      "parentSha": "5621df571a2f0fe1872732791c3f1f193412c62c",
+      "fixSha": "4f289debc371f5b570b7f5f4aa39a4987a70e1fa",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/expect.js"
+      ],
+      "srcLines": 20
+    },
+    {
+      "id": "chaijs__chai__1893",
+      "repo": "chaijs/chai",
+      "pr": 1893,
+      "url": "https://github.com/chaijs/chai/pull/1893",
+      "title": "fix: make .empty throw for async and generator functions",
+      "parentSha": "a762baf2fd016488e2ccdc9642024318ed7ca37c",
+      "fixSha": "2cd336d5c88a4802ae69a61c44bb74ac7566f0d7",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/assert.js",
+        "test/expect.js"
+      ],
+      "srcLines": 5
+    },
+    {
+      "id": "chaijs__chai__721",
+      "repo": "chaijs/chai",
+      "pr": 721,
+      "url": "https://github.com/chaijs/chai/pull/721",
+      "title": "Throw when non-existent property is read",
+      "parentSha": "9dcd0eb6b0a0cbf75f3554d663cbe7a12256da38",
+      "fixSha": "3ef86fdbf62343ef345873c5514cd9e70af36b22",
+      "srcFiles": [
+        "lib/chai/assertion.js",
+        "lib/chai/core/assertions.js",
+        "lib/chai/utils/addChainableMethod.js",
+        "lib/chai/utils/index.js",
+        "lib/chai/utils/proxify.js"
+      ],
+      "testFiles": [
+        "test/expect.js",
+        "test/should.js",
+        "test/utilities.js"
+      ],
+      "srcLines": 52
+    },
+    {
+      "id": "chaijs__chai__823",
+      "repo": "chaijs/chai",
+      "pr": 823,
+      "url": "https://github.com/chaijs/chai/pull/823",
+      "title": "Do not suppress `TypeError`s thrown on integrity checks",
+      "parentSha": "a6c2892ee2f53c052b5cdeb63e6af4268e98f2fb",
+      "fixSha": "ac0c5f1a16f7abe4d9d51f60f479ecf8850b30a8",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/assert.js",
+        "test/expect.js",
+        "test/should.js"
+      ],
+      "srcLines": 48
+    },
+    {
+      "id": "chaijs__chai__812",
+      "repo": "chaijs/chai",
+      "pr": 812,
+      "url": "https://github.com/chaijs/chai/pull/812",
+      "title": "Make 'empty' throw on non-string primitives and functions",
+      "parentSha": "5dd96a0a3d3bd711ddc688bcd395588aa17a8819",
+      "fixSha": "5b170b2e3bae6e918ef723c168668d829d7bc61b",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/expect.js",
+        "test/should.js"
+      ],
+      "srcLines": 26
+    },
+    {
+      "id": "chaijs__chai__133",
+      "repo": "chaijs/chai",
+      "pr": 133,
+      "url": "https://github.com/chaijs/chai/pull/133",
+      "title": "Fix assertions on functions that throw primitives",
+      "parentSha": "70e35937725a43b81dc13e4aab5afb5530d75416",
+      "fixSha": "df3b4485ebed5073af0a1adba8648921c42e11a6",
+      "srcFiles": [
+        "lib/chai/core/assertions.js"
+      ],
+      "testFiles": [
+        "test/should.js"
+      ],
+      "srcLines": 13
+    },
+    {
+      "id": "chaijs__chai__115",
+      "repo": "chaijs/chai",
+      "pr": 115,
+      "url": "https://github.com/chaijs/chai/pull/115",
+      "title": "FIX/TST: assert.Throw should check error type/message",
+      "parentSha": "b2642cfb80692f69281321fb760c84956d8569a0",
+      "fixSha": "4a3a118e87542a532a4cb9424aaaf9e5dafa5b29",
+      "srcFiles": [
+        "lib/chai/interface/assert.js"
+      ],
+      "testFiles": [
+        "test/assert.js"
+      ],
+      "srcLines": 16
+    },
+    {
+      "id": "pinojs__pino-pretty__46",
+      "repo": "pinojs/pino-pretty",
+      "pr": 46,
+      "url": "https://github.com/pinojs/pino-pretty/pull/46",
+      "title": "skip undefined values, fixes #45",
+      "parentSha": "39f4c71e144ecd41568274b536de4daedc1a365d",
+      "fixSha": "cbf3bf1a39f11117d8a10e59b8fa5dc6f5288b15",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/basic.test.js"
+      ],
+      "srcLines": 9
+    },
+    {
+      "id": "pinojs__pino-pretty__41",
+      "repo": "pinojs/pino-pretty",
+      "pr": 41,
+      "url": "https://github.com/pinojs/pino-pretty/pull/41",
+      "title": "fix: don't crash on undefined errorLikeObject",
+      "parentSha": "e4a5482be27b000362b5980ca6d3e88496f7b10d",
+      "fixSha": "14f1b1d356a92534073ca55190f11bd1b4517f31",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/error-objects.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "pinojs__pino-pretty__21",
+      "repo": "pinojs/pino-pretty",
+      "pr": 21,
+      "url": "https://github.com/pinojs/pino-pretty/pull/21",
+      "title": "If a value is undefined, we need to skip the key as well",
+      "parentSha": "66214a0fd9c68ad2095007af4fe3e909dc811257",
+      "fixSha": "b6be3efde22623da5cf9835a283735ce189ba74a",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/basic.test.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "pinojs__pino-pretty__19",
+      "repo": "pinojs/pino-pretty",
+      "pr": 19,
+      "url": "https://github.com/pinojs/pino-pretty/pull/19",
+      "title": "Do not crash with a property that has value undefined",
+      "parentSha": "034eaeea47ebad681194cf7513406d1ce1ccc312",
+      "fixSha": "dc30eeb51f09b529a8b787b1dd572bb9c7e6fb88",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/basic.test.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "pinojs__pino-pretty__11",
+      "repo": "pinojs/pino-pretty",
+      "pr": 11,
+      "url": "https://github.com/pinojs/pino-pretty/pull/11",
+      "title": "Deal with prettifier function returning `undefined`",
+      "parentSha": "214fcd133fd6e174eae7fc4f2785807d73bcf9ae",
+      "fixSha": "929964e7f0d75e38df62bc871d697614316d0904",
+      "srcFiles": [
+        "bin.js",
+        "index.js"
+      ],
+      "testFiles": [
+        "test/basic.test.js"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "pinojs__pino-pretty__2",
+      "repo": "pinojs/pino-pretty",
+      "pr": 2,
+      "url": "https://github.com/pinojs/pino-pretty/pull/2",
+      "title": "fix: null stack error",
+      "parentSha": "8e03060ca0742b7eeacfb88a5951f4b695de125d",
+      "fixSha": "3dc592570485eef6c875caa62343668f6c0746df",
+      "srcFiles": [
+        "index.js"
+      ],
+      "testFiles": [
+        "test/error-objects.test.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1076",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 1076,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/1076",
+      "title": "Throw EEXIST when ensureSymlink dest is a broken symlink",
+      "parentSha": "62a4e720804aaa45d377d06788e258375cc544fa",
+      "fixSha": "9c2d3c9736f7e7d38216259b45df0b618429661e",
+      "srcFiles": [
+        "lib/ensure/symlink.js"
+      ],
+      "testFiles": [
+        "lib/ensure/__tests__/symlink.test.js"
+      ],
+      "srcLines": 24
+    },
+    {
+      "id": "jprichardson__node-fs-extra__955",
+      "repo": "jprichardson/node-fs-extra",
+      "pr": 955,
+      "url": "https://github.com/jprichardson/node-fs-extra/pull/955",
+      "title": "Allow passing undefined opts to move()",
+      "parentSha": "7bb0120cec3690243f86e3eaafd9371aaaeb306a",
+      "fixSha": "5cadd767cc1ffb989abd29f19c23bff56a2a364b",
+      "srcFiles": [
+        "lib/move/move.js"
+      ],
+      "testFiles": [
+        "lib/__tests__/promise.test.js",
+        "lib/move/__tests__/move.test.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "node-fetch__node-fetch__1019",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1019,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1019",
+      "title": "Throw a `TypeError` on an invalid redirect option",
+      "parentSha": "5c657e7990fc454b67686ac23c96f9ffbbedca33",
+      "fixSha": "cb032ea44f2f4a6c486a5d3cb850c95ae1e19e8b",
+      "srcFiles": [
+        "src/index.js"
+      ],
+      "testFiles": [
+        "test/main.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "node-fetch__node-fetch__1050",
+      "repo": "node-fetch/node-fetch",
+      "pr": 1050,
+      "url": "https://github.com/node-fetch/node-fetch/pull/1050",
+      "title": "Allow `signal` to be `null` or `undefined`",
+      "parentSha": "d016690cd3ff3cfe48e87ff522379b4c85e402a9",
+      "fixSha": "c86886249a4b30cb83eda622371a15e2eba422b4",
+      "srcFiles": [
+        "src/request.js"
+      ],
+      "testFiles": [
+        "test/main.js"
+      ],
+      "srcLines": 3
+    },
+    {
+      "id": "node-fetch__node-fetch__700",
+      "repo": "node-fetch/node-fetch",
+      "pr": 700,
+      "url": "https://github.com/node-fetch/node-fetch/pull/700",
+      "title": "fix: Throw SyntaxError instead of FetchError in case of invalid JSON",
+      "parentSha": "fdd052598370a599625a10368886cc1ab03bc6d0",
+      "fixSha": "3f3d76d0dd604972270e1356909542b387d07c43",
+      "srcFiles": [
+        "src/body.js"
+      ],
+      "testFiles": [
+        "test/test.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "micromatch__picomatch__144",
+      "repo": "micromatch/picomatch",
+      "pr": 144,
+      "url": "https://github.com/micromatch/picomatch/pull/144",
+      "title": "fix: exception when glob pattern contains `constructor`",
+      "parentSha": "bf6a33bd3db990edfbfd20b3b160eed926cd07dd",
+      "fixSha": "cc761526c226ba919ae54d8cfa6227d7cceeed96",
+      "srcFiles": [
+        "lib/constants.js"
+      ],
+      "testFiles": [
+        "test/malicious.js"
+      ],
+      "srcLines": 1
+    },
+    {
+      "id": "axios__axios__10899",
+      "repo": "axios/axios",
+      "pr": 10899,
+      "url": "https://github.com/axios/axios/pull/10899",
+      "title": "fix(core): keep default validateStatus when request passes undefined",
+      "parentSha": "614f4552a17de757d4171ad7c3bd38c9c1025fd8",
+      "fixSha": "a8e4f13aeecc45a3b8fab3ecfd9ddb5d70fb772b",
+      "srcFiles": [
+        "index.d.cts",
+        "lib/core/Axios.js",
+        "lib/core/mergeConfig.js",
+        "lib/defaults/transitional.js"
+      ],
+      "testFiles": [
+        "tests/browser/requests.browser.test.js",
+        "tests/unit/core/mergeConfig.test.js"
+      ],
+      "srcLines": 37
+    },
+    {
+      "id": "axios__axios__7276",
+      "repo": "axios/axios",
+      "pr": 7276,
+      "url": "https://github.com/axios/axios/pull/7276",
+      "title": "fix: prevent undefined error codes in settle",
+      "parentSha": "e57349992f230b6b13e80613eb84302560aa5ba8",
+      "fixSha": "5107ee69aee527b19eabaf80000ca65752135435",
+      "srcFiles": [
+        "lib/core/settle.js"
+      ],
+      "testFiles": [
+        "tests/unit/core/settle.test.js"
+      ],
+      "srcLines": 18
+    },
+    {
+      "id": "axios__axios__7260",
+      "repo": "axios/axios",
+      "pr": 7260,
+      "url": "https://github.com/axios/axios/pull/7260",
+      "title": "fix(fetch): defer global access to avoid module-load TypeError",
+      "parentSha": "ad68e1a484b50086af427f767bbd7d6e3aab7ac3",
+      "fixSha": "e57349992f230b6b13e80613eb84302560aa5ba8",
+      "srcFiles": [
+        "lib/adapters/fetch.js"
+      ],
+      "testFiles": [
+        "tests/unit/adapters/fetch.test.js"
+      ],
+      "srcLines": 15
+    },
+    {
+      "id": "axios__axios__10687",
+      "repo": "axios/axios",
+      "pr": 10687,
+      "url": "https://github.com/axios/axios/pull/10687",
+      "title": "fix: update the implementation to rather parse out the values than throw",
+      "parentSha": "c7a76ddbf277db864ee6cfb4ef17b8a08ffbe3f5",
+      "fixSha": "163da7226fd2cd21f0f238f99b2f75a51bf9b2a3",
+      "srcFiles": [
+        "lib/core/AxiosHeaders.js",
+        "lib/helpers/shouldBypassProxy.js"
+      ],
+      "testFiles": [
+        "tests/browser/adapter.browser.test.js",
+        "tests/unit/adapters/fetch.test.js",
+        "tests/unit/adapters/http.test.js",
+        "tests/unit/axiosHeaders.test.js",
+        "tests/unit/helpers/shouldBypassProxy.test.js"
+      ],
+      "srcLines": 55
+    },
+    {
+      "id": "jquery__jquery__4766",
+      "repo": "jquery/jquery",
+      "pr": 4766,
+      "url": "https://github.com/jquery/jquery/pull/4766",
+      "title": "Attributes: Drop the `toggleClass(boolean|undefined)` signature",
+      "parentSha": "68b4ec59c8f290d680e9db4bc980655660817dd1",
+      "fixSha": "a4421101fd6d9d7b0550210f8e8690641733dd9a",
+      "srcFiles": [
+        "src/attributes/classes.js"
+      ],
+      "testFiles": [
+        "test/unit/attributes.js"
+      ],
+      "srcLines": 56
+    },
+    {
+      "id": "jquery__jquery__4799",
+      "repo": "jquery/jquery",
+      "pr": 4799,
+      "url": "https://github.com/jquery/jquery/pull/4799",
+      "title": "Event: Don't crash if an element is removed on blur",
+      "parentSha": "a503c691dc06c59acdafef6e54eca2613c6e4032",
+      "fixSha": "5c2d08704e289dd2745bcb0557b35a9c0e6af4a4",
+      "srcFiles": [
+        "src/event.js"
+      ],
+      "testFiles": [
+        "test/unit/event.js"
+      ],
+      "srcLines": 8
+    },
+    {
+      "id": "jquery__jquery__5106",
+      "repo": "jquery/jquery",
+      "pr": 5106,
+      "url": "https://github.com/jquery/jquery/pull/5106",
+      "title": "CSS: Don’t trim whitespace of undefined custom property",
+      "parentSha": "d153c375e67f2c2dba82c2fb079c36b8d795e66a",
+      "fixSha": "ed306c0261ab63746040e5d58bb4477c3069a427",
+      "srcFiles": [
+        "src/css/curCSS.js"
+      ],
+      "testFiles": [
+        "test/unit/css.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "jquery__jquery__5120",
+      "repo": "jquery/jquery",
+      "pr": 5120,
+      "url": "https://github.com/jquery/jquery/pull/5120",
+      "title": "CSS: Return `undefined` for whitespace-only CSS variable values",
+      "parentSha": "25400750fb2e08b0a7e1a752a3ca0e9eaec16163",
+      "fixSha": "7eb0019640a5856c42b451551eb7f995d913eba9",
+      "srcFiles": [
+        "src/css/curCSS.js"
+      ],
+      "testFiles": [
+        "test/unit/css.js"
+      ],
+      "srcLines": 28
+    },
+    {
+      "id": "jquery__jquery__5139",
+      "repo": "jquery/jquery",
+      "pr": 5139,
+      "url": "https://github.com/jquery/jquery/pull/5139",
+      "title": "Ajax: Support `null` as success functions in `jQuery.get`",
+      "parentSha": "8c7da22caeae8c2c3f7e9869d5f47414669f106c",
+      "fixSha": "74978b7e892537559850cda7332bdab8106e6354",
+      "srcFiles": [
+        "src/ajax.js",
+        "src/ajax/xhr.js"
+      ],
+      "testFiles": [
+        "test/unit/ajax.js"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "jquery__jquery__4108",
+      "repo": "jquery/jquery",
+      "pr": 4108,
+      "url": "https://github.com/jquery/jquery/pull/4108",
+      "title": "Serialize: jQuery.param: return empty string when given null/undefined",
+      "parentSha": "4f3b8f0d0bd2b02960a42e64be0dcbf8073c94bb",
+      "fixSha": "0645099e027cd0e31a828572169a8c25474e2b5c",
+      "srcFiles": [
+        "src/serialize.js"
+      ],
+      "testFiles": [
+        "test/unit/serialize.js"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "knex__knex__4289",
+      "repo": "knex/knex",
+      "pr": 4289,
+      "url": "https://github.com/knex/knex/pull/4289",
+      "title": "Throw error if the array passed to insert is empty",
+      "parentSha": "b20a31fe5d0256234e1542c1ec4cbe2082f9970e",
+      "fixSha": "c43fd7269e417b42c67491348f2f6a3d5ce01315",
+      "srcFiles": [
+        "lib/dialects/mssql/index.js",
+        "lib/dialects/mysql/index.js",
+        "lib/dialects/oracle/index.js",
+        "lib/dialects/postgres/index.js",
+        "lib/dialects/sqlite3/index.js"
+      ],
+      "testFiles": [
+        "test/integration/query/inserts.js"
+      ],
+      "srcLines": 20
+    },
+    {
+      "id": "knex__knex__5181",
+      "repo": "knex/knex",
+      "pr": 5181,
+      "url": "https://github.com/knex/knex/pull/5181",
+      "title": "Fixes Maria issue with 'NULL' returned instead of NULL on MariaDB 10.2.6+",
+      "parentSha": "bf4318f0ec4e85ed7d1efdf882fba67e7e9c947a",
+      "fixSha": "b20047bba5c4baea221b78d1c51a6f94a1b081b6",
+      "srcFiles": [
+        "lib/dialects/mysql/query/mysql-querycompiler.js"
+      ],
+      "testFiles": [
+        "test/integration2/query/misc/additional.spec.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "knex__knex__4720",
+      "repo": "knex/knex",
+      "pr": 4720,
+      "url": "https://github.com/knex/knex/pull/4720",
+      "title": "Support for 'is null' in 'order by' (#3667)",
+      "parentSha": "d45a8c86075f90ac7b0bd0fe2388f2bcafe54d0c",
+      "fixSha": "126b84639e0fdc0bb6561efcfea59decefbd6656",
+      "srcFiles": [
+        "lib/dialects/mssql/query/mssql-querycompiler.js",
+        "lib/query/querybuilder.js",
+        "lib/query/querycompiler.js"
+      ],
+      "testFiles": [
+        "test/integration2/query/select/selects.spec.js",
+        "test/unit/query/builder.js"
+      ],
+      "srcLines": 35
+    },
+    {
+      "id": "mongodb__node-mongodb-native__4718",
+      "repo": "mongodb/node-mongodb-native",
+      "pr": 4718,
+      "url": "https://github.com/mongodb/node-mongodb-native/pull/4718",
+      "title": "feat(NODE-4184)!: don't throw on aggregate with write concern and explain",
+      "parentSha": "25de3df9d48dc0c52a99553ce3e75e270f15d55c",
+      "fixSha": "88e02a41eaf69da100b2beeabc67a26406d4f2b7",
+      "srcFiles": [
+        "src/operations/aggregate.ts"
+      ],
+      "testFiles": [
+        "test/integration/crud/aggregation.test.ts",
+        "test/unit/operations/aggregate.test.ts"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "mongodb__node-mongodb-native__4711",
+      "repo": "mongodb/node-mongodb-native",
+      "pr": 4711,
+      "url": "https://github.com/mongodb/node-mongodb-native/pull/4711",
+      "title": "feat(NODE-6065)!: throw MongoRuntimeError instead of MissingDependencyError in crypto connection",
+      "parentSha": "dab4c7c8279ac1112d99d7ceca505632a45d0787",
+      "fixSha": "ff229fa8e4c906f5980ee4311c0eb0d883909934",
+      "srcFiles": [
+        "src/cmap/connection.ts"
+      ],
+      "testFiles": [
+        "test/unit/cmap/connection.test.ts"
+      ],
+      "srcLines": 7
+    },
+    {
+      "id": "mongodb__node-mongodb-native__4488",
+      "repo": "mongodb/node-mongodb-native",
+      "pr": 4488,
+      "url": "https://github.com/mongodb/node-mongodb-native/pull/4488",
+      "title": "fix(NODE-6878): documents.clear() throws a TypeError after cursor is rewound",
+      "parentSha": "8c86e303594bad8c7b8cd9033fe47afe1e813388",
+      "fixSha": "a1fffeb0e7fbd41832e6ae751a3f7369ea585b20",
+      "srcFiles": [
+        "src/cmap/wire_protocol/responses.ts"
+      ],
+      "testFiles": [
+        "test/integration/crud/find.test.js"
+      ],
+      "srcLines": 9
+    },
+    {
+      "id": "ajv-validator__ajv__2487",
+      "repo": "ajv-validator/ajv",
+      "pr": 2487,
+      "url": "https://github.com/ajv-validator/ajv/pull/2487",
+      "title": "fix: #2482 Infinity and NaN serialise to null",
+      "parentSha": "f06766f33ed7291f84c19f22a1286a34475fbdaf",
+      "fixSha": "69568d08564303e2c32a2de61feb833b41075f96",
+      "srcFiles": [
+        "lib/compile/jtd/serialize.ts",
+        "lib/core.ts"
+      ],
+      "testFiles": [
+        "spec/jtd-schema.spec.ts"
+      ],
+      "srcLines": 16
+    },
+    {
+      "id": "hapijs__joi__3160",
+      "repo": "hapijs/joi",
+      "pr": 3160,
+      "url": "https://github.com/hapijs/joi/pull/3160",
+      "title": "feat: accept undefined values in prepare",
+      "parentSha": "fc3f3bcb58ce7c3d2e7645bc7b17f012a2e7649b",
+      "fixSha": "1ec93ab95d4c0e73edfcf3bac2165731e45996cb",
+      "srcFiles": [
+        "lib/extend.js",
+        "lib/schemas.js",
+        "lib/validator.js"
+      ],
+      "testFiles": [
+        "test/extend.js",
+        "test/index.ts"
+      ],
+      "srcLines": 25
+    },
+    {
+      "id": "hapijs__joi__2208",
+      "repo": "hapijs/joi",
+      "pr": 2208,
+      "url": "https://github.com/hapijs/joi/pull/2208",
+      "title": "fix: describe() on schema with default value null",
+      "parentSha": "cdb482107044c9b373edc94b5d87f4461c1f47e7",
+      "fixSha": "3de136853e825688c5c8352bc763c58d5574418e",
+      "srcFiles": [
+        "lib/manifest.js"
+      ],
+      "testFiles": [
+        "test/manifest.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "hapijs__joi__1652",
+      "repo": "hapijs/joi",
+      "pr": 1652,
+      "url": "https://github.com/hapijs/joi/pull/1652",
+      "title": "Throw typed ValidationErrors",
+      "parentSha": "4a2de06c772ac7446d5393a969eb95ef8420412e",
+      "fixSha": "004385990b65dbbedaa2df27f70825ab68945723",
+      "srcFiles": [
+        "lib/errors.js",
+        "lib/index.js"
+      ],
+      "testFiles": [
+        "test/index.js"
+      ],
+      "srcLines": 53
+    },
+    {
+      "id": "hapijs__joi__102",
+      "repo": "hapijs/joi",
+      "pr": 102,
+      "url": "https://github.com/hapijs/joi/pull/102",
+      "title": "Exception no longer thrown when path missing from error",
+      "parentSha": "3e46467e12d6dd926a6a2a19723af4ac1e91ba63",
+      "fixSha": "8e402d3cb9c937fdee6240e87e1d620861ca5446",
+      "srcFiles": [
+        "lib/errors.js"
+      ],
+      "testFiles": [
+        "test/types/array.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "jquense__yup__1982",
+      "repo": "jquense/yup",
+      "pr": 1982,
+      "url": "https://github.com/jquense/yup/pull/1982",
+      "title": "Potentially breaking: Make null validation errors consistent across schema",
+      "parentSha": "4ed45762e955ac6af0dec935a91e815a5a1cf5b9",
+      "fixSha": "f99949747456d7bf55da3dd38dcf86bbddba3169",
+      "srcFiles": [
+        "src/date.ts",
+        "src/number.ts",
+        "src/object.ts",
+        "src/schema.ts"
+      ],
+      "testFiles": [
+        "test/date.ts",
+        "test/number.ts",
+        "test/object.ts"
+      ],
+      "srcLines": 36
+    },
+    {
+      "id": "jquense__yup__1177",
+      "repo": "jquense/yup",
+      "pr": 1177,
+      "url": "https://github.com/jquense/yup/pull/1177",
+      "title": "Do not initialize spec values with undefined",
+      "parentSha": "e785e1a4ddf1b7fb2d1ef48cb258d8e21a775446",
+      "fixSha": "e8e5b469e61a366288faec4ab664757fbb25fecd",
+      "srcFiles": [
+        "src/schema.ts"
+      ],
+      "testFiles": [
+        "test/mixed.js"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "jquense__yup__950",
+      "repo": "jquense/yup",
+      "pr": 950,
+      "url": "https://github.com/jquense/yup/pull/950",
+      "title": "Handle sparse array positions as undefined V2",
+      "parentSha": "27b287ba0dd8981ddb330c28123b41d85c4c8853",
+      "fixSha": "4e77348bca66aab0fffc8717c7f0df417d4754ee",
+      "srcFiles": [
+        "src/array.js"
+      ],
+      "testFiles": [
+        "test/array.js"
+      ],
+      "srcLines": 15
+    },
+    {
+      "id": "immutable-js__immutable-js__2235",
+      "repo": "immutable-js/immutable-js",
+      "pr": 2235,
+      "url": "https://github.com/immutable-js/immutable-js/pull/2235",
+      "title": "fix(List): preserve undefined values when grown past 32 elements",
+      "parentSha": "50bf39e94105f83f1132cce02b9ee6c45cc7d9ca",
+      "fixSha": "009164facb3c69870c6ad4c6472b1baeb02fcdf7",
+      "srcFiles": [
+        "eslint.config.mjs",
+        "src/List.js"
+      ],
+      "testFiles": [
+        "__tests__/List.ts"
+      ],
+      "srcLines": 40
+    },
+    {
+      "id": "immutable-js__immutable-js__2065",
+      "repo": "immutable-js/immutable-js",
+      "pr": 2065,
+      "url": "https://github.com/immutable-js/immutable-js/pull/2065",
+      "title": "Fix `Uncaught TypeError: keyPath.slice is not a function` for ArrayLike method",
+      "parentSha": "96bf1f9721abf3e18c874400930dd6764d8116b9",
+      "fixSha": "2a62b652745471a9449d5cc52ca1c13a788fec00",
+      "srcFiles": [
+        "src/functional/updateIn.js"
+      ],
+      "testFiles": [
+        "__tests__/updateIn.ts"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "immutable-js__immutable-js__1994",
+      "repo": "immutable-js/immutable-js",
+      "pr": 1994,
+      "url": "https://github.com/immutable-js/immutable-js/pull/1994",
+      "title": "Fix Repeat(<value>).equals(undefined) incorrectly returning true",
+      "parentSha": "d7664bf9d3539da8ea095f2ed08bbe1cd0d46071",
+      "fixSha": "be3cb9a7ae9a29f82c9d0c595f5f3cb957d7006c",
+      "srcFiles": [
+        "src/Repeat.js"
+      ],
+      "testFiles": [
+        "__tests__/Repeat.ts"
+      ],
+      "srcLines": 2
+    },
+    {
+      "id": "immutable-js__immutable-js__1368",
+      "repo": "immutable-js/immutable-js",
+      "pr": 1368,
+      "url": "https://github.com/immutable-js/immutable-js/pull/1368",
+      "title": "Allow intermediate null value in getIn path.",
+      "parentSha": "140c8f5abf05bfc2ce2643f79f6880c25d4b423f",
+      "fixSha": "7b7dba90d0bba84a7d6da719ab6f3d636c8a4125",
+      "srcFiles": [
+        "src/CollectionImpl.js"
+      ],
+      "testFiles": [
+        "__tests__/getIn.ts"
+      ],
+      "srcLines": 4
+    },
+    {
+      "id": "immutable-js__immutable-js__1334",
+      "repo": "immutable-js/immutable-js",
+      "pr": 1334,
+      "url": "https://github.com/immutable-js/immutable-js/pull/1334",
+      "title": "Do not throw when printing value that cannot be coerced to primitive",
+      "parentSha": "7c3e6c06145acc6d5c4f15c04160bedccc4edae2",
+      "fixSha": "a91db8f8e7d7503e418282b073f7c59ee494e95c",
+      "srcFiles": [
+        "src/utils/quoteString.js"
+      ],
+      "testFiles": [
+        "__tests__/issues.ts"
+      ],
+      "srcLines": 6
+    },
+    {
+      "id": "immutable-js__immutable-js__1319",
+      "repo": "immutable-js/immutable-js",
+      "pr": 1319,
+      "url": "https://github.com/immutable-js/immutable-js/pull/1319",
+      "title": "Do not throw from hasIn",
+      "parentSha": "5381bfc9958a222655782d9e621f3566cd5b6a43",
+      "fixSha": "2a1759cbb3e804f8c44a052ee4169f54bd8c7867",
+      "srcFiles": [
+        "src/CollectionImpl.js"
+      ],
+      "testFiles": [
+        "__tests__/List.ts"
+      ],
+      "srcLines": 50
+    },
+    {
+      "id": "immutable-js__immutable-js__1233",
+      "repo": "immutable-js/immutable-js",
+      "pr": 1233,
+      "url": "https://github.com/immutable-js/immutable-js/pull/1233",
+      "title": "Deprecate getIn null throwing",
+      "parentSha": "e30d9c84da925e3dd3d4f37f1cb28bf1c8b9973f",
+      "fixSha": "a26b771ccf51a95b327b856dc0a4f43c61ba039c",
+      "srcFiles": [
+        "src/CollectionImpl.js"
+      ],
+      "testFiles": [
+        "__tests__/updateIn.ts"
+      ],
+      "srcLines": 18
+    },
+    {
+      "id": "immutable-js__immutable-js__1226",
+      "repo": "immutable-js/immutable-js",
+      "pr": 1226,
+      "url": "https://github.com/immutable-js/immutable-js/pull/1226",
+      "title": "Fix to issue #1220 - exception thrown when iterating the result of re…",
+      "parentSha": "9d8a299ed84013f3a9d2d355931269c950e49e63",
+      "fixSha": "eba7764a1d45c42ae141a1913dda3ef087ed6867",
+      "srcFiles": [
+        "src/Operations.js"
+      ],
+      "testFiles": [
+        "__tests__/issues.ts"
+      ],
+      "srcLines": 5
+    }
+  ]
+}
