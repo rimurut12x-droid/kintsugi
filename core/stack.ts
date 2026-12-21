@@ -93,5 +93,13 @@ export function reproMatches(want: ErrorSig, testOutput: string): boolean {
   if (!top) return false;
   const type = want.type.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   if (!new RegExp(`(^|[^A-Za-z0-9_])${type}\\b`, "m").test(testOutput)) return false;
-  return parseFrames(testOutput).some((f) => sameFile(f.file, top.file) && (top.fn === null || f.fn === top.fn));
+  const fn = top.fn === null ? null : baseName(top.fn);
+  return parseFrames(testOutput).some((f) => sameFile(f.file, top.file) && (fn === null || (f.fn !== null && baseName(f.fn) === fn)));
+}
+
+// "Object.createSymlinkSync", "async Function.bestBy [as pick]" -> "createSymlinkSync" / "bestBy":
+// V8 names a frame after the receiver it was called through, which differs between callers.
+function baseName(fn: string): string {
+  const s = fn.replace(/^async\s+/, "").replace(/\s*\[as [^\]]+\]$/, "");
+  return s.slice(s.lastIndexOf(".") + 1);
 }

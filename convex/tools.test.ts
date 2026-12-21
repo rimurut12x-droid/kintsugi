@@ -80,4 +80,22 @@ describe("run_tests", () => {
     expect(JSON.stringify(out)).toMatch(/time/i);
     expect(sandbox.exec).not.toHaveBeenCalled();
   });
+
+describe("agent feedback", () => {
+  it("logs a refused write as a timeline event so a stuck run can be explained", async () => {
+    const c = ctx("repro");
+    await call(makeTools(c), "write_file", { path: "test/other.test.ts", content: "x" });
+    expect(vi.mocked(c.onEvent).mock.calls.map((x) => x[0]).join("\n")).toMatch(/refused write to test\/other\.test\.ts/);
+  });
+  it("tells the agent when its repro test passed, because it must fail", async () => {
+    vi.mocked(sandbox.exec).mockResolvedValueOnce({ exitCode: 0, output: "1 passing", timedOut: false });
+    const out = (await call(makeTools(ctx("repro")), "run_tests", { which: "repro" })) as { note?: string };
+    expect(out.note).toMatch(/must fail/i);
+  });
+  it("adds no note in the patch phase, where passing is the goal", async () => {
+    vi.mocked(sandbox.exec).mockResolvedValueOnce({ exitCode: 0, output: "1 passing", timedOut: false });
+    const out = (await call(makeTools(ctx("patch")), "run_tests", { which: "repro" })) as { note?: string };
+    expect(out.note).toBeUndefined();
+  });
+});
 });

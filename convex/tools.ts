@@ -62,9 +62,11 @@ export function makeTools(c: ToolCtx) {
     inputSchema: z.object({ path: z.string(), content: z.string() }),
     execute: async ({ path, content }: { path: string; content: string }) => {
       const bad = pathError(path);
-      if (bad) return `REFUSED: ${bad}`;
-      const check = canWrite(c.phase, path, c.reproPath);
-      if (!check.ok) return `REFUSED: ${check.reason}`;
+      const check = bad ? ({ ok: false, reason: bad } as const) : canWrite(c.phase, path, c.reproPath);
+      if (!check.ok) {
+        await c.onEvent(`refused write to ${path.slice(0, 120)}: ${check.reason}`);
+        return `REFUSED: ${check.reason}`;
+      }
       const body = content === "" || content.endsWith("\n") ? content : content + "\n"; // models often drop the final newline
       const b64 = Buffer.from(body, "utf8").toString("base64");
       const dir = path.includes("/") ? path.slice(0, path.lastIndexOf("/")) : ".";
@@ -84,7 +86,11 @@ export function makeTools(c: ToolCtx) {
       const cmd = which === "repro" ? c.testCmd.one(c.reproPath) : c.testCmd.all;
       const r = await sh(`${cmd} 2>&1`, sec);
       await c.onEvent(`ran ${which} tests: exit ${r.exitCode ?? "timeout"}`);
-      return { exitCode: r.exitCode, timedOut: r.timedOut, output: errorExcerpt(r.output, 120).slice(0, MAX_OUT) };
+      const note =
+        c.phase === "repro" && which === "repro" && r.exitCode === 0
+          ? `The repro test passed, but it must fail with the production error. Call the code so the error is thrown and do not catch or assert on it. The file must be ${c.reproPath}.`
+          : undefined;
+      return { exitCode: r.exitCode, timedOut: r.timedOut, output: errorExcerpt(r.output, 120).slice(0, MAX_OUT), ...(note ? { note } : {}) };
     },
   });
 

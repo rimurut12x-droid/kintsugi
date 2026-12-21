@@ -75,3 +75,19 @@ describe("browser frames from source maps", () => {
     expect(topRepoFrame(sig)?.fn).toBe("dueLabel");
   });
 });
+
+describe("reproMatches with receiver prefixes", () => {
+  const sig = { type: "Error", message: "ENOENT", frames: [{ file: "lib/ensure/symlink.js", fn: "createSymlinkSync", line: 49 }] };
+  it("matches the same function called through another receiver", () => {
+    const out = "Error: ENOENT: x\n    at Object.createSymlinkSync (/home/daytona/repo/lib/ensure/symlink.js:49:24)\n";
+    expect(reproMatches(sig, out)).toBe(true);
+  });
+  it("matches across [as alias] and Function./async prefixes", () => {
+    const s2 = { type: "TypeError", message: "x", frames: [{ file: "src/impl/util.js", fn: "Function.bestBy", line: 55 }] };
+    expect(reproMatches(s2, "TypeError: x\n    at async bestBy [as pick] (/r/src/impl/util.js:55:3)\n")).toBe(true);
+  });
+  it("still refuses a different function in the same file", () => {
+    const out = "Error: ENOENT: x\n    at Object.removeSync (/home/daytona/repo/lib/ensure/symlink.js:80:2)\n";
+    expect(reproMatches(sig, out)).toBe(false);
+  });
+});
