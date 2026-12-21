@@ -1,4 +1,5 @@
 import { createHmac } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { convexTest } from "convex-test";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { internal } from "./_generated/api";
@@ -72,6 +73,47 @@ describe("POST /api/sentry", () => {
     for (let i = 0; i < 10; i++) expect((await post(t, hook(`2${i}`))).status).toBe(202);
     expect((await post(t, hook("299"))).status).toBe(429);
     expect(await claims(t)).toHaveLength(10);
+  });
+});
+
+describe("fromIssue", () => {
+  const SHA = "a".repeat(40);
+  const EVENT = { ...JSON.parse(readFileSync(new URL("../core/fixtures/sentry-event.json", import.meta.url), "utf8")), release: `kintsugi-demo@${SHA}` };
+  let compare = "ahead";
+  const urls: string[] = [];
+  beforeEach(() => {
+    vi.useFakeTimers();
+    vi.stubEnv("SENTRY_ORG", "org");
+    vi.stubEnv("SENTRY_AUTH_TOKEN", "t");
+    vi.stubEnv("GITHUB_PR_TOKEN", "g");
+    urls.length = 0;
+    vi.stubGlobal("fetch", vi.fn(async (u: string) => {
+      urls.push(u);
+      if (u.includes("api.github.com")) return new Response(JSON.stringify({ status: compare }), { status: 200 });
+      return new Response(JSON.stringify(EVENT), { status: 200 });
+    }));
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllEnvs();
+    vi.unstubAllGlobals();
+  });
+  const runs = (t: ReturnType<typeof convexTest>) => t.run((ctx) => ctx.db.query("runs").collect());
+
+  it("starts a run when the release commit is on the demo repo's main branch", async () => {
+    compare = "ahead";
+    const t = convexTest(schema, modules);
+    await t.action(internal.intake.fromIssue, { issueId: "1", title: "TypeError: x" });
+    expect(urls.some((u) => u.endsWith(`/compare/${SHA}...main`))).toBe(true);
+    expect((await runs(t)).map((r) => r.sha)).toEqual([SHA]);
+  });
+  it("refuses a release commit that is not on main, such as one that only exists in a fork", async () => {
+    compare = "diverged";
+    const t = convexTest(schema, modules);
+    await t.mutation(internal.intake.claim, { issueId: "2", title: "TypeError: x" });
+    await t.action(internal.intake.fromIssue, { issueId: "2", title: "TypeError: x" });
+    expect(await runs(t)).toEqual([]);
+    expect((await claims(t))[0].note).toMatch(/not on the demo repo's main branch/);
   });
 });
 

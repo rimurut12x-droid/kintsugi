@@ -152,6 +152,7 @@ export const reproduce = internalAction({
       const deadline = Date.now() + ACTION_BUDGET_MS;
       const { box, env } = await envFor(run);
       const reproPath = run.reproPath!;
+      if (!SAFE_PATH.test(reproPath)) throw new Error(`Unsafe repro path: ${reproPath.slice(0, 80)}`);
       const tools = makeTools({
         boxId: box.id, repoDir: DIR, phase: "repro", reproPath, testCmd: testCommands(env.runner, env.pm), deadline,
         onEvent: (text) => log(ctx, runId, "repro", text),
@@ -167,8 +168,15 @@ export const reproduce = internalAction({
         await log(ctx, runId, "repro", `Repro test exit ${r.exitCode ?? "timeout"}; same error: ${matched ? "yes" : "no"}.`);
         return finish(ctx, run, "no_repro", MSG_NO_REPRO, { redLog: errorExcerpt(r.output, 40) });
       }
-      // Freeze the repro test so the patch phase is measured against exactly this file.
-      await exec(box, `git add -A && git -c user.name=kintsugi -c user.email=kintsugi@invalid commit -qm "kintsugi: repro test" --no-verify`, { cwd: DIR, timeoutSec: 30 });
+      // Freeze the repro test so the patch phase is measured against exactly this file. The test is code that
+      // ran in the sandbox: if it changed any tracked file, the red result is not a reproduction of production.
+      await exec(box, `git add -- '${reproPath}' && git -c user.name=kintsugi -c user.email=kintsugi@invalid commit -qm "kintsugi: repro test" --no-verify`, { cwd: DIR, timeoutSec: 30 });
+      const dirty = (await exec(box, "git status --porcelain --untracked-files=no", { cwd: DIR, timeoutSec: 30 })).output.trim();
+      if (dirty) {
+        await log(ctx, runId, "repro", `The repro test changed tracked files (${dirty.split("\n").length}), so it does not count.`);
+        return finish(ctx, run, "no_repro", MSG_NO_REPRO, { redLog: errorExcerpt(r.output, 40) });
+      }
+      await exec(box, "git clean -qfd", { cwd: DIR, timeoutSec: 30 });
       await log(ctx, runId, "repro", `Reproduced: ${run.error.type} from ${run.error.frames[0]?.fn ?? "?"}. The test is red.`);
       await ctx.runMutation(internal.runs.patch, { id: runId, status: "patching", redLog: errorExcerpt(r.output, 40) });
       await ctx.scheduler.runAfter(0, internal.pipeline.patch, { runId });
@@ -188,14 +196,15 @@ export const patch = internalAction({
       const cmds = testCommands(env.runner, env.pm);
       await ctx.runMutation(internal.runs.patch, { id: runId, attempt });
       await log(ctx, runId, "patch", `Attempt ${attempt} of ${MAX_ATTEMPTS}.`);
-      if (attempt > 1) await exec(box, "git checkout -q -- . && git clean -qfd -e node_modules", { cwd: DIR, timeoutSec: 60 });
+      if (attempt > 1) await exec(box, "git reset -q && git checkout -q -- . && git clean -qfd -e node_modules", { cwd: DIR, timeoutSec: 60 });
       const tools = makeTools({ boxId: box.id, repoDir: DIR, phase: "patch", reproPath, testCmd: cmds, deadline, onEvent: (t) => log(ctx, runId, "patch", t) });
       const a = await runAgent("patch", tools, patchPrompt(run.error, reproPath, attempt, run.lastOutput, run.inputs), { tokensLeft, maxSteps: MAX_STEPS.patch });
       await ctx.runMutation(internal.runs.patch, { id: runId, addTokens: a.tokens });
       const after = { ...run, attempt, tokens: run.tokens + a.tokens };
       if (a.stoppedForBudget) return finish(ctx, after, "not_fixed", MSG_BUDGET);
 
-      const changed = (await exec(box, "git diff --name-only HEAD", { cwd: DIR, timeoutSec: 30 })).output.split("\n").map((s) => s.trim()).filter(Boolean);
+      // -N (intent to add) puts new, non-ignored files into the diff, so the guard and the PR see them too.
+      const changed = (await exec(box, "git add -A -N && git diff --name-only HEAD", { cwd: DIR, timeoutSec: 30 })).output.split("\n").map((s) => s.trim()).filter(Boolean);
       const illegal = changed.filter((p) => !canWrite("patch", p, reproPath).ok);
       const reproAfter = await suite(box, env, deadline, cmds.one(reproPath));
       const suiteAfter = await suite(box, env, deadline);

@@ -56,6 +56,8 @@ export function makeTools(c: ToolCtx) {
     },
   });
 
+  const OUT_OF_SCOPE = "KINTSUGI_OUT_OF_SCOPE";
+
   const write_file = createTool({
     id: "write_file",
     description: "Replace the whole content of a file. Tests are locked in the patch phase.",
@@ -70,7 +72,15 @@ export function makeTools(c: ToolCtx) {
       const body = content === "" || content.endsWith("\n") ? content : content + "\n"; // models often drop the final newline
       const b64 = Buffer.from(body, "utf8").toString("base64");
       const dir = path.includes("/") ? path.slice(0, path.lastIndexOf("/")) : ".";
-      const r = await sh(`mkdir -p -- '${dir}' && printf '%s' '${b64}' | base64 -d > '${path}'`, 30);
+      // Gitignored paths (node_modules, dist) and paths through a symlink are out of scope: the final diff
+      // cannot see them, so a write there could change what the tests run without showing up in the PR.
+      const scope = `if git check-ignore -q -- '${path}' || [ "$(realpath -m -- '${path}')" != "$PWD/${path}" ]; then echo ${OUT_OF_SCOPE}; exit 3; fi`;
+      const r = await sh(`${scope}; mkdir -p -- '${dir}' && printf '%s' '${b64}' | base64 -d > '${path}'`, 30);
+      if (r.exitCode === 3 && r.output.includes(OUT_OF_SCOPE)) {
+        const reason = "path is gitignored or goes through a symlink";
+        await c.onEvent(`refused write to ${path.slice(0, 120)}: ${reason}`);
+        return `REFUSED: ${reason}`;
+      }
       await c.onEvent(`wrote ${path} (${content.split("\n").length} lines)`);
       return r.exitCode === 0 ? `ok: wrote ${path}` : `ERROR: ${r.output.slice(0, 500)}`;
     },

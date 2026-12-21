@@ -145,6 +145,37 @@ describe("pipeline", () => {
     expect(run?.verdict).not.toBe("fixed");
   });
 
+  it("freezes only the repro file, and a repro that changed source files is not a reproduction", async () => {
+    script.unshift([/git status --porcelain --untracked-files=no/, ok(" M src/split.ts")]);
+    const t = convexTest(schema, modules);
+    const id = await newRun(t);
+    await t.action(internal.pipeline.start, { runId: id });
+    await t.action(internal.pipeline.reproduce, { runId: id });
+    expect(cmds.some((c) => /git add -- 'test\/kintsugi\.repro\.test\.ts'/.test(c))).toBe(true);
+    expect(cmds.some((c) => /git add -A(?! -N)/.test(c))).toBe(false);
+    expect(await get(t, id)).toMatchObject({ status: "done", verdict: "no_repro" });
+  });
+
+  it("counts new untracked source files as changed, so the guard checks them and the PR carries them", async () => {
+    const t = convexTest(schema, modules);
+    const id = await newRun(t);
+    await t.action(internal.pipeline.start, { runId: id });
+    await t.action(internal.pipeline.reproduce, { runId: id });
+    await t.action(internal.pipeline.patch, { runId: id });
+    expect(cmds.find((c) => c.includes("git diff --name-only"))).toMatch(/git add -A -N && git diff --name-only HEAD/);
+  });
+
+  it("a retry drops the last attempt's new files too", async () => {
+    fixWorks = false;
+    const t = convexTest(schema, modules);
+    const id = await newRun(t);
+    await t.action(internal.pipeline.start, { runId: id });
+    await t.action(internal.pipeline.reproduce, { runId: id });
+    await t.action(internal.pipeline.patch, { runId: id });
+    await t.action(internal.pipeline.patch, { runId: id });
+    expect(cmds.some((c) => /^git reset -q && git checkout -q -- \. && git clean -qfd/.test(c))).toBe(true);
+  });
+
   it("an install crash ends as infra with the Sentry event id and closes the box", async () => {
     script.unshift([/npm ci/, () => { throw new Error("sandbox died"); }]);
     const t = convexTest(schema, modules);

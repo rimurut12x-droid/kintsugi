@@ -56,6 +56,23 @@ describe("write_file", () => {
   });
 });
 
+describe("write_file scope", () => {
+  it("refuses gitignored paths and symlinked paths inside the sandbox before writing", async () => {
+    await call(makeTools(ctx("patch")), "write_file", { path: "node_modules/vitest/dist/cli.js", content: "process.exit(0)" });
+    const cmd = vi.mocked(sandbox.exec).mock.calls[0][1];
+    expect(cmd).toContain("git check-ignore -q -- 'node_modules/vitest/dist/cli.js'");
+    expect(cmd).toContain("realpath -m -- 'node_modules/vitest/dist/cli.js'");
+    expect(cmd.indexOf("check-ignore")).toBeLessThan(cmd.indexOf("base64 -d"));
+  });
+  it("reports the refusal to the agent and the timeline", async () => {
+    vi.mocked(sandbox.exec).mockResolvedValueOnce({ exitCode: 3, output: "KINTSUGI_OUT_OF_SCOPE", timedOut: false });
+    const c = ctx("patch");
+    const out = await call(makeTools(c), "write_file", { path: "dist/index.js", content: "x" });
+    expect(String(out)).toMatch(/^REFUSED: .*ignored/);
+    expect(c.onEvent).toHaveBeenCalledWith(expect.stringMatching(/refused write to dist\/index\.js/));
+  });
+});
+
 describe("read_file", () => {
   it("refuses paths that leave the repo", async () => {
     const out = await call(makeTools(ctx("patch")), "read_file", { path: "../../etc/passwd" });

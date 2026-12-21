@@ -16,15 +16,15 @@ A crash lands in Sentry. Kintsugi reproduces it as a failing test in a Daytona s
 1. **Error in.** The demo app (Tally, three small money helpers with three real bugs) reports a crash to Sentry. The event's release names the exact commit, and the user's real inputs ride along in the event context.
 2. **Intake.** Sentry's issue webhook hits a Convex HTTP action. It checks the HMAC signature, drops duplicates, and applies a daily cap (10 runs per UTC day by default, `KINTSUGI_DAILY_RUNS`).
 3. **Baseline.** A Daytona sandbox clones the repo at that commit, installs, and runs the whole test suite.
-4. **Red test.** A repro agent writes one new test file that calls the code with the user's real inputs. It must crash with the same error type, and the top frame must be in the same function as the production stack trace. Otherwise the run stops as *not reproduced* and nothing is changed.
-5. **Patch.** A second agent may edit source files only. Tests, config and lockfiles are refused. It gets up to 3 attempts and a token budget (`KINTSUGI_RUN_TOKENS`, 400,000 by default).
-6. **Proven PR.** The repro test must pass and the suite must be no worse than the baseline. Only then does Kintsugi open a PR with the patch and the new test, through the GitHub API.
+4. **Red test.** A repro agent writes one new test file that calls the code with the user's real inputs. The test must fail, its output must show the same error type, and its stack must pass through the same file and function as the innermost app frame of the production stack trace. A test that changes any tracked file does not count. Otherwise the run stops as *not reproduced* and nothing is changed.
+5. **Patch.** A second agent may edit source files only. Tests, config, lockfiles, gitignored paths (such as `node_modules`) and paths through symlinks are refused. It gets up to 3 attempts and a token budget (`KINTSUGI_RUN_TOKENS`, 400,000 by default).
+6. **Proven PR.** The repro test must pass and the suite must be no worse than the baseline (a test file that no longer loads counts as a new failure). Live runs only start from commits on the demo repo's `main` branch. Only then does Kintsugi open a PR with the patch and the new test, through the GitHub API.
 
 | Verdict | Meaning |
 |---|---|
 | Fixed | The new test went red to green and no test that passed before fails. A PR is opened. |
 | Not fixed | Reproduced, but no patch passed within 3 attempts or the budget. No PR. |
-| Not reproduced | No test could make the code throw the production error in the same place. No PR. |
+| Not reproduced | No test failed with the production error through the same function. No PR. |
 | Infra error | Sandbox or provider failure. Never shown as fixed. |
 
 ## Does it work? The backtest

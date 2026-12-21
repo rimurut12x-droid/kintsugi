@@ -11,6 +11,11 @@ describe("failingTests", () => {
   it("strips ANSI colour codes", () => expect(failingTests("\u001b[31m  × breaks on null\u001b[39m 3ms")).toEqual(["breaks on null"]));
   it("reads mocha failures", () => expect(failingTests("  1 passing\n  1 failing\n\n  1) slug\n       handles unicode:\n")).toEqual(["slug handles unicode"]));
   it("returns [] for clean output", () => expect(failingTests("all good")).toEqual([]));
+  it("reads a vitest file that failed to load, so a patch that breaks an import is caught", () =>
+    expect(failingTests(" FAIL  src/a.test.ts [ src/a.test.ts ]\nError: Failed to load url ./gone")).toEqual(["src/a.test.ts (file failed to run)"]));
+  it("names the jest file whose suite failed to run", () =>
+    expect(failingTests("FAIL test/a.test.js\n  ● Test suite failed to run\n\n    Cannot find module\nFAIL test/b.test.js\n  ● Test suite failed to run\n"))
+      .toEqual(["test/a.test.js (file failed to run)", "test/b.test.js (file failed to run)"]));
 });
 
 describe("errorExcerpt", () => {

@@ -84,6 +84,16 @@ export const fromIssue = internalAction({
       });
       return;
     }
+    // The demo DSN is public, so anyone can send an event with any release. Only run commits that are on the
+    // demo repo's main branch; GitHub can also serve a fork's commit by sha, and that code must never run.
+    const cmp = await fetch(`https://api.github.com/repos/${DEMO_REPO}/compare/${sha}...main`, {
+      headers: { Authorization: `Bearer ${process.env.GITHUB_PR_TOKEN ?? ""}`, Accept: "application/vnd.github+json", "User-Agent": "kintsugi" },
+    });
+    const status = cmp.ok ? ((await cmp.json()) as { status?: string }).status : undefined;
+    if (status !== "ahead" && status !== "identical") {
+      await ctx.runMutation(internal.intake.note, { issueId, note: `Release ${sha.slice(0, 7)} is not on the demo repo's main branch.` });
+      return;
+    }
     const runId = await ctx.runMutation(internal.runs.create, {
       kind: "sentry",
       repo: DEMO_REPO,
