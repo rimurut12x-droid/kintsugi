@@ -13,6 +13,8 @@ import type * as boxes from "../boxes.js";
 import type * as crons from "../crons.js";
 import type * as events from "../events.js";
 import type * as github from "../github.js";
+import type * as http from "../http.js";
+import type * as intake from "../intake.js";
 import type * as pipeline from "../pipeline.js";
 import type * as runs from "../runs.js";
 import type * as sandbox from "../sandbox.js";
@@ -31,6 +33,8 @@ declare const fullApi: ApiFromModules<{
   crons: typeof crons;
   events: typeof events;
   github: typeof github;
+  http: typeof http;
+  intake: typeof intake;
   pipeline: typeof pipeline;
   runs: typeof runs;
   sandbox: typeof sandbox;

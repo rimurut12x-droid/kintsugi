@@ -43,4 +43,14 @@ export default defineSchema({
     .index("by_sentryIssue", ["sentryIssueId"])
     .index("by_status", ["status", "updatedAt"]),
   events: defineTable({ runId: v.id("runs"), t: v.number(), phase: phaseV, text: v.string() }).index("by_run", ["runId", "t"]),
+  // One row per Sentry issue Kintsugi accepted: the dedupe key and the daily-cap ledger.
+  intake: defineTable({
+    sentryIssueId: v.string(),
+    title: v.string(),
+    createdAt: v.number(),
+    runId: v.optional(v.id("runs")),
+    note: v.optional(v.string()),
+  })
+    .index("by_issue", ["sentryIssueId"])
+    .index("by_createdAt", ["createdAt"]),
 });
