@@ -1,0 +1,37 @@
+{
+  "name": "kintsugi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "convex": "convex dev"
+  },
+  "dependencies": {
+    "@convex-dev/static-hosting": "^0.2.2",
+    "@daytona/sdk": "^2.17.0",
+    "@mastra/core": "^1.91.0",
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "@sentry/node": "^11.28.0",
+    "@sentry/react": "^11.28.0",
+    "convex": "1.52",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@edge-runtime/vm": "^5.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "convex-test": "^0.0.76",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

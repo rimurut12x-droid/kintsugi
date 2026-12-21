@@ -1,0 +1,20 @@
+FAIL ./b.test.js
+  ● formats currency
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "$2"
+    Received: "$1"
+
+      1 | test("adds numbers", () => { expect(1 + 1).toBe(2); });
+    > 2 | test("formats currency", () => { expect("$1").toBe("$2"); });
+        |                                               ^
+      3 |
+
+      at Object.toBe (b.test.js:2:47)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 passed, 2 total
+Snapshots:   0 total
+Time:        0.142 s
+Ran all test suites matching b.test.js.

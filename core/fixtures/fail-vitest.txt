@@ -1,0 +1,29 @@
+
+ RUN  v5.1.2 /work/repo
+
+ ❯ a.test.mjs (2 tests | 1 failed) 4ms
+   × parses dates in UTC 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  a.test.mjs > parses dates in UTC
+AssertionError: expected '2026-01-01' to be '2026-01-02' // Object.is equality
+
+Expected: "2026-01-02"
+Received: "2026-01-01"
+
+ ❯ a.test.mjs:3:58
+      1| import { test, expect } from "vitest";
+      2| test("adds numbers", () => { expect(1 + 1).toBe(2); });
+      3| test("parses dates in UTC", () => { expect("2026-01-01").toBe("2026-01…
+       |                                                          ^
+      4|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed (2)
+   Start at  12:50:34
+   Duration  118ms (transform 47%, import 30%, tests 13%, worker 10%)
+
