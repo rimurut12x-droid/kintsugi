@@ -1,0 +1,6 @@
+TypeError: Cannot read properties of undefined (reading 'amount')
+    at shareOf (/app/src/split.ts:14:22)
+    at Array.map (<anonymous>)
+    at splitBill (/app/src/split.ts:30:18)
+    at handler (/app/node_modules/express/lib/router.js:5:1)
+    at node:internal/process/task_queues:95:5

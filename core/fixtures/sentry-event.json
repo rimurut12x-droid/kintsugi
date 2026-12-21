@@ -1,0 +1,17 @@
+{
+  "eventID": "a1b2c3",
+  "release": "kintsugi-demo@0123456789abcdef0123456789abcdef01234567",
+  "title": "TypeError: Cannot read properties of undefined (reading 'amount')",
+  "entries": [
+    { "type": "breadcrumbs", "data": { "values": [] } },
+    { "type": "exception", "data": { "values": [
+      { "type": "TypeError", "value": "Cannot read properties of undefined (reading 'amount')",
+        "stacktrace": { "frames": [
+          { "filename": "node_modules/react-dom/cjs/react-dom.js", "function": "invoke", "lineNo": 3, "inApp": false },
+          { "filename": "./src/page.ts", "function": "onSubmit", "lineNo": 40, "inApp": true },
+          { "filename": "./src/split.ts", "function": "splitBill", "lineNo": 30, "inApp": true },
+          { "filename": "./src/split.ts", "function": "shareOf", "lineNo": 14, "inApp": true }
+        ] } }
+    ] } }
+  ]
+}

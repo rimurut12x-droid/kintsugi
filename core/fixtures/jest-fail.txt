@@ -1,0 +1,7 @@
+ FAIL  ./kintsugi.repro.test.js
+  ● reproduces the Sentry error
+
+    TypeError: Cannot read properties of undefined (reading 'amount')
+
+      at shareOf (lib/split.js:14:22)
+      at Object.<anonymous> (kintsugi.repro.test.js:6:5)

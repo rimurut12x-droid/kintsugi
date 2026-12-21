@@ -1,0 +1,8 @@
+ FAIL  kintsugi.repro.test.ts > reproduces the Sentry error
+TypeError: Cannot read properties of undefined (reading 'amount')
+ ❯ shareOf src/split.ts:14:22
+ ❯ splitBill src/split.ts:30:18
+ ❯ kintsugi.repro.test.ts:6:5
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
