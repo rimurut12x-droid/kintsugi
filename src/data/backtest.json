@@ -1,1 +1,102 @@
-{ "status": "pending" }
+{
+  "status": "done",
+  "date": "2026-12-21",
+  "model": "deepseek/deepseek-v4-flash",
+  "total": 12,
+  "fixed": 5,
+  "fixedWrong": 0,
+  "notFixed": 3,
+  "noRepro": 4,
+  "infra": 0,
+  "tokens": 1731567,
+  "v1": {
+    "fixed": 3,
+    "total": 12
+  },
+  "rows": [
+    {
+      "id": "eemeli__yaml__29",
+      "repo": "eemeli/yaml",
+      "title": "fix(merge): no error when key is null",
+      "verdict": "not_fixed",
+      "runId": "jh71d73r7p937eyq54ekh2nbqh8mha48"
+    },
+    {
+      "id": "expressjs__express__5555",
+      "repo": "expressjs/express",
+      "title": "fix #5554 passing URL instances with new location encoding",
+      "verdict": "no_repro",
+      "runId": "jh70fwc3wbg18e21z9ep9nvwrs8mg6dg"
+    },
+    {
+      "id": "expressjs__session__649",
+      "repo": "expressjs/session",
+      "title": "TypeError: Cannot set property data of #<Object> which has only a getter fix",
+      "verdict": "fixed",
+      "runId": "jh7bvywvrc7rars68h1zy0z18h8mgq2k"
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1060",
+      "repo": "jprichardson/node-fs-extra",
+      "title": "Fix symlink copy failing when source and dest symlinks point to same target",
+      "verdict": "fixed",
+      "runId": "jh7fm4z3sh0cncspzw8t43fw8x8mgb6p"
+    },
+    {
+      "id": "jprichardson__node-fs-extra__1064",
+      "repo": "jprichardson/node-fs-extra",
+      "title": "fix(ensureSymlink): resolve relative srcpath correctly when symlink exists",
+      "verdict": "not_fixed",
+      "runId": "jh76y6kh7aetxp02g9h3n6nmmh8mhs26"
+    },
+    {
+      "id": "jprichardson__node-fs-extra__955",
+      "repo": "jprichardson/node-fs-extra",
+      "title": "Allow passing undefined opts to move()",
+      "verdict": "no_repro",
+      "runId": "jh78bhqvcetz3rx4xb6s3reg718mh0j2"
+    },
+    {
+      "id": "micromatch__picomatch__144",
+      "repo": "micromatch/picomatch",
+      "title": "fix: exception when glob pattern contains `constructor`",
+      "verdict": "no_repro",
+      "runId": "jh75kya75hwsse2shkjyadwc298mh4fg"
+    },
+    {
+      "id": "moment__luxon__138",
+      "repo": "moment/luxon",
+      "title": "fix #124: return undefined from min/max if called with no argument",
+      "verdict": "no_repro",
+      "runId": "jh73nja3246r2cdppgesv07kvn8mg1f1"
+    },
+    {
+      "id": "nodeca__js-yaml__751",
+      "repo": "nodeca/js-yaml",
+      "title": "Revert \"fix: throw error on zero-indentation block scalar (close #280)\"",
+      "verdict": "not_fixed",
+      "runId": "jh70dgxg77sph7wgfqj3tyzav58mh4s0"
+    },
+    {
+      "id": "winstonjs__winston__1961",
+      "repo": "winstonjs/winston",
+      "title": "fix: handle undefined rejections",
+      "verdict": "fixed",
+      "runId": "jh773vwc3nfka7ytdg13d2147n8mh7qe"
+    },
+    {
+      "id": "winstonjs__winston__2208",
+      "repo": "winstonjs/winston",
+      "title": "Handle undefined errors in getAllInfo in exception-handler",
+      "verdict": "fixed",
+      "runId": "jh7ek21xmpex7v53mj8hf2djbs8mhcjf"
+    },
+    {
+      "id": "yargs__yargs__1376",
+      "repo": "yargs/yargs",
+      "title": "fix: tolerate null prototype for config objects with `extends`",
+      "verdict": "fixed",
+      "runId": "jh74htzkck00rv2jbx2y900kjd8mgfbs"
+    }
+  ]
+}
