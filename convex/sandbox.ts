@@ -32,6 +32,14 @@ export async function openBox(): Promise<Box> {
   return { id: sb.id };
 }
 
+export async function attachBox(id: string): Promise<Box> {
+  if (!open.has(id)) {
+    const sb = (await daytona().v0.get(id)) as unknown as Handle;
+    open.set(sb.id, sb);
+  }
+  return { id };
+}
+
 export async function exec(
   box: Box,
   cmd: string,

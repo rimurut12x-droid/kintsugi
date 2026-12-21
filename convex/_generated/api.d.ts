@@ -8,6 +8,10 @@
  * @module
  */
 
+import type * as boxes from "../boxes.js";
+import type * as crons from "../crons.js";
+import type * as events from "../events.js";
+import type * as runs from "../runs.js";
 import type * as sandbox from "../sandbox.js";
 import type * as telemetry from "../telemetry.js";
 
@@ -18,6 +22,10 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  boxes: typeof boxes;
+  crons: typeof crons;
+  events: typeof events;
+  runs: typeof runs;
   sandbox: typeof sandbox;
   telemetry: typeof telemetry;
 }>;
