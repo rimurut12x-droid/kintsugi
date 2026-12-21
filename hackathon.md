@@ -4,6 +4,7 @@
 - **Event:** Build Break
 - **What it does:** Turns a Sentry error into a failing test in a Daytona sandbox, lets a Mastra agent patch the source, and opens a PR only when that test goes red to green with no test that passed before now failing; scored on real fixed bugs against the maintainers' hidden tests.
 - **Live app:** https://strong-owl-337.convex.site
+- **Demo video:** https://youtu.be/Z_wUI9Ft_dw
 - **Repo:** https://github.com/rimurut12x-droid/kintsugi
 - **Frontend:** Convex static hosting
 - **Convex deployment:** https://strong-owl-337.convex.cloud
@@ -13,7 +14,7 @@
 - **Auth:** none
 - **AI models:** deepseek/deepseek-v4-flash via OpenRouter
 - **Started:** 2026-12-21T07:53:06Z
-- **Last updated:** 2026-12-21T14:08:50Z
+- **Last updated:** 2026-12-21T14:18:24Z
 
 ## Partner evidence
 

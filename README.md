@@ -5,6 +5,7 @@
 A crash lands in Sentry. Kintsugi reproduces it as a failing test in a Daytona sandbox, lets a Mastra agent patch the source, and opens a pull request only if that test went from red to green and no test that passed before now fails. Every step streams live from Convex.
 
 - **Live app:** https://strong-owl-337.convex.site
+- **Demo video:** https://youtu.be/Z_wUI9Ft_dw
 - **Break the demo app:** https://strong-owl-337.convex.site/demo/index.html
 - **Demo repo (where the PRs land):** https://github.com/rimurut12x-droid/kintsugi-demo
 - **Backtest report:** [docs/BACKTEST.md](docs/BACKTEST.md)
