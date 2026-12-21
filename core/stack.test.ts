@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { fromSentryEvent, parseStack, reproMatches, topRepoFrame } from "./stack";
+import { fromSentryEvent, normPath, parseStack, reproMatches, topRepoFrame } from "./stack";
 
 const fx = (n: string) => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), "utf8");
 const MSG = "Cannot read properties of undefined (reading 'amount')";
@@ -53,5 +53,25 @@ describe("reproMatches", () => {
   });
   it("rejects when the want signature has no repo frame", () => {
     expect(reproMatches({ type: "TypeError", message: MSG, frames: [] }, fx("vitest-fail.txt"))).toBe(false);
+  });
+});
+
+describe("browser frames from source maps", () => {
+  it("normPath strips ../ prefixes and page URLs down to the repo path", () => {
+    expect(normPath("../../src/split.ts")).toBe("src/split.ts");
+    expect(normPath("https://giddy-x.convex.site/demo/src/dates.ts")).toBe("src/dates.ts");
+    expect(normPath("https://giddy-x.convex.site/demo/assets/index-Bg1kF_44.js")).toBe("index-Bg1kF_44.js");
+  });
+  it("topRepoFrame skips native and anonymous frames", () => {
+    const sig = {
+      type: "RangeError",
+      message: "Invalid time value",
+      frames: [
+        { file: "[native code]", fn: "Date.toISOString", line: null },
+        { file: "<anonymous>", fn: "x", line: null },
+        { file: "src/dates.ts", fn: "dueLabel", line: 28 },
+      ],
+    };
+    expect(topRepoFrame(sig)?.fn).toBe("dueLabel");
   });
 });

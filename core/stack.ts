@@ -7,7 +7,13 @@ export type ErrorSig = { type: string; message: string; frames: Frame[] };
 const ROOTS = new Set(["src", "lib", "test", "tests", "__tests__", "packages", "bin", "source"]);
 
 export function normPath(p: string): string {
-  const s = p.replace(/^file:\/\//, "").replace(/^webpack:\/\/\/?/, "").replace(/\\/g, "/").replace(/^(\.\/)+/, "");
+  const s = p
+    .replace(/^file:\/\//, "")
+    .replace(/^webpack:\/\/\/?/, "")
+    .replace(/^https?:\/\/[^/]+/, "") // browser frames: page URL -> path
+    .replace(/[?#].*$/, "")
+    .replace(/\\/g, "/")
+    .replace(/^(\.\.?\/)+/, ""); // source-map sources: ../../src/x.ts
   if (!s.startsWith("/")) return s;
   const parts = s.split("/").filter(Boolean);
   const nm = parts.lastIndexOf("node_modules");
@@ -70,6 +76,7 @@ export function fromSentryEvent(evt: unknown): ErrorSig | null {
 }
 
 function isRepoFile(file: string): boolean {
+  if (/^[<[]/.test(file) || !/\.[A-Za-z0-9]+$/.test(file)) return false; // <anonymous>, [native code]
   return !file.startsWith("node_modules/") && !file.startsWith("node:") && !file.includes("/node_modules/");
 }
 
