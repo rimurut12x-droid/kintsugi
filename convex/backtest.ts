@@ -50,6 +50,18 @@ export const pump = internalMutation({
   },
 });
 
+// Free every bug for a fresh run (a new backtest version). Old runs stay in the runs table.
+export const reset = internalMutation({
+  args: {},
+  handler: async (ctx) => {
+    const runs = await ctx.db.query("runs").withIndex("by_kind", (q) => q.eq("kind", "backtest")).take(500);
+    if (runs.some((r) => r.status !== "done")) throw new Error("A backtest run is still running.");
+    const bugs = (await ctx.db.query("bugs").take(500)).filter((b) => b.runId);
+    for (const b of bugs) await ctx.db.patch("bugs", b._id, { runId: undefined });
+    return bugs.length;
+  },
+});
+
 export const bugForRun = internalQuery({
   args: { runId: v.id("runs") },
   handler: (ctx, { runId }) => ctx.db.query("bugs").withIndex("by_runId", (q) => q.eq("runId", runId)).unique(),

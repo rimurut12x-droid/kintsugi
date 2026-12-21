@@ -1,0 +1,134 @@
+[
+  {
+    "attempts": 0,
+    "error": "TypeError: Cannot read properties of null (reading 'value')",
+    "id": "eemeli__yaml__29",
+    "repo": "eemeli/yaml",
+    "runId": "jh7bbvs2mypk9sbeqn4n2d7k418mhejd",
+    "title": "fix(merge): no error when key is null",
+    "tokens": 0,
+    "url": "https://github.com/eemeli/yaml/pull/29",
+    "verdict": "infra"
+  },
+  {
+    "attempts": 0,
+    "error": "TypeError: loc.toLowerCase is not a function",
+    "id": "expressjs__express__5555",
+    "repo": "expressjs/express",
+    "runId": "jh7e378r8z22qrx4ssdv2d3mx58mgefv",
+    "title": "fix #5554 passing URL instances with new location encoding",
+    "tokens": 115432,
+    "url": "https://github.com/expressjs/express/pull/5555",
+    "verdict": "no_repro"
+  },
+  {
+    "attempts": 1,
+    "error": "TypeError: Cannot set property data of #<Object> which has only a getter",
+    "id": "expressjs__session__649",
+    "repo": "expressjs/session",
+    "runId": "jh7ajxjp680wvztdmgeqnkjmxh8mh1cz",
+    "title": "TypeError: Cannot set property data of #<Object> which has only a getter fix",
+    "tokens": 53326,
+    "url": "https://github.com/expressjs/session/pull/649",
+    "verdict": "fixed"
+  },
+  {
+    "attempts": 2,
+    "error": "Error: Cannot copy '/tmp/fs-extra/copy-symlink-same-target/target' to a subdirectory of itself, '/tmp/fs-extra/copy-symlink-same-target/targ",
+    "id": "jprichardson__node-fs-extra__1060",
+    "repo": "jprichardson/node-fs-extra",
+    "runId": "jh70v42c4415v6smsgpnk043s98mhmh9",
+    "title": "Fix symlink copy failing when source and dest symlinks point to same target",
+    "tokens": 416115,
+    "url": "https://github.com/jprichardson/node-fs-extra/pull/1060",
+    "verdict": "not_fixed"
+  },
+  {
+    "attempts": 0,
+    "error": "Error: ENOENT: no such file or directory, stat '../target-1038'",
+    "id": "jprichardson__node-fs-extra__1064",
+    "repo": "jprichardson/node-fs-extra",
+    "runId": "jh7f29skfb1dzm9jcyjghd5d358mgwpw",
+    "title": "fix(ensureSymlink): resolve relative srcpath correctly when symlink exists",
+    "tokens": 59811,
+    "url": "https://github.com/jprichardson/node-fs-extra/pull/1064",
+    "verdict": "no_repro"
+  },
+  {
+    "attempts": 0,
+    "error": "TypeError: Cannot read properties of undefined (reading 'overwrite')",
+    "id": "jprichardson__node-fs-extra__955",
+    "repo": "jprichardson/node-fs-extra",
+    "runId": "jh7249r88qqx8d0erh66h3khq58mghg9",
+    "title": "Allow passing undefined opts to move()",
+    "tokens": 77875,
+    "url": "https://github.com/jprichardson/node-fs-extra/pull/955",
+    "verdict": "no_repro"
+  },
+  {
+    "attempts": 0,
+    "error": "TypeError: output.startsWith is not a function",
+    "id": "micromatch__picomatch__144",
+    "repo": "micromatch/picomatch",
+    "runId": "jh7e2q6sngv4dm8gnmpgbg9e918mhc78",
+    "title": "fix: exception when glob pattern contains `constructor`",
+    "tokens": 234915,
+    "url": "https://github.com/micromatch/picomatch/pull/144",
+    "verdict": "no_repro"
+  },
+  {
+    "attempts": 0,
+    "error": "TypeError: Cannot read properties of null (reading '1')",
+    "id": "moment__luxon__138",
+    "repo": "moment/luxon",
+    "runId": "jh7awxkwwrd76vancqsb8eezw58mgn32",
+    "title": "fix #124: return undefined from min/max if called with no argument",
+    "tokens": 66966,
+    "url": "https://github.com/moment/luxon/pull/138",
+    "verdict": "no_repro"
+  },
+  {
+    "attempts": 1,
+    "error": "YAMLException: missing indentation for block scalar (2:1)",
+    "id": "nodeca__js-yaml__751",
+    "repo": "nodeca/js-yaml",
+    "runId": "jh731f6hxnbypb1yz6fctdtc7d8mhwza",
+    "title": "Revert \"fix: throw error on zero-indentation block scalar (close #280)\"",
+    "tokens": 403735,
+    "url": "https://github.com/nodeca/js-yaml/pull/751",
+    "verdict": "not_fixed"
+  },
+  {
+    "attempts": 1,
+    "error": "TypeError: Cannot destructure property 'message' of 'err' as it is undefined.",
+    "id": "winstonjs__winston__1961",
+    "repo": "winstonjs/winston",
+    "runId": "jh7cgfqb5wx5tjhbhwxa90zse58mg0d9",
+    "title": "fix: handle undefined rejections",
+    "tokens": 92130,
+    "url": "https://github.com/winstonjs/winston/pull/1961",
+    "verdict": "fixed"
+  },
+  {
+    "attempts": 1,
+    "error": "TypeError: Cannot destructure property 'message' of 'err' as it is undefined.",
+    "id": "winstonjs__winston__2208",
+    "repo": "winstonjs/winston",
+    "runId": "jh78frvs891z1y8w99n9whaz618mg3ne",
+    "title": "Handle undefined errors in getAllInfo in exception-handler",
+    "tokens": 135456,
+    "url": "https://github.com/winstonjs/winston/pull/2208",
+    "verdict": "fixed"
+  },
+  {
+    "attempts": 1,
+    "error": "TypeError: config.hasOwnProperty is not a function",
+    "id": "yargs__yargs__1376",
+    "repo": "yargs/yargs",
+    "runId": "jh76nrrf05549crw27z5ffcyg58mgxyt",
+    "title": "fix: tolerate null prototype for config objects with `extends`",
+    "tokens": 84790,
+    "url": "https://github.com/yargs/yargs/pull/1376",
+    "verdict": "fixed_wrong"
+  }
+]

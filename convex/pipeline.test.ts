@@ -215,5 +215,18 @@ describe("pipeline", () => {
       expect(runs).toHaveLength(5);
       expect(runs.every((r) => r.kind === "backtest" && r.sha === BUG.parentSha && r.inputs === undefined)).toBe(true);
     });
+
+    it("reset frees every bug for a new run, but only when no backtest run is active", async () => {
+      const t = convexTest(schema, modules);
+      await t.mutation(internal.backtest.importLock, { lockedAt: "x", bugs: [BUG, { ...BUG, id: "b2" }] });
+      await t.mutation(internal.backtest.pump, {});
+      await expect(t.mutation(internal.backtest.reset, {})).rejects.toThrow(/still running/);
+      await t.run(async (ctx) => {
+        for (const r of await ctx.db.query("runs").collect()) await ctx.db.patch("runs", r._id, { status: "done" });
+      });
+      expect(await t.mutation(internal.backtest.reset, {})).toBe(2);
+      const bugs = await t.run((ctx) => ctx.db.query("bugs").collect());
+      expect(bugs.every((b) => b.runId === undefined)).toBe(true);
+    });
   });
 });
