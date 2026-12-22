@@ -19,7 +19,7 @@ export function failingTests(output: string): string[] {
     else if (/^\s*●\s+Test suite failed to run\s*$/.test(line) && file) fileFailed(file);
     else if ((m = line.match(/^\s*[×✗]\s+(.+?)(?:\s+\d+m?s)?$/))) add(m[1]);
     else if ((m = line.match(/^\s*●\s+(.+)$/))) add(m[1].split(" › ").pop()!);
-    else if ((m = line.match(/^not ok \d+ - (.+)$/))) add(m[1].replace(/\s+#.*$/, ""));
+    else if ((m = line.match(/^not ok \d+ - ([^#]+)/))) add(m[1].trim());
     else if ((m = line.match(/^\s+\d+\)\s+(.+)$/)) && /failing/.test(lines.slice(0, i).join("\n"))) {
       const next = lines[i + 1]?.trim().replace(/:$/, "");
       add(next ? `${m[1].replace(/:$/, "")} ${next}` : m[1]);
