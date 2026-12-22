@@ -34,6 +34,7 @@ export function Hero() {
         <div className="hero-actions">
           <a className="btn btn-primary" href="/demo/index.html">Try it: break the demo app</a>
           <a className="btn btn-ghost" href="#runs">Watch recent runs</a>
+          <a className="btn btn-ghost" href="https://youtu.be/Z_wUI9Ft_dw" target="_blank" rel="noreferrer">Watch the demo video</a>
         </div>
       </div>
       <ol className="steps">
