@@ -4,6 +4,7 @@
 // Usage: npx tsx --env-file=.env.local scripts/backtest/verify.ts [maxLocked=30] [candidates=backtest/candidates.json]
 // Resumable: bugs already in backtest/bugs.lock.json stay locked, and ids already in the log are not replayed again.
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { closeBox, exec, openBox, type Box } from "../../convex/sandbox";
 import { pickNode } from "../../core/node";
 import { detectPM, pmCommands } from "../../core/pm";
@@ -75,6 +76,11 @@ function interleave(cs: Candidate[]): Candidate[] {
 }
 
 async function main() {
+  const resolvedSource = resolve(SOURCE);
+  if (!resolvedSource.startsWith(resolve("."))) {
+    console.error(`Refusing to read ${SOURCE}: resolved path outside allowed directory`);
+    process.exit(1);
+  }
   const { candidates } = JSON.parse(readFileSync(SOURCE, "utf8")) as { candidates: Candidate[] };
   const locked: LockedBug[] = existsSync("backtest/bugs.lock.json")
     ? (JSON.parse(readFileSync("backtest/bugs.lock.json", "utf8")) as { bugs: LockedBug[] }).bugs
