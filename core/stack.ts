@@ -100,6 +100,6 @@ export function reproMatches(want: ErrorSig, testOutput: string): boolean {
 // "Object.createSymlinkSync", "async Function.bestBy [as pick]" -> "createSymlinkSync" / "bestBy":
 // V8 names a frame after the receiver it was called through, which differs between callers.
 function baseName(fn: string): string {
-  const s = fn.replace(/^async\s+/, "").replace(/\s*\[as [^\]]+\]$/, "");
+  const s = fn.replace(/^async\s+/, "").replace(/\s+\[as [^\]]+\]$/, "");
   return s.slice(s.lastIndexOf(".") + 1);
 }
