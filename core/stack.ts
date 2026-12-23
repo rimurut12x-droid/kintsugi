@@ -11,7 +11,7 @@ export function normPath(p: string): string {
     .replace(/^file:\/\//, "")
     .replace(/^webpack:\/\/\/?/, "")
     .replace(/^https?:\/\/[^/]+/, "") // browser frames: page URL -> path
-    .replace(/[?#].*$/, "")
+    .replace(/[?#].*/, "")
     .replace(/\\/g, "/")
     .replace(/^(\.\.?\/)+/, ""); // source-map sources: ../../src/x.ts
   if (!s.startsWith("/")) return s;
