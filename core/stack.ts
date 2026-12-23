@@ -23,7 +23,7 @@ export function normPath(p: string): string {
 }
 
 const V8_FN = /^\s*at\s+(?:async\s+)?(.+?)\s+\((.+?):(\d+):\d+\)\s*$/;
-const V8_BARE = /^\s*at\s+(?:async\s+)?(.+?):(\d+):\d+\s*$/;
+const V8_BARE = /^\s*at\s+(?:async\s+)?([^:]+):(\d+):\d+\s*$/;
 const VITEST = /^\s*❯\s+(?:(\S+)\s+)?(\S+?):(\d+):\d+\s*$/;
 const HEAD = /^([A-Z][A-Za-z0-9_]*(?:Error|Exception)|Error):\s?(.*)$/;
 
