@@ -11,7 +11,7 @@ export function normPath(p: string): string {
     .replace(/^file:\/\//, "")
     .replace(/^webpack:\/\/\/?/, "")
     .replace(/^https?:\/\/[^/]+/, "") // browser frames: page URL -> path
-    .replace(/[?#].*$/, "")
+    .replace(/[?#].*/, "")
     .replace(/\\/g, "/")
     .replace(/^(\.\.?\/)+/, ""); // source-map sources: ../../src/x.ts
   if (!s.startsWith("/")) return s;
@@ -23,7 +23,7 @@ export function normPath(p: string): string {
 }
 
 const V8_FN = /^\s*at\s+(?:async\s+)?(.+?)\s+\((.+?):(\d+):\d+\)\s*$/;
-const V8_BARE = /^\s*at\s+(?:async\s+)?(.+?):(\d+):\d+\s*$/;
+const V8_BARE = /^\s*at\s+(?:async\s+)?([^:]+):(\d+):\d+\s*$/;
 const VITEST = /^\s*❯\s+(?:(\S+)\s+)?(\S+?):(\d+):\d+\s*$/;
 const HEAD = /^([A-Z][A-Za-z0-9_]*(?:Error|Exception)|Error):\s?(.*)$/;
 
@@ -100,6 +100,10 @@ export function reproMatches(want: ErrorSig, testOutput: string): boolean {
 // "Object.createSymlinkSync", "async Function.bestBy [as pick]" -> "createSymlinkSync" / "bestBy":
 // V8 names a frame after the receiver it was called through, which differs between callers.
 function baseName(fn: string): string {
-  const s = fn.replace(/^async\s+/, "").replace(/\s*\[as [^\]]+\]$/, "");
+  let s = fn.startsWith("async ") ? fn.slice(6) : fn;
+  const asIdx = s.lastIndexOf(" [as ");
+  if (asIdx !== -1 && s.endsWith("]")) {
+    s = s.slice(0, asIdx);
+  }
   return s.slice(s.lastIndexOf(".") + 1);
 }
